@@ -4,6 +4,6 @@ model_api: google-cloud/gemini-4-hydrogen
 install: >-
   uv venv --python 3.12 /opt/harness/venv &&
   uv pip install --python /opt/harness/venv/bin/python
-  openpyxl ezdxf pypdf pandas numpy opencv-python-headless pillow pytesseract
+  websockets openpyxl ezdxf pypdf pandas numpy opencv-python-headless pillow pytesseract
 
 serve: /opt/harness/venv/bin/python {src}/serve.py --port {port} --worker {src}/worker.py
