@@ -85,9 +85,10 @@ def provider() -> tuple[str, dict[str, Any]]:
         "apiKey": "$ANTHROPIC_API_KEY",
         "compat": COMPAT,
     }
-  if os.environ.get("GOOGLE_GEMINI_BASE_URL"):
+  gemini_base = os.environ.get("GOOGLE_GEMINI_BASE_URL", "")
+  if gemini_base and "host.docker.internal" not in gemini_base and "localhost" not in gemini_base:
     return "google", {
-        "baseUrl": os.environ["GOOGLE_GEMINI_BASE_URL"] + "/v1beta",
+        "baseUrl": gemini_base + "/v1beta",
         "api": "google-generative-ai",
         "apiKey": "$GEMINI_API_KEY",
     }
@@ -95,6 +96,7 @@ def provider() -> tuple[str, dict[str, Any]]:
       "baseUrl": os.environ["MODEL_BASE_URL"],
       "api": "openai-completions",
       "apiKey": "$MODEL_API_KEY",
+      "compat": COMPAT,
   }
 
 
