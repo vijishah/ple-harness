@@ -1,0 +1,20 @@
+{
+  "aliases": {
+    "add_transition": "set_slide_transition",
+    "apply_theme_color": "apply_theme_colors",
+    "create_deck": "create_presentation",
+    "delete_deck": "delete_presentation",
+    "duplicate_deck": "duplicate_presentation",
+    "edit_slides": "edit_presentation",
+    "merge_decks": "merge_presentations",
+    "read_completedeck": "read_presentation_overview",
+    "read_image": "read_embedded_image",
+    "read_individualslide": "read_slide",
+    "rename_deck": "rename_presentation",
+    "reorder_shape": "set_shape_z_order",
+    "set_background": "set_slide_background"
+  },
+  "disabled_tools": [
+    "read_slides"
+  ]
+}

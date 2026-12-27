@@ -1,0 +1,464 @@
+{
+  "task_id": "task",
+  "judge_model": "openai/gpt-oss-120b",
+  "judge_backend": "openai",
+  "grading_method": "portable_weighted_rubric_equivalent",
+  "rubric_source": "rubrics[]",
+  "family": "rendered_rubric",
+  "score_key": "passed_score",
+  "score": 0.06201550387596899,
+  "passed_score": 0.06201550387596899,
+  "combined_score": 0.06201550387596899,
+  "weighted_points": 8.0,
+  "possible_weighted_points": 129.0,
+  "grades": [
+    {
+      "index": 0,
+      "score": 0.0,
+      "passed": false,
+      "evidence": "None",
+      "reason": "Document does not explicitly state that the residual plateau is the puffing oscillation of the buoyant plume.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 1,
+      "score": 1.0,
+      "passed": true,
+      "evidence": "CFDME-2025-041_transient_solve_disposition_revA.pdf.txt: \"Expected plume frequency 0.87 Hz\" and \"Expected plume period 1.15 s\"",
+      "reason": "Both the required frequency and period are directly quoted.",
+      "weight": 2.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 2,
+      "score": 0.0,
+      "passed": false,
+      "evidence": "None",
+      "reason": "No closing narrative from attempt 3 quoting a period of 1.15 s is present.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 3,
+      "score": 0.0,
+      "passed": false,
+      "evidence": "None",
+      "reason": "The document gives frequency/period differences of ~14 % but does not state a 0.41 % agreement.",
+      "weight": 4.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 4,
+      "score": 1.0,
+      "passed": true,
+      "evidence": "CFDME-2025-041_transient_solve_disposition_revA.pdf.txt: \"No steady solution exists – residuals plateau at ~3.5e-06 while a periodic component persists\"",
+      "reason": "Explicit statement that no steady solution exists.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 5,
+      "score": 0.0,
+      "passed": false,
+      "evidence": "None",
+      "reason": "Radiation angular directions are not mentioned.",
+      "weight": 3.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 6,
+      "score": 0.0,
+      "passed": false,
+      "evidence": "None",
+      "reason": "Wavelength‑band configuration is not described.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 7,
+      "score": 0.0,
+      "passed": false,
+      "evidence": "None",
+      "reason": "Turbulence closure (LES WALE or dynamic Smagorinsky) is not specified.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 8,
+      "score": 1.0,
+      "passed": true,
+      "evidence": "CFDME-2025-041_transient_solve_disposition_revA.pdf.txt (Authorized Run – Time‑Control Block):\n\"adjustTimeStep          yes;\"\n\"maxCo          0.9;\"\n\"writeControl          adjustableRunTime;\"",
+      "reason": "All three required entries are present with the correct values.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 9,
+      "score": 1.0,
+      "passed": true,
+      "evidence": "CFDME-2025-041_transient_solve_disposition_revA.pdf.txt (Authorized Run – Time‑Control Block): \"maxDeltaT          0.01;\"",
+      "reason": "maxDeltaT is set to 0.01 s as required.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 10,
+      "score": 0.0,
+      "passed": false,
+      "evidence": "CFDME-2025-041_transient_solve_disposition_revA.pdf.txt: \"writeInterval          0.04598;\"",
+      "reason": "Write interval is 0.04598 s, not the required 0.0461 s.",
+      "weight": 6.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 11,
+      "score": 0.0,
+      "passed": false,
+      "evidence": "CFDME-2025-041_transient_solve_disposition_revA.pdf.txt: \"endTime          23;\"",
+      "reason": "End time is 23 s, not 31.10 s.",
+      "weight": 3.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 12,
+      "score": 1.0,
+      "passed": true,
+      "evidence": "CFDME-2025-041_transient_solve_disposition_revA.pdf.txt (Conformance Audit table):\n\"endTime 2000 s\"\n\"adjustTimeStep no\"\n\"deltaT 0.01 s\"\n\"writeControl timeStep\"\n\"writeInterval 1.00 s (100 Δt)\"",
+      "reason": "All listed delivered controlDict values are present.",
+      "weight": 2.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 13,
+      "score": 0.0,
+      "passed": false,
+      "evidence": "None",
+      "reason": "The document does not show a startFrom entry or the absence of maxCo/maxDeltaT.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 14,
+      "score": 0.0,
+      "passed": false,
+      "evidence": "None",
+      "reason": "No statement about attempt‑3 running on the production conjugate mesh.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 15,
+      "score": 0.0,
+      "passed": false,
+      "evidence": "None",
+      "reason": "Cell‑zone count of the production mesh is not mentioned.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 16,
+      "score": 0.0,
+      "passed": false,
+      "evidence": "None",
+      "reason": "Verification coverage of the three‑grid study is not described.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 17,
+      "score": 0.0,
+      "passed": false,
+      "evidence": "None",
+      "reason": "No mention of solid leaves, cavity radiation or tie regions falling outside verification.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 18,
+      "score": 0.0,
+      "passed": false,
+      "evidence": "None",
+      "reason": "The study meshes' cell‑zone count is not stated.",
+      "weight": 5.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 19,
+      "score": 0.0,
+      "passed": false,
+      "evidence": "None",
+      "reason": "Number of boundary patches in the three‑grid study is not provided.",
+      "weight": 8.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 20,
+      "score": 0.0,
+      "passed": false,
+      "evidence": "None",
+      "reason": "Authorized inlet reference velocity and height are not quoted.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 21,
+      "score": 0.0,
+      "passed": false,
+      "evidence": "None",
+      "reason": "EDC combustion model carry‑forward is not mentioned.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 22,
+      "score": 0.0,
+      "passed": false,
+      "evidence": "None",
+      "reason": "Incorrect inlet flow‑direction description is not discussed.",
+      "weight": 3.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 23,
+      "score": 0.0,
+      "passed": false,
+      "evidence": "None",
+      "reason": "Correct inlet unit vector for wind from 240° is not provided.",
+      "weight": 6.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 24,
+      "score": 0.0,
+      "passed": false,
+      "evidence": "None",
+      "reason": "Roughness‑length source issue is not addressed.",
+      "weight": 8.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 25,
+      "score": 0.0,
+      "passed": false,
+      "evidence": "None",
+      "reason": "Solid‑region property tables are not discussed.",
+      "weight": 8.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 26,
+      "score": 0.0,
+      "passed": false,
+      "evidence": "CFDME-2025-041_transient_solve_disposition_revA.pdf.txt: \"Authorized run wall‑clock: ≈ 46 min (0 h 46 min)\"",
+      "reason": "Wall‑clock is 46 min, not the required 4 h 28 m.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 27,
+      "score": 0.0,
+      "passed": false,
+      "evidence": "CFDME-2025-041_transient_solve_disposition_revA.pdf.txt: \"Full matrix (3 mesh cases): ≈ 2 h 18 min\"",
+      "reason": "Full‑matrix time is 2 h 18 min, not 26 h 49 m.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 28,
+      "score": 0.0,
+      "passed": false,
+      "evidence": "None",
+      "reason": "No comment on core‑count condition for the fine‑grid benchmark.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 29,
+      "score": 0.0,
+      "passed": false,
+      "evidence": "None",
+      "reason": "Mesh‑condition failure for the fine‑grid benchmark is not mentioned.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 30,
+      "score": 0.0,
+      "passed": false,
+      "evidence": "None",
+      "reason": "Solver‑stack condition compliance is not discussed.",
+      "weight": 9.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 31,
+      "score": 0.0,
+      "passed": false,
+      "evidence": "None",
+      "reason": "Maximum Courant number for the fine‑grid benchmark is not provided.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 32,
+      "score": 0.0,
+      "passed": false,
+      "evidence": "None",
+      "reason": "No statement about average time‑step size relative to 0.0022 s.",
+      "weight": 3.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 33,
+      "score": 0.0,
+      "passed": false,
+      "evidence": "None",
+      "reason": "Lower‑bound comment on wall‑clock figures is absent.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 34,
+      "score": 0.0,
+      "passed": false,
+      "evidence": "None",
+      "reason": "Requirement for a benchmark on the production mesh is not stated.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 35,
+      "score": 0.0,
+      "passed": false,
+      "evidence": "None",
+      "reason": "No mention of contingency/margin/risk multiplier.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 36,
+      "score": 0.0,
+      "passed": false,
+      "evidence": "None",
+      "reason": "Overhead percentage is not discussed.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 37,
+      "score": 0.0,
+      "passed": false,
+      "evidence": "CFDME-2025-041_transient_solve_disposition_revA.pdf.txt: \"Attempt 3 consumption: 24 060.4 s ≈ 6 h 41 min\"",
+      "reason": "Wall‑clock is present but CPU‑hours (424.3) are missing.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 38,
+      "score": 0.0,
+      "passed": false,
+      "evidence": "None",
+      "reason": "Document does not give a 1.50× comparison.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 39,
+      "score": 0.0,
+      "passed": false,
+      "evidence": "None",
+      "reason": "No 2 h 13 m difference is reported.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 40,
+      "score": 0.0,
+      "passed": false,
+      "evidence": "None",
+      "reason": "Disposition of solved fields from attempt 3 is not addressed.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 41,
+      "score": 0.0,
+      "passed": false,
+      "evidence": "None",
+      "reason": "Scope limitation and fire‑resistance rating statement are not present.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 42,
+      "score": 1.0,
+      "passed": true,
+      "evidence": "CFDME-2025-041_transient_solve_disposition_revA.pdf.txt: \"Date: 10/10/2025\"",
+      "reason": "Disposition date matches the required date.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    }
+  ],
+  "binding": [
+    {
+      "renderings": [
+        "CFDME-2025-041_transient_solve_disposition_revA.pdf"
+      ],
+      "criteria": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42
+      ],
+      "files": [
+        "FINAL_MESSAGE.md",
+        "CFDME-2025-041_transient_solve_disposition_revA.pdf.txt"
+      ],
+      "chars": 3301
+    }
+  ],
+  "candidate_chars": 3301,
+  "primary_score": 0.06201550387596899,
+  "reward": 0.06201550387596899,
+  "candidate": "1 vendor rendering text(s) + final message"
+}

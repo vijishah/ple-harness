@@ -1,0 +1,25 @@
+job_name: dev
+jobs_dir: /home/viji/ple/runs/v66-gptoss-120b-29tasks/lv-cable-sizing/attempt1/jobs
+n_concurrent_trials: 1
+environment:
+  import_path: kit.harbor_docker:KitDockerEnvironment
+  extra_docker_compose:
+  - /home/viji/ple/runs/v66-gptoss-120b-29tasks/lv-cable-sizing/attempt1/task-limits.yaml
+agents:
+- import_path: kit.harbor_agent:ServeAgent
+  model_name: openai-compatible/openai/gpt-oss-120b:floor
+  kwargs:
+    harness: ple-lean-staged-critic-v66
+    image: plebench-serve:61d1dbf0e7c152af
+    serve: /opt/harness/venv/bin/python /opt/harness/src/serve.py
+    allow:
+    - openrouter.ai:443
+    exceptions: []
+    run: 8231cc56a8d3
+    deliverables:
+      lv-cable-sizing:
+      - /filesystem/electrical__lv_cable_sizing__blind/output/submission.zip
+      - /filesystem/filesystem/electrical__lv_cable_sizing__blind/output/submission.zip
+    env_file: /home/viji/.cache/plebench/.kit/private_env/844171-c3c5cb1877e5/serve.env
+tasks:
+- path: /home/viji/ple/runs/v66-gptoss-120b-29tasks/lv-cable-sizing/tasks/lv-cable-sizing

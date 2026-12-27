@@ -1,0 +1,178 @@
+{
+  "task_id": "task",
+  "judge_model": "openai/gpt-oss-120b",
+  "judge_backend": "openai",
+  "grading_method": "portable_weighted_rubric_equivalent",
+  "rubric_source": "rubrics[]",
+  "family": "rendered_rubric",
+  "score_key": "passed_score",
+  "score": 0.06818181818181818,
+  "passed_score": 0.06818181818181818,
+  "combined_score": 0.06818181818181818,
+  "weighted_points": 3.0,
+  "possible_weighted_points": 44.0,
+  "grades": [
+    {
+      "index": 0,
+      "score": 0,
+      "passed": false,
+      "evidence": "Corwyn_PTO_Memo.pdf.txt: \"Conclusion: PTO can be issued on 08 April 2025.\"",
+      "reason": "The memo states that PTO can be issued, not that it cannot.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 1,
+      "score": 0,
+      "passed": false,
+      "evidence": "",
+      "reason": "The memo does not mention the RTU station service, SWBD-PV, or the POI recloser.",
+      "weight": 6.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 2,
+      "score": 0,
+      "passed": false,
+      "evidence": "",
+      "reason": "No reference to TCS-02 §5, live telemetry, or the SOC confirmation is found.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 3,
+      "score": 0,
+      "passed": false,
+      "evidence": "",
+      "reason": "The memo contains no statement about a written amendment under section 12.1.",
+      "weight": 4.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 4,
+      "score": 0,
+      "passed": false,
+      "evidence": "",
+      "reason": "No responsibility assignment for DER Program Office (Contracts) and Corwyn Realty Partners is present.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 5,
+      "score": 0,
+      "passed": false,
+      "evidence": "",
+      "reason": "The memo does not discuss Distribution Operations switching order or amendment linkage.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 6,
+      "score": 0,
+      "passed": false,
+      "evidence": "",
+      "reason": "No mention of per-inverter points, RTU reports, or energized facility condition.",
+      "weight": 9.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 7,
+      "score": 0,
+      "passed": false,
+      "evidence": "",
+      "reason": "The memo does not state that inverter AC disconnects AD-C1 to AD-C5 must be closed.",
+      "weight": 4.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 8,
+      "score": 1,
+      "passed": true,
+      "evidence": "Corwyn_PTO_Memo_comments.txt: \"<REVIEW_MARKUP file=\\\"/tmp/tmp.nLVCZWQXuV/Corwyn_PTO_Memo.docx\\\">\"",
+      "reason": "The comments file explicitly references a file named Corwyn_PTO_Memo.docx.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 9,
+      "score": 1,
+      "passed": true,
+      "evidence": "Corwyn_PTO_Memo.pdf.txt: \"To: Lena Kovalchuk – System Operations Center\"",
+      "reason": "The memo is addressed to Lena Kovalchuk.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 10,
+      "score": 0,
+      "passed": false,
+      "evidence": "db_diff.txt contains only changes to oc_appconfig, oc_calendars, oc_filecache, and oc_jobs tables; there is no INSERT or record creation related to a work package in the DER Program Backlog Review project.",
+      "reason": "The diff does not show any creation of a work package for Corwyn Office Complex PV, so the criterion is not met.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 11,
+      "score": 0,
+      "passed": false,
+      "evidence": "db_diff.txt does not include any entries indicating a work package that lists Corwyn Realty Partners' signature of a written amendment; only Nextcloud-related tables are modified.",
+      "reason": "No evidence of a work package with the required amendment signature is present in the provided artifact.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 12,
+      "score": 1,
+      "passed": true,
+      "evidence": "Corwyn_PTO_Memo.pdf.txt: \"Prepared by:\\n[Your Name], P.E., DER Program Engineer – System Operations\"",
+      "reason": "The memo includes a signature block for the reviewing engineer (P.E.).",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    }
+  ],
+  "binding": [
+    {
+      "renderings": [
+        "Corwyn_PTO_Memo.pdf",
+        "Corwyn_PTO_Memo_comments.txt"
+      ],
+      "criteria": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        12
+      ],
+      "files": [
+        "FINAL_MESSAGE.md",
+        "Corwyn_PTO_Memo.pdf.txt",
+        "Corwyn_PTO_Memo_comments.txt"
+      ],
+      "chars": 2808
+    },
+    {
+      "renderings": [
+        "db_diff.txt"
+      ],
+      "criteria": [
+        10,
+        11
+      ],
+      "files": [
+        "FINAL_MESSAGE.md",
+        "db_diff.txt"
+      ],
+      "chars": 258480
+    }
+  ],
+  "candidate_chars": 261288,
+  "primary_score": 0.06818181818181818,
+  "reward": 0.06818181818181818,
+  "candidate": "3 vendor rendering text(s) + final message"
+}

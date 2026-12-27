@@ -1,0 +1,26 @@
+  1/1 Mean: 0.087 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 0:08:05 0:00:00
+adhoc • plebench-serve • openai/gpt-oss-120b:floor
+┏━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━┓
+┃ Trials ┃ Exceptions ┃  Mean ┃
+┡━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━┩
+│      1 │          0 │ 0.087 │
+└────────┴────────────┴───────┘
+
+┏━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━┓
+┃ Reward              ┃ Count ┃
+┡━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━┩
+│ 0.08653846153846154 │     1 │
+└─────────────────────┴───────┘
+
+Job Info
+Total runtime: 8m 5s
+Results written to 
+/home/viji/ple/runs/v66-gptoss-120b-29tasks/fire-test-validation-memo/attempt1/j
+obs/dev/result.json
+Inspect results by running `harbor view 
+/home/viji/ple/runs/v66-gptoss-120b-29tasks/fire-test-validation-memo/attempt1/j
+obs`
+Share results by running `harbor upload 
+/home/viji/ple/runs/v66-gptoss-120b-29tasks/fire-test-validation-memo/attempt1/j
+obs/dev`
+

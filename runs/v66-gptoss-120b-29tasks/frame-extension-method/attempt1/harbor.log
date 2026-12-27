@@ -1,0 +1,27 @@
+  1/1 Mean: 0.159 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 0:08:19 0:00:00
+adhoc • plebench-serve • openai/gpt-oss-120b:floor
+┏━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━┓
+┃ Trials ┃ Exceptions ┃  Mean ┃
+┡━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━┩
+│      1 │          0 │ 0.159 │
+└────────┴────────────┴───────┘
+
+┏━━━━━━━━┳━━━━━━━┓
+┃ Reward ┃ Count ┃
+┡━━━━━━━━╇━━━━━━━┩
+│ 0.1592 │     1 │
+└────────┴───────┘
+
+Job Info
+Total runtime: 8m 19s
+Results written to 
+/home/viji/ple/runs/v66-gptoss-120b-29tasks/frame-extension-method/attempt1/jobs
+/dev/result.json
+Inspect results by running `harbor view 
+/home/viji/ple/runs/v66-gptoss-120b-29tasks/frame-extension-method/attempt1/jobs
+`
+Share results by running `harbor upload 
+/home/viji/ple/runs/v66-gptoss-120b-29tasks/frame-extension-method/attempt1/jobs
+/dev`
+
+17:45:12 - LiteLLM:WARNING: get_model_cost_map.py:449 - LiteLLM: Failed to fetch remote model cost map from https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json: error fetching https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json: upstream request timed out: deadline has elapsed. Falling back to local backup.

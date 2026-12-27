@@ -1,0 +1,7 @@
+== docx_to_pdf: /app/files/CFDME-2025-041_transient_solve_disposition_revA.docx -> CFDME-2025-041_transient_solve_disposition_revA.pdf
+== source Q0ZETUUtMjAyNS0wNDFfdHJhbnNpZW50X3NvbHZlX2Rpc3Bvc2l0aW9uX3JldkEuZG9jeA== for CFDME-2025-041_transient_solve_disposition_revA.pdf
+OK: docx_to_pdf | /tmp/tmp.OMx4qGOvyI/CFDME-2025-041_transient_solve_disposition_revA.docx -> /logs/verifier/renderings/CFDME-2025-041_transient_solve_disposition_revA.pdf (86,023 bytes)
+== status 0 for CFDME-2025-041_transient_solve_disposition_revA.pdf
+/usr/local/lib/python3.13/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+  warnings.warn(
+OK: pdf_to_text | /logs/verifier/renderings/CFDME-2025-041_transient_solve_disposition_revA.pdf -> /logs/verifier/renderings/CFDME-2025-041_transient_solve_disposition_revA.pdf.txt (3,125 chars)

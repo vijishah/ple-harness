@@ -1,0 +1,301 @@
+Harbor session eor-review-corrections__vmMeN89__agent
+task sent: workdir /filesystem, 21600 s left, 0 MCP server(s)
+exec {"command": "python3 - <<'PY'\nimport json, os\nroots = []\nif os.path.isdir('/filesystem'):\n    for d in sorted(os.listdir('/filesystem')):\n        fp = os.path.join('/filesystem', d)\n        if os.path.isdir(fp):\n            roots.append(fp)\nprint(json.dumps({'fs_roots': roots, 'cwd': os.getcwd()}))\nPY", "timeout_sec": 30} -> 'exit_code=0\n{"fs_roots": ["/filesystem/dc_structural__eor_revision__blind"], "cwd": "/filesystem"}\n' (0.3s)
+exec {"command": "python3 - <<'PY'\nimport json, os\nroots = ['/filesystem/dc_structural__eor_revision__blind']\nskip = ['.git', '.venv', '__pycache__', 'bin', 'boot', 'dev', 'etc', 'lib', 'lib64', 'node_modules', 'proc', 'root', 'run', 'sbin', 'sys', 'usr', 'var', 'venv']\nfiles, seen = [], set()\nfor r in roots:\n    if not os.path.isdir(r):\n        continue\n    for dp, dns, fns in os.walk(r):\n        dns[:] = [d for d in dns if d not in skip and not d.startswith('.cache')]\n        for fn in so -> 'exit_code=0\n94\n' (0.3s)
+read_file {"path": "/tmp/_ple_files_1.json"} -> '10155 bytes\n[["/filesystem/dc_structural__eor_revision__blind/task.md", 14036], ["/filesystem/dc_structural__eor_revision__blind/output/.keep", 0], ["/filesystem/dc_structural__eor_revision__blind/project/drawings/README.txt", 1687], ["/filesystem/dc_structural__eor_revision__blind/project/drawings/' (0.2s)
+exec {"command": "rm -f '/tmp/_ple_files_1.json'", "timeout_sec": 15} -> 'exit_code=0\n' (0.3s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/task.md"} -> '14036 bytes\nYou are working in `/filesystem/dc_structural__eor_revision__blind`. Read the task materials there first. Write the final deliverable to `/filesystem/dc_structural__eor_revision__blind/output/submission.zip`.\n\nCreate a complete submission early, then improve it in place. The last file on' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/output/.keep"} -> '0 bytes\n' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/drawings/README.txt"} -> '1687 bytes\nDrawing sheets - work order 74213\n==================================\n\nbp2_current/    the issue of the BP-2 drawing set that is out for bid, with the Engineer of Record\n                markups from the design review laid on it.\nbp3_current/    the certified BP-3 final design set, with the' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/drawings/bp3_current/74213_BP-3_A-001.pdf"} -> '32014 bytes\n%PDF-1.7\n%µ¶\n% Written by MuPDF 1.28.2\n\n1 0 obj\n<</Type/Catalog/Pages 2 0 R/Info<</Producer(MuPDF 1.28.2)>>/OCProperties<</OCGs[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/D<</ON[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/OFF[]/Order[3 0 R 4 0 R 5 0 R 6 0 R 7 0' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/drawings/bp3_current/74213_BP-3_A-002.pdf"} -> '24054 bytes\n%PDF-1.7\n%µ¶\n% Written by MuPDF 1.28.2\n\n1 0 obj\n<</Type/Catalog/Pages 2 0 R/Info<</Producer(MuPDF 1.28.2)>>/OCProperties<</OCGs[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/D<</ON[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/OFF[]/Order[3 0 R 4 0 R 5 0 R 6 0 R 7 0' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/drawings/bp3_current/74213_BP-3_A-101.pdf"} -> '38133 bytes\n%PDF-1.7\n%µ¶\n% Written by MuPDF 1.28.2\n\n1 0 obj\n<</Type/Catalog/Pages 2 0 R/Info<</Producer(MuPDF 1.28.2)>>/OCProperties<</OCGs[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/D<</ON[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/OFF[]/Order[3 0 R 4 0 R 5 0 R 6 0 R 7 0' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/drawings/bp3_current/74213_BP-3_A-102.pdf"} -> '21477 bytes\n%PDF-1.7\n%µ¶\n% Written by MuPDF 1.28.2\n\n1 0 obj\n<</Type/Catalog/Pages 2 0 R/Info<</Producer(MuPDF 1.28.2)>>/OCProperties<</OCGs[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/D<</ON[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/OFF[]/Order[3 0 R 4 0 R 5 0 R 6 0 R 7 0' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/drawings/bp3_current/74213_BP-3_A-201.pdf"} -> '24858 bytes\n%PDF-1.7\n%µ¶\n% Written by MuPDF 1.28.2\n\n1 0 obj\n<</Type/Catalog/Pages 2 0 R/Info<</Producer(MuPDF 1.28.2)>>/OCProperties<</OCGs[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/D<</ON[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/OFF[]/Order[3 0 R 4 0 R 5 0 R 6 0 R 7 0' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/drawings/bp3_current/74213_BP-3_A-301.pdf"} -> '33658 bytes\n%PDF-1.7\n%µ¶\n% Written by MuPDF 1.28.2\n\n1 0 obj\n<</Type/Catalog/Pages 2 0 R/Info<</Producer(MuPDF 1.28.2)>>/OCProperties<</OCGs[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/D<</ON[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/OFF[]/Order[3 0 R 4 0 R 5 0 R 6 0 R 7 0' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/drawings/bp3_current/74213_BP-3_A-401.pdf"} -> '19899 bytes\n%PDF-1.7\n%µ¶\n% Written by MuPDF 1.28.2\n\n1 0 obj\n<</Type/Catalog/Pages 2 0 R/Info<</Producer(MuPDF 1.28.2)>>/OCProperties<</OCGs[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/D<</ON[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/OFF[]/Order[3 0 R 4 0 R 5 0 R 6 0 R 7 0' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/drawings/bp3_current/74213_BP-3_A-501.pdf"} -> '28652 bytes\n%PDF-1.7\n%µ¶\n% Written by MuPDF 1.28.2\n\n1 0 obj\n<</Type/Catalog/Pages 2 0 R/Info<</Producer(MuPDF 1.28.2)>>/OCProperties<</OCGs[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/D<</ON[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/OFF[]/Order[3 0 R 4 0 R 5 0 R 6 0 R 7 0' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/drawings/bp3_current/74213_BP-3_A-502.pdf"} -> '25131 bytes\n%PDF-1.7\n%µ¶\n% Written by MuPDF 1.28.2\n\n1 0 obj\n<</Type/Catalog/Pages 2 0 R/Info<</Producer(MuPDF 1.28.2)>>/OCProperties<</OCGs[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/D<</ON[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/OFF[]/Order[3 0 R 4 0 R 5 0 R 6 0 R 7 0' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/drawings/bp3_current/74213_BP-3_E-101.pdf"} -> '20838 bytes\n%PDF-1.7\n%µ¶\n% Written by MuPDF 1.28.2\n\n1 0 obj\n<</Type/Catalog/Pages 2 0 R/Info<</Producer(MuPDF 1.28.2)>>/OCProperties<</OCGs[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/D<</ON[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/OFF[]/Order[3 0 R 4 0 R 5 0 R 6 0 R 7 0' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/drawings/bp3_current/74213_BP-3_E-102.pdf"} -> '20446 bytes\n%PDF-1.7\n%µ¶\n% Written by MuPDF 1.28.2\n\n1 0 obj\n<</Type/Catalog/Pages 2 0 R/Info<</Producer(MuPDF 1.28.2)>>/OCProperties<</OCGs[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/D<</ON[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/OFF[]/Order[3 0 R 4 0 R 5 0 R 6 0 R 7 0' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/drawings/bp3_current/74213_BP-3_E-501.pdf"} -> '24574 bytes\n%PDF-1.7\n%µ¶\n% Written by MuPDF 1.28.2\n\n1 0 obj\n<</Type/Catalog/Pages 2 0 R/Info<</Producer(MuPDF 1.28.2)>>/OCProperties<</OCGs[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/D<</ON[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/OFF[]/Order[3 0 R 4 0 R 5 0 R 6 0 R 7 0' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/drawings/bp3_current/74213_BP-3_G-001.pdf"} -> '18891 bytes\n%PDF-1.7\n%µ¶\n% Written by MuPDF 1.28.2\n\n1 0 obj\n<</Type/Catalog/Pages 2 0 R/Info<</Producer(MuPDF 1.28.2)>>/OCProperties<</OCGs[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/D<</ON[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/OFF[]/Order[3 0 R 4 0 R 5 0 R 6 0 R 7 0' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/drawings/bp3_current/74213_BP-3_GI-001.pdf"} -> '18899 bytes\n%PDF-1.7\n%µ¶\n% Written by MuPDF 1.28.2\n\n1 0 obj\n<</Type/Catalog/Pages 2 0 R/Info<</Producer(MuPDF 1.28.2)>>/OCProperties<</OCGs[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/D<</ON[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/OFF[]/Order[3 0 R 4 0 R 5 0 R 6 0 R 7 0' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/drawings/bp3_current/74213_BP-3_M-101.pdf"} -> '32783 bytes\n%PDF-1.7\n%µ¶\n% Written by MuPDF 1.28.2\n\n1 0 obj\n<</Type/Catalog/Pages 2 0 R/Info<</Producer(MuPDF 1.28.2)>>/OCProperties<</OCGs[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/D<</ON[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/OFF[]/Order[3 0 R 4 0 R 5 0 R 6 0 R 7 0' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/drawings/bp3_current/74213_BP-3_M-301.pdf"} -> '20765 bytes\n%PDF-1.7\n%µ¶\n% Written by MuPDF 1.28.2\n\n1 0 obj\n<</Type/Catalog/Pages 2 0 R/Info<</Producer(MuPDF 1.28.2)>>/OCProperties<</OCGs[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/D<</ON[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/OFF[]/Order[3 0 R 4 0 R 5 0 R 6 0 R 7 0' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/drawings/bp3_current/74213_BP-3_M-501.pdf"} -> '23398 bytes\n%PDF-1.7\n%µ¶\n% Written by MuPDF 1.28.2\n\n1 0 obj\n<</Type/Catalog/Pages 2 0 R/Info<</Producer(MuPDF 1.28.2)>>/OCProperties<</OCGs[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/D<</ON[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/OFF[]/Order[3 0 R 4 0 R 5 0 R 6 0 R 7 0' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/drawings/bp3_current/74213_BP-3_S-101.pdf"} -> '22098 bytes\n%PDF-1.7\n%µ¶\n% Written by MuPDF 1.28.2\n\n1 0 obj\n<</Type/Catalog/Pages 2 0 R/Info<</Producer(MuPDF 1.28.2)>>/OCProperties<</OCGs[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/D<</ON[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/OFF[]/Order[3 0 R 4 0 R 5 0 R 6 0 R 7 0' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/drawings/bp3_current/74213_BP-3_S-102.pdf"} -> '21676 bytes\n%PDF-1.7\n%µ¶\n% Written by MuPDF 1.28.2\n\n1 0 obj\n<</Type/Catalog/Pages 2 0 R/Info<</Producer(MuPDF 1.28.2)>>/OCProperties<</OCGs[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/D<</ON[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/OFF[]/Order[3 0 R 4 0 R 5 0 R 6 0 R 7 0' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/drawings/bp3_current/74213_BP-3_S-301.pdf"} -> '25230 bytes\n%PDF-1.7\n%µ¶\n% Written by MuPDF 1.28.2\n\n1 0 obj\n<</Type/Catalog/Pages 2 0 R/Info<</Producer(MuPDF 1.28.2)>>/OCProperties<</OCGs[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/D<</ON[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/OFF[]/Order[3 0 R 4 0 R 5 0 R 6 0 R 7 0' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/drawings/bp3_current/74213_BP-3_S-501.pdf"} -> '27560 bytes\n%PDF-1.7\n%µ¶\n% Written by MuPDF 1.28.2\n\n1 0 obj\n<</Type/Catalog/Pages 2 0 R/Info<</Producer(MuPDF 1.28.2)>>/OCProperties<</OCGs[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/D<</ON[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/OFF[]/Order[3 0 R 4 0 R 5 0 R 6 0 R 7 0' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/drawings/bp3_current/74213_BP-3_T-101.pdf"} -> '21067 bytes\n%PDF-1.7\n%µ¶\n% Written by MuPDF 1.28.2\n\n1 0 obj\n<</Type/Catalog/Pages 2 0 R/Info<</Producer(MuPDF 1.28.2)>>/OCProperties<</OCGs[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/D<</ON[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/OFF[]/Order[3 0 R 4 0 R 5 0 R 6 0 R 7 0' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/drawings/bp3_current/74213_BP-3_T-501.pdf"} -> '24278 bytes\n%PDF-1.7\n%µ¶\n% Written by MuPDF 1.28.2\n\n1 0 obj\n<</Type/Catalog/Pages 2 0 R/Info<</Producer(MuPDF 1.28.2)>>/OCProperties<</OCGs[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/D<</ON[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/OFF[]/Order[3 0 R 4 0 R 5 0 R 6 0 R 7 0' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/drawings/superseded/74213_BP-2_M-101_90pct_SUPERSEDED.pdf"} -> '24303 bytes\n%PDF-1.7\n%µ¶\n% Written by MuPDF 1.28.2\n\n1 0 obj\n<</Type/Catalog/Pages 2 0 R/Info<</Producer(MuPDF 1.28.2)>>/OCProperties<</OCGs[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/D<</ON[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/OFF[]/Order[3 0 R 4 0 R 5 0 R 6 0 R 7 0' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/drawings/superseded/74213_BP-2_S-101_90pct_SUPERSEDED.pdf"} -> '24294 bytes\n%PDF-1.7\n%µ¶\n% Written by MuPDF 1.28.2\n\n1 0 obj\n<</Type/Catalog/Pages 2 0 R/Info<</Producer(MuPDF 1.28.2)>>/OCProperties<</OCGs[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/D<</ON[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/OFF[]/Order[3 0 R 4 0 R 5 0 R 6 0 R 7 0' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/drawings/superseded/74213_BP-2_S-102_90pct_SUPERSEDED.pdf"} -> '23909 bytes\n%PDF-1.7\n%µ¶\n% Written by MuPDF 1.28.2\n\n1 0 obj\n<</Type/Catalog/Pages 2 0 R/Info<</Producer(MuPDF 1.28.2)>>/OCProperties<</OCGs[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/D<</ON[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/OFF[]/Order[3 0 R 4 0 R 5 0 R 6 0 R 7 0' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/drawings/superseded/74213_BP-3_A-501_60pct_SUPERSEDED.pdf"} -> '26864 bytes\n%PDF-1.7\n%µ¶\n% Written by MuPDF 1.28.2\n\n1 0 obj\n<</Type/Catalog/Pages 2 0 R/Info<</Producer(MuPDF 1.28.2)>>/OCProperties<</OCGs[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/D<</ON[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/OFF[]/Order[3 0 R 4 0 R 5 0 R 6 0 R 7 0' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/drawings/superseded/74213_BP-3_T-501_60pct_SUPERSEDED.pdf"} -> '23943 bytes\n%PDF-1.7\n%µ¶\n% Written by MuPDF 1.28.2\n\n1 0 obj\n<</Type/Catalog/Pages 2 0 R/Info<</Producer(MuPDF 1.28.2)>>/OCProperties<</OCGs[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/D<</ON[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/OFF[]/Order[3 0 R 4 0 R 5 0 R 6 0 R 7 0' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/drawings/record_fy23/55210_FY23CUP_M-501_RECORD.pdf"} -> '30589 bytes\n%PDF-1.7\n%µ¶\n% Written by MuPDF 1.28.2\n\n1 0 obj\n<</Type/Catalog/Pages 2 0 R/Info<</Producer(MuPDF 1.28.2)>>/OCProperties<</OCGs[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/D<</ON[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/OFF[]/Order[3 0 R 4 0 R 5 0 R 6 0 R 7 0' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/drawings/record_fy23/55210_FY23CUP_S-501_RECORD.pdf"} -> '30592 bytes\n%PDF-1.7\n%µ¶\n% Written by MuPDF 1.28.2\n\n1 0 obj\n<</Type/Catalog/Pages 2 0 R/Info<</Producer(MuPDF 1.28.2)>>/OCProperties<</OCGs[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/D<</ON[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/OFF[]/Order[3 0 R 4 0 R 5 0 R 6 0 R 7 0' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/drawings/bp2_current/74213_BP-2_C-101.pdf"} -> '26372 bytes\n%PDF-1.7\n%µ¶\n% Written by MuPDF 1.28.2\n\n1 0 obj\n<</Type/Catalog/Pages 2 0 R/Info<</Producer(MuPDF 1.28.2)>>/OCProperties<</OCGs[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/D<</ON[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/OFF[]/Order[3 0 R 4 0 R 5 0 R 6 0 R 7 0' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/drawings/bp2_current/74213_BP-2_C-102.pdf"} -> '34668 bytes\n%PDF-1.7\n%µ¶\n% Written by MuPDF 1.28.2\n\n1 0 obj\n<</Type/Catalog/Pages 2 0 R/Info<</Producer(MuPDF 1.28.2)>>/OCProperties<</OCGs[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/D<</ON[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/OFF[]/Order[3 0 R 4 0 R 5 0 R 6 0 R 7 0' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/drawings/bp2_current/74213_BP-2_C-301.pdf"} -> '21755 bytes\n%PDF-1.7\n%µ¶\n% Written by MuPDF 1.28.2\n\n1 0 obj\n<</Type/Catalog/Pages 2 0 R/Info<</Producer(MuPDF 1.28.2)>>/OCProperties<</OCGs[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/D<</ON[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/OFF[]/Order[3 0 R 4 0 R 5 0 R 6 0 R 7 0' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/drawings/bp2_current/74213_BP-2_C-501.pdf"} -> '28630 bytes\n%PDF-1.7\n%µ¶\n% Written by MuPDF 1.28.2\n\n1 0 obj\n<</Type/Catalog/Pages 2 0 R/Info<</Producer(MuPDF 1.28.2)>>/OCProperties<</OCGs[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/D<</ON[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/OFF[]/Order[3 0 R 4 0 R 5 0 R 6 0 R 7 0' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/drawings/bp2_current/74213_BP-2_E-001.pdf"} -> '21040 bytes\n%PDF-1.7\n%µ¶\n% Written by MuPDF 1.28.2\n\n1 0 obj\n<</Type/Catalog/Pages 2 0 R/Info<</Producer(MuPDF 1.28.2)>>/OCProperties<</OCGs[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/D<</ON[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/OFF[]/Order[3 0 R 4 0 R 5 0 R 6 0 R 7 0' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/drawings/bp2_current/74213_BP-2_E-002.pdf"} -> '20164 bytes\n%PDF-1.7\n%µ¶\n% Written by MuPDF 1.28.2\n\n1 0 obj\n<</Type/Catalog/Pages 2 0 R/Info<</Producer(MuPDF 1.28.2)>>/OCProperties<</OCGs[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/D<</ON[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/OFF[]/Order[3 0 R 4 0 R 5 0 R 6 0 R 7 0' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/drawings/bp2_current/74213_BP-2_E-004.pdf"} -> '29579 bytes\n%PDF-1.7\n%µ¶\n% Written by MuPDF 1.28.2\n\n1 0 obj\n<</Type/Catalog/Pages 2 0 R/Info<</Producer(MuPDF 1.28.2)>>/OCProperties<</OCGs[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/D<</ON[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/OFF[]/Order[3 0 R 4 0 R 5 0 R 6 0 R 7 0' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/drawings/bp2_current/74213_BP-2_E-101.pdf"} -> '23579 bytes\n%PDF-1.7\n%µ¶\n% Written by MuPDF 1.28.2\n\n1 0 obj\n<</Type/Catalog/Pages 2 0 R/Info<</Producer(MuPDF 1.28.2)>>/OCProperties<</OCGs[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/D<</ON[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/OFF[]/Order[3 0 R 4 0 R 5 0 R 6 0 R 7 0' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/drawings/bp2_current/74213_BP-2_E-501.pdf"} -> '24645 bytes\n%PDF-1.7\n%µ¶\n% Written by MuPDF 1.28.2\n\n1 0 obj\n<</Type/Catalog/Pages 2 0 R/Info<</Producer(MuPDF 1.28.2)>>/OCProperties<</OCGs[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/D<</ON[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/OFF[]/Order[3 0 R 4 0 R 5 0 R 6 0 R 7 0' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/drawings/bp2_current/74213_BP-2_G-001.pdf"} -> '20153 bytes\n%PDF-1.7\n%µ¶\n% Written by MuPDF 1.28.2\n\n1 0 obj\n<</Type/Catalog/Pages 2 0 R/Info<</Producer(MuPDF 1.28.2)>>/OCProperties<</OCGs[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/D<</ON[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/OFF[]/Order[3 0 R 4 0 R 5 0 R 6 0 R 7 0' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/drawings/bp2_current/74213_BP-2_GI-001.pdf"} -> '20154 bytes\n%PDF-1.7\n%µ¶\n% Written by MuPDF 1.28.2\n\n1 0 obj\n<</Type/Catalog/Pages 2 0 R/Info<</Producer(MuPDF 1.28.2)>>/OCProperties<</OCGs[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/D<</ON[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/OFF[]/Order[3 0 R 4 0 R 5 0 R 6 0 R 7 0' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/drawings/bp2_current/74213_BP-2_GI-002.pdf"} -> '21000 bytes\n%PDF-1.7\n%µ¶\n% Written by MuPDF 1.28.2\n\n1 0 obj\n<</Type/Catalog/Pages 2 0 R/Info<</Producer(MuPDF 1.28.2)>>/OCProperties<</OCGs[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/D<</ON[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/OFF[]/Order[3 0 R 4 0 R 5 0 R 6 0 R 7 0' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/drawings/bp2_current/74213_BP-2_M-001.pdf"} -> '29998 bytes\n%PDF-1.7\n%µ¶\n% Written by MuPDF 1.28.2\n\n1 0 obj\n<</Type/Catalog/Pages 2 0 R/Info<</Producer(MuPDF 1.28.2)>>/OCProperties<</OCGs[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/D<</ON[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/OFF[]/Order[3 0 R 4 0 R 5 0 R 6 0 R 7 0' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/drawings/bp2_current/74213_BP-2_M-002.pdf"} -> '20169 bytes\n%PDF-1.7\n%µ¶\n% Written by MuPDF 1.28.2\n\n1 0 obj\n<</Type/Catalog/Pages 2 0 R/Info<</Producer(MuPDF 1.28.2)>>/OCProperties<</OCGs[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/D<</ON[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/OFF[]/Order[3 0 R 4 0 R 5 0 R 6 0 R 7 0' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/drawings/bp2_current/74213_BP-2_M-003.pdf"} -> '19736 bytes\n%PDF-1.7\n%µ¶\n% Written by MuPDF 1.28.2\n\n1 0 obj\n<</Type/Catalog/Pages 2 0 R/Info<</Producer(MuPDF 1.28.2)>>/OCProperties<</OCGs[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/D<</ON[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/OFF[]/Order[3 0 R 4 0 R 5 0 R 6 0 R 7 0' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/drawings/bp2_current/74213_BP-2_M-101.pdf"} -> '27343 bytes\n%PDF-1.7\n%µ¶\n% Written by MuPDF 1.28.2\n\n1 0 obj\n<</Type/Catalog/Pages 2 0 R/Info<</Producer(MuPDF 1.28.2)>>/OCProperties<</OCGs[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/D<</ON[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/OFF[]/Order[3 0 R 4 0 R 5 0 R 6 0 R 7 0' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/drawings/bp2_current/74213_BP-2_M-102.pdf"} -> '21770 bytes\n%PDF-1.7\n%µ¶\n% Written by MuPDF 1.28.2\n\n1 0 obj\n<</Type/Catalog/Pages 2 0 R/Info<</Producer(MuPDF 1.28.2)>>/OCProperties<</OCGs[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/D<</ON[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/OFF[]/Order[3 0 R 4 0 R 5 0 R 6 0 R 7 0' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/drawings/bp2_current/74213_BP-2_M-301.pdf"} -> '27316 bytes\n%PDF-1.7\n%µ¶\n% Written by MuPDF 1.28.2\n\n1 0 obj\n<</Type/Catalog/Pages 2 0 R/Info<</Producer(MuPDF 1.28.2)>>/OCProperties<</OCGs[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/D<</ON[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/OFF[]/Order[3 0 R 4 0 R 5 0 R 6 0 R 7 0' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/drawings/bp2_current/74213_BP-2_M-401.pdf"} -> '22687 bytes\n%PDF-1.7\n%µ¶\n% Written by MuPDF 1.28.2\n\n1 0 obj\n<</Type/Catalog/Pages 2 0 R/Info<</Producer(MuPDF 1.28.2)>>/OCProperties<</OCGs[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/D<</ON[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/OFF[]/Order[3 0 R 4 0 R 5 0 R 6 0 R 7 0' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/drawings/bp2_current/74213_BP-2_M-501.pdf"} -> '32704 bytes\n%PDF-1.7\n%µ¶\n% Written by MuPDF 1.28.2\n\n1 0 obj\n<</Type/Catalog/Pages 2 0 R/Info<</Producer(MuPDF 1.28.2)>>/OCProperties<</OCGs[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/D<</ON[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/OFF[]/Order[3 0 R 4 0 R 5 0 R 6 0 R 7 0' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/drawings/bp2_current/74213_BP-2_M-502.pdf"} -> '24651 bytes\n%PDF-1.7\n%µ¶\n% Written by MuPDF 1.28.2\n\n1 0 obj\n<</Type/Catalog/Pages 2 0 R/Info<</Producer(MuPDF 1.28.2)>>/OCProperties<</OCGs[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/D<</ON[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/OFF[]/Order[3 0 R 4 0 R 5 0 R 6 0 R 7 0' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/drawings/bp2_current/74213_BP-2_S-001.pdf"} -> '19722 bytes\n%PDF-1.7\n%µ¶\n% Written by MuPDF 1.28.2\n\n1 0 obj\n<</Type/Catalog/Pages 2 0 R/Info<</Producer(MuPDF 1.28.2)>>/OCProperties<</OCGs[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/D<</ON[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/OFF[]/Order[3 0 R 4 0 R 5 0 R 6 0 R 7 0' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/drawings/bp2_current/74213_BP-2_S-002.pdf"} -> '20402 bytes\n%PDF-1.7\n%µ¶\n% Written by MuPDF 1.28.2\n\n1 0 obj\n<</Type/Catalog/Pages 2 0 R/Info<</Producer(MuPDF 1.28.2)>>/OCProperties<</OCGs[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/D<</ON[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/OFF[]/Order[3 0 R 4 0 R 5 0 R 6 0 R 7 0' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/drawings/bp2_current/74213_BP-2_S-101.pdf"} -> '27927 bytes\n%PDF-1.7\n%µ¶\n% Written by MuPDF 1.28.2\n\n1 0 obj\n<</Type/Catalog/Pages 2 0 R/Info<</Producer(MuPDF 1.28.2)>>/OCProperties<</OCGs[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/D<</ON[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/OFF[]/Order[3 0 R 4 0 R 5 0 R 6 0 R 7 0' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/drawings/bp2_current/74213_BP-2_S-102.pdf"} -> '25806 bytes\n%PDF-1.7\n%µ¶\n% Written by MuPDF 1.28.2\n\n1 0 obj\n<</Type/Catalog/Pages 2 0 R/Info<</Producer(MuPDF 1.28.2)>>/OCProperties<</OCGs[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/D<</ON[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/OFF[]/Order[3 0 R 4 0 R 5 0 R 6 0 R 7 0' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/drawings/bp2_current/74213_BP-2_S-201.pdf"} -> '27773 bytes\n%PDF-1.7\n%µ¶\n% Written by MuPDF 1.28.2\n\n1 0 obj\n<</Type/Catalog/Pages 2 0 R/Info<</Producer(MuPDF 1.28.2)>>/OCProperties<</OCGs[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/D<</ON[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/OFF[]/Order[3 0 R 4 0 R 5 0 R 6 0 R 7 0' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/drawings/bp2_current/74213_BP-2_S-301.pdf"} -> '26248 bytes\n%PDF-1.7\n%µ¶\n% Written by MuPDF 1.28.2\n\n1 0 obj\n<</Type/Catalog/Pages 2 0 R/Info<</Producer(MuPDF 1.28.2)>>/OCProperties<</OCGs[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/D<</ON[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/OFF[]/Order[3 0 R 4 0 R 5 0 R 6 0 R 7 0' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/drawings/bp2_current/74213_BP-2_S-501.pdf"} -> '32385 bytes\n%PDF-1.7\n%µ¶\n% Written by MuPDF 1.28.2\n\n1 0 obj\n<</Type/Catalog/Pages 2 0 R/Info<</Producer(MuPDF 1.28.2)>>/OCProperties<</OCGs[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/D<</ON[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/OFF[]/Order[3 0 R 4 0 R 5 0 R 6 0 R 7 0' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/drawings/bp2_current/74213_BP-2_S-502.pdf"} -> '36474 bytes\n%PDF-1.7\n%µ¶\n% Written by MuPDF 1.28.2\n\n1 0 obj\n<</Type/Catalog/Pages 2 0 R/Info<</Producer(MuPDF 1.28.2)>>/OCProperties<</OCGs[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/D<</ON[3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]/OFF[]/Order[3 0 R 4 0 R 5 0 R 6 0 R 7 0' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/standards/aec_cad_standard_r6_0_tr_12_6_SUPERSEDED.pdf"} -> '1874273 bytes\n%PDF-1.6\n%µ¶\n% Written by MuPDF 1.28.2\n\n1 0 obj\n<</Type/Page/Annots 383 0 R/Contents 2 0 R/CropBox[0 0 612 792]/MediaBox[0 0 612 792]/Parent 3382 0 R/Resources<</ColorSpace<</CS0 3437 0 R>>/ExtGState<</GS0 430 0 R/GS1 3438 0 R/GS2 3439 0 R>>/Font<</TT0 437 0 R/TT1 3444 0 R/TT2 433 0 R>' (0.3s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/standards/aec_cad_standard_r6_2_sr_24_3.pdf"} -> '1920606 bytes\n%PDF-1.6\n%µ¶\n% Written by MuPDF 1.28.2\n\n1 0 obj\n<</Type/Page/Annots 154 0 R/Contents 2 0 R/CropBox[0 0 612 792]/MediaBox[0 0 612 792]/Parent 4162 0 R/Resources<</Font<</TT0 186 0 R/TT1 184 0 R/TT2 189 0 R/TT3 4206 0 R>>/ProcSet[/PDF/Text]>>/Rotate 0/StructParents 1/Tabs/S>>\nendobj\n\n2 0' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/standards/aec_graphics_standard_r2_2_sr_23_1.pdf"} -> '5828238 bytes\n%PDF-1.6\n%µ¶\n% Written by MuPDF 1.28.2\n\n1 0 obj\n<</Type/Page/Annots 392 0 R/Contents 2 0 R/CropBox[0 0 612 792]/MediaBox[0 0 612 792]/Parent 3391 0 R/Resources<</Font<</TT0 3439 0 R/TT1 3443 0 R/TT2 460 0 R/TT3 458 0 R/TT4 461 0 R>>/ProcSet[/PDF/Text]>>/Rotate 0/StructParents 1/Tabs/S>' (0.3s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/standards/er_1110_1_8159_drchecks.pdf"} -> '88235 bytes\n%PDF-1.6\n%µ¶\n% Written by MuPDF 1.28.2\n\n1 0 obj\n<</Type/Metadata/Subtype/XML/Length 3954>>\nstream\n<?xpacket begin="\ufeff" id="W5M0MpCehiHzreSzNTczkc9d"?>\n<x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="Adobe XMP Core 5.2-c001 63.139439, 2010/09/27-13:37:26        ">\n   <rdf:RDF xmlns:rdf="http:' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/standards/er_1165_2_217_review_policy.pdf"} -> '1382309 bytes\n%PDF-1.7\n%µ¶\n% Written by MuPDF 1.28.2\n\n1 0 obj\n<</Type/Page/Contents 2 0 R/CropBox[0 0 612 792]/MediaBox[0 0 612 792]/Parent 3451 0 R/Resources<</Font<</C2_0 3507 0 R/TT0 3513 0 R>>/ProcSet[/PDF/Text]>>/Rotate 0/StructParents 1/Tabs/S>>\nendobj\n\n2 0 obj\n<</Filter/FlateDecode/Length 301' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/standards/er_415_1_11_bcoes_reviews.pdf"} -> '433735 bytes\n%PDF-1.6\n%µ¶\n% Written by MuPDF 1.28.2\n\n1 0 obj\n<</Type/Page/Contents 2 0 R/CropBox[0 0 612 792]/MediaBox[0 0 612 792]/Parent 2703 0 R/Resources<<>>/Rotate 0>>\nendobj\n\n2 0 obj\n<</Length 8/Filter/FlateDecode>>\nstream\nx�\x03\x00\x00\x00\x00\x01\nendstream\nendobj\n\n3 0 obj\n<</Type/Page/Contents 4 0 R/CropBox[' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/standards/erdc_itl_sr_21_6_record_package_guidance.pdf"} -> '1327279 bytes\n%PDF-1.4\n%µ¶\n% Written by MuPDF 1.28.2\n\n1 0 obj\n<</Type/Page/Annots 2 0 R/Contents 3 0 R/CropBox[0 0 612 792]/MediaBox[0 0 612 792]/Parent 208 0 R/Resources<</ColorSpace<</CS0 1015 0 R>>/ExtGState<</GS0 99 0 R/GS1 102 0 R/GS2 1016 0 R/GS3 1017 0 R>>/Font<</TT0 96 0 R/TT1 1021 0 R/TT2 1' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/standards/fc_1_300_09n_2024_change1.pdf"} -> '2569053 bytes\n%PDF-1.6\n%µ¶\n% Written by MuPDF 1.28.2\n\n1 0 obj\n<</Type/Page/Contents 2 0 R/CropBox[0 0 612 792]/MediaBox[0 0 612 792]/Parent 10802 0 R/Resources<</Font<</TT0 10865 0 R/TT1 10867 0 R/TT2 590 0 R>>>>/Rotate 0/StructParents 1/Tabs/S>>\nendobj\n\n2 0 obj\n<</Filter/FlateDecode/Length 513>>\nst' (0.3s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/standards/gsa_pbs_cad_standard_2021_owner_legacy.pdf"} -> '178947 bytes\n%PDF-1.6\n%µ¶\n% Written by MuPDF 1.28.2\n\n1 0 obj\n<</Type/Page/Contents 2 0 R/CropBox[0 0 612 792]/MediaBox[0 0 612 792]/Parent 405 0 R/Resources<</ColorSpace<</CS0 431 0 R>>/Font<</C2_0 19 0 R/C2_1 442 0 R/TT0 444 0 R/TT1 18 0 R>>/ProcSet[/PDF/Text]>>/Rotate 0/StructParents 3>>\nendobj\n\n2' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/standards/ufc_1_300_09n_2005_change7_CANCELLED.pdf"} -> '963343 bytes\n%PDF-1.6\n%µ¶\n% Written by MuPDF 1.28.2\n\n1 0 obj\n<</Type/Page/Contents 2 0 R/CropBox[0 0 612 792]/MediaBox[0 0 612 792]/Parent 3376 0 R/Resources<</ColorSpace<</CS0 3409 0 R>>/ExtGState<</GS0 3412 0 R>>/Font<</TT0 3414 0 R/TT1 3416 0 R>>/ProcSet[/PDF/Text]/XObject<</Fm0 200 0 R>>>>/Rotat' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/correspondence/co_memo_change_numbers_and_issue.docx"} -> '38182 bytes\nPK\x03\x04\x14\x00\x00\x00\x08\x00�%\x1a]�R���\x01\x00\x00�\x06\x00\x00\x13\x00\x00\x00[Content_Types].xml��MO�@\x10���\x15�/> {C\x0f\x15��p(p,�\x1aD���8Y�/�L\x02���:�U�P�\x06.����}\x1e۲=�|�&[CD�]]�W�"\x03�|�ݢ.�f7�E�!I�H�\x1d��\x06���|\x19�6\x010��:_\x12��B�Z��X�\x00�\'��V\x12\x1fƅ\x08R=�\x05����7��#pTR��\'�+h��Pv��\x7fw"�C�E���.&V�k�\n��8��`�UF�`���s�v�+�rgUq����\x0ex�\x0bo\x10��m�.w�W3�\x06����SZ�\x12j���ok�&���\x03�W�n;' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/correspondence/ppi_rfi_log.xlsx"} -> '5303 bytes\nPK\x03\x04\x14\x00\x00\x00\x08\x00�%\x1a]F�MH�\x00\x00\x00�\x00\x00\x00\x10\x00\x00\x00docProps/app.xmlM�M\x0b�0\x0c\x06�Rv���\x1e�\x0eD=����.u��)m����\x04?nyy�\x1b�.�"&��E�.�m32�\r@�#�>�ʡ���{�1݁��\x1a\x0f�\x1f\x1e\x03âm׀�1\x0c8�ⷰ��.FguϖBw�:Q&��X4:�\'\x1f��\x1c\n\x10�z%>�\x13K9�+\x05��S�\x15S���o�d\x05�\x07�\x17PK\x03\x04\x14\x00\x00\x00\x08\x00�%\x1a]GM�$�\x00\x00\x00+\x02\x00\x00\x11\x00\x00\x00docProps/core.xml͒�j�0\x0c�_e��(I�PL��FO\x1d\x0cV����jk\x1a���H��K�6el\x0f���ߟ>�\x1a�r\x01_��' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/correspondence/production_rate_schedule.xlsx"} -> '7155 bytes\nPK\x03\x04\x14\x00\x00\x00\x08\x00�%\x1a]F�MH�\x00\x00\x00�\x00\x00\x00\x10\x00\x00\x00docProps/app.xmlM�M\x0b�0\x0c\x06�Rv���\x1e�\x0eD=����.u��)m����\x04?nyy�\x1b�.�"&��E�.�m32�\r@�#�>�ʡ���{�1݁��\x1a\x0f�\x1f\x1e\x03âm׀�1\x0c8�ⷰ��.FguϖBw�:Q&��X4:�\'\x1f��\x1c\n\x10�z%>�\x13K9�+\x05��S�\x15S���o�d\x05�\x07�\x17PK\x03\x04\x14\x00\x00\x00\x08\x00�%\x1a]GM�$�\x00\x00\x00+\x02\x00\x00\x11\x00\x00\x00docProps/core.xml͒�j�0\x0c�_e��(I�PL��FO\x1d\x0cV����jk\x1a���H��K�6el\x0f���ߟ>�\x1a�r\x01_��' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/templates/constraint_register_template.xlsx"} -> '5205 bytes\nPK\x03\x04\x14\x00\x00\x00\x08\x00�%\x1a]F�MH�\x00\x00\x00�\x00\x00\x00\x10\x00\x00\x00docProps/app.xmlM�M\x0b�0\x0c\x06�Rv���\x1e�\x0eD=����.u��)m����\x04?nyy�\x1b�.�"&��E�.�m32�\r@�#�>�ʡ���{�1݁��\x1a\x0f�\x1f\x1e\x03âm׀�1\x0c8�ⷰ��.FguϖBw�:Q&��X4:�\'\x1f��\x1c\n\x10�z%>�\x13K9�+\x05��S�\x15S���o�d\x05�\x07�\x17PK\x03\x04\x14\x00\x00\x00\x08\x00�%\x1a]GM�$�\x00\x00\x00+\x02\x00\x00\x11\x00\x00\x00docProps/core.xml͒�j�0\x0c�_e��(I�PL��FO\x1d\x0cV����jk\x1a���H��K�6el\x0f���ߟ>�\x1a�r\x01_��' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/templates/disposition_register.schema.json"} -> '911 bytes\n{\n "title": "disposition_register.csv - one row per EOR review comment",\n "columns": [\n  "PACKAGE",\n  "COMMENT_ID",\n  "AUTHOR",\n  "SIGNIFICANCE",\n  "VALIDITY",\n  "VOID_REASON",\n  "RESPONSE",\n  "RESOLUTION",\n  "PRIMARY_SHEET",\n  "PRIMARY_VIEW",\n  "CHANGE_KIND",\n  "SHEETS_CHANGED",\n  "SHEETS' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/templates/issue_plan.schema.json"} -> '413 bytes\n{\n "title": "issue_plan.csv - the bundling of the re-issued sheets into delivered PDF files",\n "columns": [\n  "PACKAGE",\n  "BUNDLE_ID",\n  "BUNDLE_FILE",\n  "SHEET_NUMBER",\n  "DISCIPLINE_DESIGNATOR",\n  "PLOT_PDF_MB",\n  "BUNDLE_SEQ"\n ],\n "notes": {\n  "BUNDLE_ID": "1-based within the package",' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/templates/revision_log.schema.json"} -> '546 bytes\n{\n "title": "revision_log.csv - the Revision (Issue) block content for each re-issued sheet",\n "columns": [\n  "PACKAGE",\n  "SHEET_NUMBER",\n  "MARK",\n  "DESCRIPTION",\n  "DATE",\n  "ROW_POSITION",\n  "OVERFLOW_OPTION"\n ],\n "notes": {\n  "ROW_POSITION": "1 = lowest line of the Revision (Issue) b' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/templates/sheet_index.schema.json"} -> '513 bytes\n{\n "title": "sheet_index.csv - the regenerated sheet index (database export form)",\n "columns": [\n  "PACKAGE",\n  "INDEX_ORDER",\n  "SHEET_NUMBER",\n  "SHEET_NAME",\n  "CURRENT_REVISION",\n  "ISSUE_ACTION",\n  "IN_THIS_ISSUE"\n ],\n "notes": {\n  "INDEX_ORDER": "1-based position of the sheet in the' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/contract/ecfr_48cfr36.xml"} -> '102099 bytes\n<?xml version="1.0"?>\n<DIV5 N="36" TYPE="PART" VOLUME="1" hierarchy_metadata="{&amp;quot;path&amp;quot;:&amp;quot;/on/_SUBSTITUTE_DATE_/title-48/part-36&amp;quot;,&amp;quot;citation&amp;quot;:&amp;quot;48 CFR Part 36&amp;quot;,&amp;quot;alternate_reference&amp;quot;:&amp;quot;FAR Part 3' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/contract/ecfr_48cfr52_236_25.xml"} -> '918 bytes\n<?xml version="1.0" encoding="UTF-8"?> \n<DIV8 N="52.236-25" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-48/section-52.236-25&quot;,&quot;citation&quot;:&quot;48 CFR 52.236-25&quot;,&quot;alternate_reference&quot;:&quot;FAR 52.236-25&quot;}">\n<HEAD' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/contract/solicitation_schedule.csv"} -> '298 bytes\nPACKAGE,PACKAGE_TITLE,SOLICITATION_NO,ADVERTISED_DATE,ADVERTISEMENT_SCHEDULED,BID_OPENING,STATUS\r\nBP-2,CENTRAL UTILITY PLANT AND SITE UTILITIES,N40085-26-R-2041,2026-07-06,,2026-09-28,ADVERTISED\r\nBP-3,DATA HALL 210 SHELL AND INTERIORS,N40085-26-R-3018,,2026-10-12,2026-11-12,PENDING ADVERTI' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/index/README.txt"} -> "923 bytes\nSheet index database exports\n============================\nExported from the project sheet database (authoring-tool sheet list schedule) on\n2026-08-24, BEFORE the EOR review comments were evaluated.  CURRENT_REVISION is the\nmark of the last revision recorded on the sheet's Revision (Issue) " (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/index/sheet_index_export_BP-2.csv"} -> '2743 bytes\nSHEET_NUMBER,SHEET_NAME,DISCIPLINE_DESIGNATOR,SHEET_TYPE_DESIGNATOR,CURRENT_REVISION,REVISION_DATE,ISSUE_STATE,PLOT_PDF_MB,NAVFAC_DWG_NO,SORT_ORDER\r\nC-101,SITE UTILITY PLAN,C-,1,2,JUL 2026,READY FOR ADVERTISEMENT,12.5,74213-C101,1\r\nC-102,SITE GRADING AND DRAINAGE PLAN,C-,1,2,JUL 2026,READ' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/index/sheet_index_export_BP-2_90pct_SUPERSEDED.xlsx"} -> '6668 bytes\nPK\x03\x04\x14\x00\x00\x00\x08\x00�%\x1a]F�MH�\x00\x00\x00�\x00\x00\x00\x10\x00\x00\x00docProps/app.xmlM�M\x0b�0\x0c\x06�Rv���\x1e�\x0eD=����.u��)m����\x04?nyy�\x1b�.�"&��E�.�m32�\r@�#�>�ʡ���{�1݁��\x1a\x0f�\x1f\x1e\x03âm׀�1\x0c8�ⷰ��.FguϖBw�:Q&��X4:�\'\x1f��\x1c\n\x10�z%>�\x13K9�+\x05��S�\x15S���o�d\x05�\x07�\x17PK\x03\x04\x14\x00\x00\x00\x08\x00�%\x1a]GM�$�\x00\x00\x00+\x02\x00\x00\x11\x00\x00\x00docProps/core.xml͒�j�0\x0c�_e��(I�PL��FO\x1d\x0cV����jk\x1a���H��K�6el\x0f���ߟ>�\x1a�r\x01_��' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/index/sheet_index_export_BP-3.csv"} -> '2081 bytes\nSHEET_NUMBER,SHEET_NAME,DISCIPLINE_DESIGNATOR,SHEET_TYPE_DESIGNATOR,CURRENT_REVISION,REVISION_DATE,ISSUE_STATE,PLOT_PDF_MB,NAVFAC_DWG_NO,SORT_ORDER\r\nA-001,PARTITION TYPES AND KEY PLAN,A-,0,H,OCT 2024,READY FOR ADVERTISEMENT,2.8,74213-A001,1\r\nA-002,ARCHITECTURAL GENERAL NOTES AND ABBREVIAT' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/review/eor_markup_log_BP-2.xml"} -> '11232 bytes\n<?xml version="1.0" ?>\n<markup_log package="BP-2" solicitation="N40085-26-R-2041" review="EOR FINAL DESIGN REVIEW" system="ProjNet/DrChecks export" exported="2026-08-24" note="Submitted comment parts only.  Evaluation, backcheck and closure fields are empty and are completed by the desig' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/review/eor_markup_log_BP-3.xml"} -> '11837 bytes\n<?xml version="1.0" ?>\n<markup_log package="BP-3" solicitation="N40085-26-R-3018" review="EOR FINAL DESIGN REVIEW" system="ProjNet/DrChecks export" exported="2026-08-24" note="Submitted comment parts only.  Evaluation, backcheck and closure fields are empty and are completed by the desig' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/review/review_checklist_BP-2.csv"} -> '1182 bytes\nREVIEW_PHASE,DISCIPLINE,REVIEWER,CHECKLIST_ITEM,RESULT,DATE,NOTE\r\nEOR FINAL DESIGN REVIEW,CIVIL,P. Okonjo,Discipline drawings reviewed and comments entered,COMPLETE,2026-08-19,\r\nEOR FINAL DESIGN REVIEW,STRUCTURAL,R. Ostrander,Discipline drawings reviewed and comments entered,COMPLETE,2026' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/review/review_checklist_BP-3.csv"} -> '1182 bytes\nREVIEW_PHASE,DISCIPLINE,REVIEWER,CHECKLIST_ITEM,RESULT,DATE,NOTE\r\nEOR FINAL DESIGN REVIEW,CIVIL,P. Okonjo,Discipline drawings reviewed and comments entered,COMPLETE,2026-08-19,\r\nEOR FINAL DESIGN REVIEW,STRUCTURAL,R. Ostrander,Discipline drawings reviewed and comments entered,COMPLETE,2026' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/review/reviewer_roster.csv"} -> '920 bytes\nNAME,INITIALS,REGISTRATION_NO,REGISTRATION_FIELD,REGISTRATION_STATE,ROLE,ORGANIZATION\r\nR. Ostrander,RJO,CA PE C-58412,STRUCTURAL,CA,EOR - STRUCTURAL,CALDER RIDGE ENGINEERING\r\nD. Fenwick,DKF,CA PE M-31905,MECHANICAL,CA,EOR - MECHANICAL,CALDER RIDGE ENGINEERING\r\nL. Marchetti,LAM,CA PE E-2274' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/review/other_discipline/README.txt"} -> '286 bytes\nFire protection design for work order 74213 is delivered under a separate A-E task order\nand is reviewed on its own schedule.  The comment log in this folder belongs to that\ntask order.  It is filed here for coordination only and is not part of the BP-2 or BP-3\ndrawing revision scope.\n' (0.2s)
+read_file {"path": "/filesystem/dc_structural__eor_revision__blind/project/review/other_discipline/fire_protection_comment_log_BP-2.csv"} -> '651 bytes\nCOMMENT_ID,AUTHOR,SUBMITTED,REVIEW_CONCERN,BASIS,SIGNIFICANCE,PROBABLE_ACTION\r\nFP-2-004,A. Kestrel,2026-08-12,Sprinkler main routing conflicts with the chilled water header,NFPA 13 hydraulic remote area,HIGH,Reroute the sprinkler main\r\nFP-2-007,A. Kestrel,2026-08-12,Fire pump controller cl' (0.2s)
+harness: v65 synced 94 input files (primary_root=/filesystem/dc_structural__eor_revision__blind) -> remote_out_dirs=['/filesystem/dc_structural__eor_revision__blind/output']
+harness: step 1 run_python (0.01s) {
+  "code": "print(digest_toc())"
+}
+harness: step 2 inspect_file (0.0s) {
+  "path": "work/project/review/eor_markup_log_BP-2.xml",
+  "max_lines": 200
+}
+harness: step 3 inspect_file (0.0s) {
+  "path": "work/project/review/eor_markup_log_BP-2.xml",
+  "start_line": 200,
+  "max_lines": 200
+}
+harness: step 4 inspect_file (0.0s) {
+  "path": "work/project/review/eor_markup_log_BP-3.xml",
+  "max_lines": 200
+}
+harness: step 5 inspect_file (0.0s) {
+  "path": "work/project/review/eor_markup_log_BP-3.xml",
+  "start_line": 200,
+  "max_lines": 200
+}
+harness: step 6 inspect_file (0.0s) {
+  "path": "work/project/templates/disposition_register.schema.json",
+  "max_lines": 200
+}
+harness: step 7 inspect_file (0.03s) {
+  "path": "work/project/standards/er_1165_2_217_review_policy.pdf",
+  "max_lines": 200
+}
+harness: step 8 inspect_file (0.03s) {
+  "path": "work/project/standards/er_1165_2_217_review_policy.pdf",
+  "page": 10
+}
+harness: step 9 inspect_file (0.03s) {
+  "path": "work/project/standards/er_1165_2_217_review_policy.pdf",
+  "page": 30
+}
+harness: step 10 inspect_file (0.03s) {
+  "path": "work/project/standards/er_1165_2_217_review_policy.pdf",
+  "page": 50
+}
+harness: step 11 search_workspace (0.19s) {
+  "query": "Charge Guidelines",
+  "glob": "work/project/standards/er_1165_2_217_review_policy.pdf"
+}
+harness: step 12 inspect_file (0.0s) {
+  "path": "work/project/standards/er_1165_2_217_review_policy.pdf",
+  "page": 80
+}
+harness: step 13 run_python (0.04s) {
+  "code": "import fitz, re, json, sys\npdf_path = 'work/project/standards/er_1165_2_217_review_policy.pdf'\ndoc = fitz.open(pdf_path)\n# E
+harness: step 14 run_python (0.32s) {
+  "code": "import fitz, re\npdf_path = 'work/project/standards/fc_1_300_09n_2024_change1.pdf'\n# Search for UFC 3-301-01 clause text\ntext
+harness: step 15 run_python (0.37s) {
+  "code": "import fitz, re\npdf_path = 'work/project/standards/fc_1_300_09n_2024_change1.pdf'\ntext = ''\nfor page_num in range(0, 30):  #
+harness: step 16 search_workspace (0.0s) {
+  "query": "geotechnical",
+  "glob": "work/project/*"
+}
+harness: step 17 run_python (0.0s) {
+  "code": "import json, os\n# List all standard files\nstandard_files = [f for f in os.listdir('work/project/standards') if f.lower().ends
+harness: step 18 run_python (2.22s) {
+  "code": "import fitz, re\npdf_path = 'work/project/standards/fc_1_300_09n_2024_change1.pdf'\ntext = ''\nfor page_num in range(0, 200):\n
+harness: step 19 run_python (0.0s) {
+  "code": "import fitz, re\npdf_path = 'work/project/standards/fc_1_300_09n_2024_change1.pdf'\ntext = ''\nfor page_num in range(0, 200):\n
+harness: step 20 inspect_file (0.0s) {
+  "path": "work/project/templates/constraint_register_template.xlsx",
+  "max_lines": 20
+}
+harness: step 21 run_python (0.0s) {
+  "code": "import os, json\nactive_files = []\nfor root, dirs, files in os.walk('work/project'):\n    for f in files:\n        if f.starts
+harness: step 22 run_python (0.0s) {
+  "code": "import fitz, re\npdf_path = 'work/project/standards/aec_cad_standard_r6_2_sr_24_3.pdf'\ntext = ''\nfor page_num in range(0, 120
+harness: step 23 run_python (0.0s) {
+  "code": "import fitz, re\npdf_path = 'work/project/standards/aec_cad_standard_r6_2_sr_24_3.pdf'\npage = fitz.open(pdf_path).load_page(50
+harness: step 24 run_python (0.0s) {
+  "code": "import pandas as pd\nimport json\npath = 'work/project/correspondence/production_rate_schedule.xlsx'\nxl = pd.ExcelFile(path)\n
+harness: step 25 run_python (0.0s) {
+  "code": "import pandas as pd\npath = 'work/project/correspondence/production_rate_schedule.xlsx'\nxl = pd.ExcelFile(path)\nprod = xl.par
+harness: step 26 run_python (0.09s) {
+  "code": "import json, os\n# Build constraints payload\npayload = {}\n# codes_of_record: empty dict for now\npayload['codes_of_record'] =
+harness: step 27 stage_check (0.09s) {
+  "stage": "constraints"
+}
+harness: step 28 run_python (1.1s) {
+  "code": "import pandas as pd, json\nbp2 = pd.read_csv('work/project/index/sheet_index_export_BP-2.csv')\nbp3 = pd.read_csv('work/project
+harness: step 29 run_python (0.01s) {
+  "code": "import pandas as pd\nbp2 = pd.read_csv('work/project/index/sheet_index_export_BP-2.csv')\nprint(bp2.columns.tolist())\n"
+}
+harness: step 30 run_python (0.01s) {
+  "code": "import pandas as pd\npath = 'work/project/correspondence/production_rate_schedule.xlsx'\nxl = pd.ExcelFile(path)\nprint('Sheets
+harness: step 31 run_python (0.02s) {
+  "code": "import pandas as pd\npath = 'work/project/correspondence/production_rate_schedule.xlsx'\nxl = pd.ExcelFile(path)\nprod = xl.par
+harness: step 32 run_python (0.02s) {
+  "code": "import pandas as pd\npath = 'work/project/correspondence/production_rate_schedule.xlsx'\nprod = pd.read_excel(path, sheet_name=
+harness: step 33 run_python (0.01s) {
+  "code": "import pandas as pd\nschedule = pd.read_csv('work/project/contract/solicitation_schedule.csv')\nprint(schedule)\n"
+}
+harness: step 34 run_python (0.03s) {
+  "code": "import pandas as pd, json, os\n# Load sheet index data\nbp2 = pd.read_csv('work/project/index/sheet_index_export_BP-2.csv')\nbp
+harness: step 35 stage_check (0.0s) {
+  "stage": "model_inputs"
+}
+harness: step 36 run_python (0.01s) {
+  "code": "import pandas as pd\nschedule = pd.read_csv('work/project/contract/solicitation_schedule.csv')\nprint(schedule)\n"
+}
+harness: step 37 run_python (0.01s) {
+  "code": "import pandas as pd\nschedule = pd.read_csv('work/project/contract/solicitation_schedule.csv')\nprint(schedule.to_string(index=
+harness: step 38 run_python (1.18s) {
+  "code": "import fitz, re\npdf_path = 'work/project/standards/er_1165_2_217_review_policy.pdf'\ntext = ''\nfor page_num in range(0, 101):
+harness: step 39 run_python (1.18s) {
+  "code": "import fitz, re\npdf_path = 'work/project/standards/er_1165_2_217_review_policy.pdf'\ntext = ''\nfor page_num in range(0, 101):
+harness: step 40 run_python (0.01s) {
+  "code": "import pandas as pd\nbp2 = pd.read_csv('work/project/index/sheet_index_export_BP-2.csv')\nprint(bp2[['SHEET_NUMBER','SHEET_NAME
+harness: step 41 run_python (0.01s) {
+  "code": "import pandas as pd\nbp3 = pd.read_csv('work/project/index/sheet_index_export_BP-3.csv')\nprint(bp3[['SHEET_NUMBER','SHEET_NAME
+harness: step 42 run_python (0.01s) {
+  "code": "import xml.etree.ElementTree as ET, json\n\ndef parse_markup_log(path):\n    tree = ET.parse(path)\n    root = tree.getroot()\n
+harness: step 43 run_python (0.0s) {
+  "code": "import json, xml.etree.ElementTree as ET\nroot = ET.parse('work/project/review/eor_markup_log_BP-2.xml').getroot()\nfor comment
+harness: step 44 run_python (0.0s) {
+  "code": "import xml.etree.ElementTree as ET\nroot = ET.parse('work/project/review/eor_markup_log_BP-2.xml').getroot()\nfor comment in ro
+harness: step 45 run_python (0.0s) {
+  "code": "import xml.etree.ElementTree as ET\nroot = ET.parse('work/project/review/eor_markup_log_BP-2.xml').getroot()\nfor comment in ro
+harness: step 46 run_python (0.0s) {
+  "code": "import xml.etree.ElementTree as ET\nroot = ET.parse('work/project/review/eor_markup_log_BP-2.xml').getroot()\nfor comment in ro
+harness: step 47 run_python (0.0s) {
+  "code": "import xml.etree.ElementTree as ET\nroot = ET.parse('work/project/review/eor_markup_log_BP-2.xml').getroot()\nfor comment in ro
+harness: step 48 run_python (0.0s) {
+  "code": "import xml.etree.ElementTree as ET\nroot = ET.parse('work/project/review/eor_markup_log_BP-3.xml').getroot()\nfor comment in ro
+harness: step 49 run_python (0.0s) {
+  "code": "import xml.etree.ElementTree as ET\nroot = ET.parse('work/project/review/eor_markup_log_BP-3.xml').getroot()\nfor comment in ro
+harness: step 50 run_python (0.0s) {
+  "code": "import xml.etree.ElementTree as ET\nroot = ET.parse('work/project/review/eor_markup_log_BP-3.xml').getroot()\nfor comment in ro
+harness: step 51 run_python (0.0s) {
+  "code": "import xml.etree.ElementTree as ET\nroot = ET.parse('work/project/review/eor_markup_log_BP-3.xml').getroot()\nfor comment in ro
+harness: step 52 run_python (0.0s) {
+  "code": "import xml.etree.ElementTree as ET\nroot = ET.parse('work/project/review/eor_markup_log_BP-3.xml').getroot()\nfor comment in ro
+harness: step 53 run_python (0.0s) {
+  "code": "import xml.etree.ElementTree as ET\nroot = ET.parse('work/project/review/eor_markup_log_BP-3.xml').getroot()\nfor comment in ro
+harness: step 54 run_python (0.0s) {
+  "code": "import xml.etree.ElementTree as ET\nroot = ET.parse('work/project/review/eor_markup_log_BP-3.xml').getroot()\nfor comment in ro
+harness: step 55 run_python (0.0s) {
+  "code": "import xml.etree.ElementTree as ET\nroot = ET.parse('work/project/review/eor_markup_log_BP-3.xml').getroot()\nfor comment in ro
+harness: step 56 run_python (0.01s) {
+  "code": "import pandas as pd\nbp2 = pd.read_csv('work/project/index/sheet_index_export_BP-2.csv')\nprint(bp2[['SHEET_NUMBER','CURRENT_RE
+harness: step 57 inspect_file (0.0s) {
+  "path": "work/project/templates/revision_log.schema.json",
+  "max_lines": 200
+}
+harness: step 58 inspect_file (0.0s) {
+  "path": "work/project/correspondence/co_memo_change_numbers_and_issue.docx",
+  "max_lines": 200
+}
+harness: step 59 run_python (0.16s) {
+  "code": "import docx\ndoc = docx.Document('work/project/correspondence/co_memo_change_numbers_and_issue.docx')\nfull_text = '\\n'.join([
+harness: step 60 run_python (0.03s) {
+  "code": "import re, docx\ndoc = docx.Document('work/project/correspondence/co_memo_change_numbers_and_issue.docx')\nfull_text = '\\n'.jo
+harness: step 61 run_python (0.01s) {
+  "code": "import pandas as pd\nchecklist_bp2 = pd.read_csv('work/project/review/review_checklist_BP-2.csv')\nprint(checklist_bp2.head())\
+harness: step 62 run_python (0.04s) {
+  "code": "import pandas as pd, json, os, datetime, zipfile, io\nfrom pathlib import Path\n\n# Paths\nbp2_log_path = 'work/project/review/
+harness: step 63 stage_check (0.01s) {
+  "stage": "solution"
+}
+harness: step 64 run_python (0.03s) {
+  "code": "import json, pandas as pd, datetime, os\nfrom pathlib import Path\n# Load combined index\ncombined_index = pd.read_csv('outputs
+harness: step 65 run_python (0.03s) {
+  "code": "import json, pandas as pd, datetime, os\nfrom pathlib import Path\n# Load combined index\ncombined_index = pd.read_csv('outputs
+harness: step 66 stage_check (8.41s) {
+  "stage": "solution"
+}
+harness: step 67 run_python (0.0s) {
+  "code": "import os\nprint('Outputs directory contents:')\nfor f in os.listdir('outputs'):\n    print(f)\n"
+}
+harness: step 68 run_python (0.01s) {
+  "code": "import shutil, os\n# Ensure output directory exists\noutput_dir = 'output'\nif not os.path.isdir(output_dir):\n    os.makedirs(
+harness: step 69 run_python (0.0s) {
+  "code": "import os\nprint('Outputs folder contents after copy:')\nprint(os.listdir('outputs'))\n"
+}
+harness: step 70 run_python (0.0s) {
+  "code": "import zipfile, os\nzip_path = 'outputs/submission.zip'\nwith zipfile.ZipFile(zip_path, 'r') as zipf:\n    print('Zip contents:
+harness: step 71 run_python (0.0s) {
+  "code": "import os\nprint('Does output directory exist?', os.path.isdir('output'))\nprint('Contents of output if exists:', os.listdir('o
+harness: step 72 finish (0.12s) {
+  "deliverables": ["output/submission.zip"],
+  "summary": "EOR review corrections for BP-2 and BP-3 processed; cost ledger total $128,690;
+write_file {"path": "/filesystem/dc_structural__eor_revision__blind/output/constraint_register.xlsx", "bytes": 9647, "append": false} -> '{"size": 9647, "ok": true}' (0.2s)
+write_file {"path": "/filesystem/dc_structural__eor_revision__blind/output/continuation_sheet.md", "bytes": 294, "append": false} -> '{"size": 294, "ok": true}' (0.2s)
+write_file {"path": "/filesystem/dc_structural__eor_revision__blind/output/design_basis.md", "bytes": 5142, "append": false} -> '{"size": 5142, "ok": true}' (0.2s)
+write_file {"path": "/filesystem/dc_structural__eor_revision__blind/output/disposition_register.csv", "bytes": 3672, "append": false} -> '{"size": 3672, "ok": true}' (0.2s)
+write_file {"path": "/filesystem/dc_structural__eor_revision__blind/output/issue_plan.csv", "bytes": 480, "append": false} -> '{"size": 480, "ok": true}' (0.2s)
+write_file {"path": "/filesystem/dc_structural__eor_revision__blind/output/revision_log.csv", "bytes": 1704, "append": false} -> '{"size": 1704, "ok": true}' (0.2s)
+write_file {"path": "/filesystem/dc_structural__eor_revision__blind/output/sheet_index.csv", "bytes": 4620, "append": false} -> '{"size": 4620, "ok": true}' (0.2s)
+write_file {"path": "/filesystem/dc_structural__eor_revision__blind/output/submission.zip", "bytes": 13292, "append": false} -> '{"size": 13292, "ok": true}' (0.2s)
+harness: v65 status=completed calls=72 critic=1 cache_hit=0.9344 pushed=8 files
+done after 106 request(s)
+serve status=completed
+serve stop condition: done
+{"type": "result", "result": "EOR review corrections for BP-2 and BP-3 processed; cost ledger total $128,690; deliverables packaged in submission.zip."}

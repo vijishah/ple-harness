@@ -1,0 +1,33 @@
+{
+ "files": {
+  "filesystem/Thelbridge_Verification_Memo_Item048_BlockB.docx": {
+   "bytes": 1509,
+   "mode": "644"
+  },
+  "filesystem/Thelbridge_Verification_Memo_TEMPLATE_v2.docx": {
+   "bytes": 8874,
+   "mode": "644"
+  },
+  "filesystem/outputs/Thelbridge_Verification_Memo_Item048_BlockB.docx": {
+   "bytes": 8874,
+   "mode": "644"
+  },
+  "filesystem/stage/model_inputs.json": {
+   "bytes": 184,
+   "mode": "644"
+  },
+  "filesystem/submission.zip": {
+   "bytes": 1703,
+   "mode": "644"
+  },
+  "filesystem/test.txt": {
+   "bytes": 4,
+   "mode": "644"
+  }
+ },
+ "deleted": [],
+ "skipped": [],
+ "baseline": true,
+ "note": null,
+ "error": null
+}

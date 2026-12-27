@@ -1,0 +1,25 @@
+  1/1 Mean: 0.024 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 0:15:42 0:00:00
+adhoc • plebench-serve • openai/gpt-oss-120b:floor
+┏━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━┓
+┃ Trials ┃ Exceptions ┃  Mean ┃
+┡━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━┩
+│      1 │          0 │ 0.024 │
+└────────┴────────────┴───────┘
+
+┏━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━┓
+┃ Reward               ┃ Count ┃
+┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━┩
+│ 0.024390243902439025 │     1 │
+└──────────────────────┴───────┘
+
+Job Info
+Total runtime: 15m 43s
+Results written to 
+/home/viji/ple/runs/v66-gptoss-120b-29tasks/les-mesh-resolution/attempt1/jobs/de
+v/result.json
+Inspect results by running `harbor view 
+/home/viji/ple/runs/v66-gptoss-120b-29tasks/les-mesh-resolution/attempt1/jobs`
+Share results by running `harbor upload 
+/home/viji/ple/runs/v66-gptoss-120b-29tasks/les-mesh-resolution/attempt1/jobs/de
+v`
+

@@ -1,0 +1,26 @@
+  1/1 Mean: 0.052 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 0:05:04 0:00:00
+adhoc • plebench-serve • openai/gpt-oss-120b:floor
+┏━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━┓
+┃ Trials ┃ Exceptions ┃  Mean ┃
+┡━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━┩
+│      1 │          0 │ 0.052 │
+└────────┴────────────┴───────┘
+
+┏━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━┓
+┃ Reward              ┃ Count ┃
+┡━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━┩
+│ 0.05194805194805195 │     1 │
+└─────────────────────┴───────┘
+
+Job Info
+Total runtime: 5m 4s
+Results written to 
+/home/viji/ple/runs/v66-gptoss-120b-29tasks/landscape-sheet-revision/attempt1/jo
+bs/dev/result.json
+Inspect results by running `harbor view 
+/home/viji/ple/runs/v66-gptoss-120b-29tasks/landscape-sheet-revision/attempt1/jo
+bs`
+Share results by running `harbor upload 
+/home/viji/ple/runs/v66-gptoss-120b-29tasks/landscape-sheet-revision/attempt1/jo
+bs/dev`
+

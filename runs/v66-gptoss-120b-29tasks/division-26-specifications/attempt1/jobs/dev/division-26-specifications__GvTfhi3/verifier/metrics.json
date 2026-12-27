@@ -1,0 +1,447 @@
+{
+  "combined_score": 0.0,
+  "split": "heldout",
+  "parse_ok": true,
+  "mean_p": 0.0,
+  "hard_pass_rate": 0.0,
+  "full_compliance_rate": 0.0,
+  "objective_raw": 0.0,
+  "register_recall_hard": 0.0,
+  "register_missing_hard": [
+    "R-260573-02",
+    "R-260573-03",
+    "R-260573-05",
+    "R-262000-01",
+    "R-262000-04",
+    "R-262413-01",
+    "R-262413-02",
+    "R-263215-09",
+    "R-263215-10",
+    "R-263623-05",
+    "R-VD-FDR",
+    "R-VD-EMERG",
+    "R-FILL-40",
+    "R-ROUTE-MODEL",
+    "R-ILLUM",
+    "R-LPD",
+    "R-DIP"
+  ],
+  "register_found": 0,
+  "families_satisfied": {},
+  "family_pass_fraction": {},
+  "per_item": {
+    "26 05 73": {
+      "present": true,
+      "fidelity_coverage": 0.283,
+      "length_ratio": 1.53,
+      "P": 0,
+      "p": 0.0,
+      "G": 0,
+      "A": 0,
+      "O": 0.0,
+      "score": 0.0,
+      "not_scored_reason": "no PART headings"
+    },
+    "26 20 00": {
+      "present": true,
+      "fidelity_coverage": 0.169,
+      "length_ratio": 2.04,
+      "P": 0,
+      "p": 0.0,
+      "G": 0,
+      "A": 0,
+      "O": 0.0,
+      "score": 0.0,
+      "not_scored_reason": "no PART headings"
+    },
+    "26 32 15": {
+      "present": true,
+      "fidelity_coverage": 0.315,
+      "length_ratio": 2.05,
+      "P": 0,
+      "p": 0.0,
+      "G": 0,
+      "A": 0,
+      "O": 0.0,
+      "score": 0.0,
+      "not_scored_reason": "no PART headings"
+    },
+    "26 51 00": {
+      "present": true,
+      "fidelity_coverage": 0.147,
+      "length_ratio": 1.97,
+      "P": 0,
+      "p": 0.0,
+      "G": 0,
+      "A": 0,
+      "O": 0.0,
+      "score": 0.0,
+      "not_scored_reason": "no PART headings"
+    }
+  },
+  "extra_sections": [],
+  "unparseable": [],
+  "package_errors": [],
+  "sim_families": {
+    "FEEDER_ROUTE": false,
+    "FEEDER_SIZING": false,
+    "FEEDER_RACEWAY": false,
+    "FEEDER_REPORTED": false,
+    "PHOTO_DESIGN": false,
+    "PHOTO_REPORTED": false,
+    "PHOTO_TYPE": false,
+    "LPD_BUDGET": false,
+    "STEP_SEQUENCE": false,
+    "STEP_REPORTED": false,
+    "SCCR_STUDY": false,
+    "SCCR_SHEET": false
+  },
+  "sim_objectives": {
+    "conductor": 0.0,
+    "lighting": 0.0,
+    "steps": 1.0
+  },
+  "sim_detail": {
+    "feeders": {
+      "MSB": {
+        "present": true,
+        "route_length_ft": 0.0,
+        "route_length_truth": 251.5,
+        "sets": 1,
+        "size": null,
+        "raceway_in": 4.0,
+        "error": "sets or size unreadable"
+      },
+      "HM1": {
+        "present": true,
+        "route_length_ft": 0.0,
+        "route_length_truth": 195.0,
+        "sets": 1,
+        "size": null,
+        "raceway_in": 4.0,
+        "error": "sets or size unreadable"
+      },
+      "H1A": {
+        "present": true,
+        "route_length_ft": 0.0,
+        "route_length_truth": 12.0,
+        "sets": 1,
+        "size": null,
+        "raceway_in": 4.0,
+        "error": "sets or size unreadable"
+      },
+      "H2A": {
+        "present": true,
+        "route_length_ft": 0.0,
+        "route_length_truth": 91.0,
+        "sets": 1,
+        "size": null,
+        "raceway_in": 4.0,
+        "error": "sets or size unreadable"
+      },
+      "ATS-E": {
+        "present": true,
+        "route_length_ft": 0.0,
+        "route_length_truth": 20.5,
+        "sets": 1,
+        "size": null,
+        "raceway_in": 4.0,
+        "error": "sets or size unreadable"
+      },
+      "HE1": {
+        "present": true,
+        "route_length_ft": 0.0,
+        "route_length_truth": 16.5,
+        "sets": 1,
+        "size": null,
+        "raceway_in": 4.0,
+        "error": "sets or size unreadable"
+      },
+      "ATS-L": {
+        "present": true,
+        "route_length_ft": 0.0,
+        "route_length_truth": 26.5,
+        "sets": 1,
+        "size": null,
+        "raceway_in": 4.0,
+        "error": "sets or size unreadable"
+      },
+      "T-1A": {
+        "present": true,
+        "route_length_ft": 0.0,
+        "route_length_truth": 23.5,
+        "sets": 1,
+        "size": null,
+        "raceway_in": 4.0,
+        "error": "sets or size unreadable"
+      },
+      "LP1A": {
+        "present": true,
+        "route_length_ft": 0.0,
+        "route_length_truth": 12.0,
+        "sets": 1,
+        "size": null,
+        "raceway_in": 4.0,
+        "error": "sets or size unreadable"
+      },
+      "T-2A": {
+        "present": true,
+        "route_length_ft": 0.0,
+        "route_length_truth": 19.5,
+        "sets": 1,
+        "size": null,
+        "raceway_in": 4.0,
+        "error": "sets or size unreadable"
+      },
+      "LP2A": {
+        "error": "no row"
+      },
+      "T-C1": {
+        "error": "no row"
+      },
+      "LC1": {
+        "error": "no row"
+      },
+      "T-E1": {
+        "error": "no row"
+      },
+      "LE1": {
+        "error": "no row"
+      },
+      "GEN-ATSL": {
+        "error": "no row"
+      },
+      "GEN-ATSE": {
+        "error": "no row"
+      }
+    },
+    "photometric": {
+      "spaces": {
+        "101": {
+          "error": "no row"
+        },
+        "102": {
+          "error": "no row"
+        },
+        "140": {
+          "error": "no row"
+        },
+        "160": {
+          "error": "no row"
+        },
+        "198": {
+          "error": "no row"
+        },
+        "120": {
+          "error": "no row"
+        },
+        "103": {
+          "error": "no row"
+        },
+        "104": {
+          "error": "no row"
+        },
+        "105": {
+          "error": "no row"
+        },
+        "116": {
+          "error": "no row"
+        },
+        "118": {
+          "error": "no row"
+        },
+        "150": {
+          "error": "no row"
+        },
+        "151": {
+          "error": "no row"
+        },
+        "190": {
+          "error": "no row"
+        },
+        "180": {
+          "error": "no row"
+        },
+        "130": {
+          "error": "no row"
+        },
+        "195": {
+          "error": "no row"
+        },
+        "110": {
+          "error": "no row"
+        },
+        "201": {
+          "error": "no row"
+        },
+        "240": {
+          "error": "no row"
+        },
+        "260": {
+          "error": "no row"
+        },
+        "280": {
+          "error": "no row"
+        },
+        "220": {
+          "error": "no row"
+        },
+        "230": {
+          "error": "no row"
+        },
+        "202": {
+          "error": "no row"
+        },
+        "203": {
+          "error": "no row"
+        },
+        "204": {
+          "error": "no row"
+        },
+        "205": {
+          "error": "no row"
+        },
+        "214": {
+          "error": "no row"
+        },
+        "250": {
+          "error": "no row"
+        },
+        "251": {
+          "error": "no row"
+        },
+        "290": {
+          "error": "no row"
+        },
+        "270": {
+          "error": "no row"
+        },
+        "295": {
+          "error": "no row"
+        },
+        "296": {
+          "error": "no row"
+        },
+        "210": {
+          "error": "no row"
+        }
+      },
+      "lpd": null
+    },
+    "steps": {
+      "steps": [
+        {
+          "step": 1,
+          "loads": [
+            "INITIAL"
+          ],
+          "step_kva_start": 0.0,
+          "running_kva_before": 0.0,
+          "voltage_dip_pct": 0.0,
+          "recovery_s": 0.6
+        }
+      ],
+      "errors": [
+        "step 1: unknown load INITIAL",
+        "loads never transferred: ['AHU-1', 'AHU-2', 'CHWP-1', 'CHWP-2', 'COMM-MNS', 'EF-1-4', 'EGRESS-LTG', 'ELEV-CTRL', 'FIRE-ALARM', 'RECEPT-HE1']"
+      ],
+      "feasible": false,
+      "total_kw": 0.0,
+      "max_dip_pct": 0.0
+    },
+    "shortcircuit": {
+      "MSB": {
+        "available_ka": 17.517,
+        "min_rating_ka": 18,
+        "declared_available_ka": 0.0,
+        "declared_rating_ka": 15.6,
+        "ok_available": false,
+        "ok_rating": false
+      },
+      "HM1": {
+        "available_ka": 11.458,
+        "min_rating_ka": 14,
+        "declared_available_ka": 0.0,
+        "declared_rating_ka": 13.4,
+        "ok_available": false,
+        "ok_rating": false
+      },
+      "H1A": {
+        "available_ka": 15.568,
+        "min_rating_ka": 18,
+        "declared_available_ka": 0.0,
+        "declared_rating_ka": 12.1,
+        "ok_available": false,
+        "ok_rating": false
+      },
+      "H2A": {
+        "available_ka": 10.541,
+        "min_rating_ka": 14,
+        "declared_available_ka": 0.0,
+        "declared_rating_ka": 9.7,
+        "ok_available": false,
+        "ok_rating": false
+      },
+      "ATS-E": {
+        "available_ka": 15.538,
+        "min_rating_ka": 18,
+        "declared_available_ka": 0.0,
+        "declared_rating_ka": 13.6,
+        "ok_available": false,
+        "ok_rating": false
+      },
+      "HE1": {
+        "available_ka": 14.56,
+        "min_rating_ka": 18,
+        "declared_available_ka": 0.0,
+        "declared_rating_ka": 12.6,
+        "ok_available": false,
+        "ok_rating": false
+      },
+      "ATS-L": {
+        "available_ka": 11.033,
+        "min_rating_ka": 14,
+        "declared_available_ka": 0.0,
+        "declared_rating_ka": 11.0,
+        "ok_available": false,
+        "ok_rating": false
+      },
+      "LP1A": {
+        "available_ka": 5.863,
+        "min_rating_ka": 10,
+        "declared_available_ka": 0.0,
+        "declared_rating_ka": 5.8,
+        "ok_available": false,
+        "ok_rating": false
+      },
+      "LP2A": {
+        "available_ka": 4.064,
+        "min_rating_ka": 10,
+        "declared_available_ka": null,
+        "declared_rating_ka": null,
+        "ok_available": false,
+        "ok_rating": false
+      },
+      "LC1": {
+        "available_ka": 2.792,
+        "min_rating_ka": 10,
+        "declared_available_ka": null,
+        "declared_rating_ka": null,
+        "ok_available": false,
+        "ok_rating": false
+      },
+      "LE1": {
+        "available_ka": 2.862,
+        "min_rating_ka": 10,
+        "declared_available_ka": null,
+        "declared_rating_ka": null,
+        "ok_available": false,
+        "ok_rating": false
+      }
+    }
+  },
+  "valid": 1,
+  "exec_status": "ok",
+  "harbor_adapter_version": "corrino-b4-code-v1",
+  "harbor_reward": 0.0
+}

@@ -1,0 +1,9 @@
+id,document,clause,requirement,value,items_bound
+CR-001,Design Basis Memorandum Rev.2,Settlement Tolerances – Total,Total settlement ≤ 1.0 in,1.0,Block C spread footings
+CR-002,Design Basis Memorandum Rev.2,Settlement Tolerances – Differential,Differential settlement ≤ 0.5 in,0.5,Block C spread footings
+CR-003,Consolidation Test Data D2435.xlsx,Compression index Cc,Compression index Cc = 0.28,0.28,CL clay aquitard
+CR-004,Consolidation Test Data D2435.xlsx,Preconsolidation pressure σ'p,Preconsolidation pressure σ'p = 1900 psf,1900,CL clay aquitard
+CR-005,CB-GEO-007_Settlement_BlockC.xlsx,Schmertmann settlement – Total,Predicted total settlement = 0.9 in,0.9,Block C spread footings
+CR-006,CB-GEO-007_Settlement_BlockC.xlsx,Schmertmann settlement – Differential,Predicted differential settlement = 0.2 in,0.2,Block C spread footings
+CR-007,Settlement_Monitoring_BlockC.xlsx,Observed max settlement magnitude,Maximum observed settlement magnitude = 0.61 in,0.61,Block C spread footings
+CR-008,Settlement_Monitoring_BlockC.xlsx,Observed differential settlement,Observed differential settlement = 0.30 in,0.3,Block C spread footings

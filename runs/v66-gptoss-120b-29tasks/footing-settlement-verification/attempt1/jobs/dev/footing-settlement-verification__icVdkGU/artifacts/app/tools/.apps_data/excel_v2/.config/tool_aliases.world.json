@@ -1,0 +1,25 @@
+{
+  "aliases": {
+    "add_content_text": "set_cell_if_empty",
+    "add_tab": "add_worksheet",
+    "append_sheets": "stack_worksheets",
+    "copy_tab": "copy_worksheet",
+    "delete_content_cell": "clear_cell",
+    "delete_tab": "delete_worksheet",
+    "filter_tab": "filter_worksheet",
+    "insert_delete_columns": "modify_columns",
+    "insert_delete_rows": "modify_rows",
+    "list_tabs_in_spreadsheet": "list_worksheets",
+    "merge_sheets": "join_worksheets",
+    "pivot_table": "create_pivot_table",
+    "read_tab": "read_worksheet",
+    "sheets": "manage_spreadsheets",
+    "sheets_schema": "get_spreadsheet_schema",
+    "sort_tab": "sort_worksheet",
+    "split_sheet_by_value": "split_worksheet_by_value",
+    "summarize_tab": "summarize_worksheet",
+    "text_to_columns": "split_text_into_columns",
+    "transpose": "transpose_range",
+    "unpivot": "unpivot_range"
+  }
+}

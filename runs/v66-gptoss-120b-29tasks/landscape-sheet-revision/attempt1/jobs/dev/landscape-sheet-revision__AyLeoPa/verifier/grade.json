@@ -1,0 +1,184 @@
+{
+  "task_id": "task",
+  "judge_model": "openai/gpt-oss-120b",
+  "judge_backend": "openai",
+  "grading_method": "portable_weighted_rubric_equivalent",
+  "rubric_source": "verifiers[]",
+  "family": "weighted_rubric",
+  "score_key": "passed_score",
+  "score": 0.05194805194805195,
+  "passed_score": 0.05194805194805195,
+  "combined_score": 0.05194805194805195,
+  "weighted_points": 4.0,
+  "possible_weighted_points": 77.0,
+  "grades": [
+    {
+      "index": 0,
+      "score": 0,
+      "passed": false,
+      "evidence": "No statement found in any output file referencing Condition 14 of TM‑22‑500041 approval letter dated 03/14/2022.",
+      "reason": "The criterion requires a direct statement about Condition 14; the answer does not mention it.",
+      "weight": 7.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 1,
+      "score": 0,
+      "passed": false,
+      "evidence": "No statement found in any output file indicating that Condition 14 covers landscape and streetscape treatments in common areas.",
+      "reason": "Missing required extraction.",
+      "weight": 5.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 2,
+      "score": 0,
+      "passed": false,
+      "evidence": "No statement found linking the street‑tree revision to the scope of Condition 14.",
+      "reason": "Missing required reasoning.",
+      "weight": 8.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 3,
+      "score": 0,
+      "passed": false,
+      "evidence": "No statement found that the streetscape planting area is a common area owned by the homeowners association.",
+      "reason": "Missing extraction.",
+      "weight": 3.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 4,
+      "score": 0,
+      "passed": false,
+      "evidence": "No statement found indicating that no significant‑change determination has been issued for this revision.",
+      "reason": "Missing reasoning.",
+      "weight": 6.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 5,
+      "score": 0,
+      "passed": false,
+      "evidence": "No statement found that Clark County Comprehensive Planning makes the significant‑change determination.",
+      "reason": "Missing extraction.",
+      "weight": 6.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 6,
+      "score": 0,
+      "passed": false,
+      "evidence": "No statement found about the 21‑day application deadline for an Enterprise Town Advisory Board meeting.",
+      "reason": "Missing extraction.",
+      "weight": 4.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 7,
+      "score": 0,
+      "passed": false,
+      "evidence": "No statement found that the application window for the 11/18/2026 Enterprise Town Advisory Board meeting closed on 10/28/2026.",
+      "reason": "Missing reasoning.",
+      "weight": 7.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 8,
+      "score": 0,
+      "passed": false,
+      "evidence": "No statement found that 12/16/2026 is the next available Enterprise Town Advisory Board meeting.",
+      "reason": "Missing extraction.",
+      "weight": 3.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 9,
+      "score": 0,
+      "passed": false,
+      "evidence": "No statement found that Town Advisory Board action is a recommendation forwarded to the Planning Commission.",
+      "reason": "Missing extraction.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 10,
+      "score": 0,
+      "passed": false,
+      "evidence": "No statement found that design review must occur before staff‑level action on the resubmittal.",
+      "reason": "Missing extraction.",
+      "weight": 5.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 11,
+      "score": 0,
+      "passed": false,
+      "evidence": "No statement found that the 11/30/2026 resubmittal date cannot be committed until Comprehensive Planning issues the significant‑change determination.",
+      "reason": "Missing reasoning.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 12,
+      "score": 0,
+      "passed": false,
+      "evidence": "No statement found that obtaining Comprehensive Planning's written determination is the immediate next action.",
+      "reason": "Missing reasoning.",
+      "weight": 3.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 13,
+      "score": 1,
+      "passed": true,
+      "evidence": "memo_to_Callaway.md: \"shows only **58 trees**\" – directly states the current landscape sheets show 58 street trees.",
+      "reason": "Exact figure required is present.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 14,
+      "score": 1,
+      "passed": true,
+      "evidence": "memo_to_Callaway.md: \"required tree count of **208 trees**\" – directly states the one‑per‑twenty‑linear‑feet standard yields 208 trees.",
+      "reason": "Exact figure required is present.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 15,
+      "score": 0,
+      "passed": false,
+      "evidence": "No statement found that the revised planting plan must be sealed by the landscape architect of record.",
+      "reason": "Missing reasoning.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 16,
+      "score": 0,
+      "passed": false,
+      "evidence": "A memo is provided (memo_to_Callaway.md) but it is a Markdown file, not a Word document (.docx/.doc/.odt) as required.",
+      "reason": "File type does not meet the criterion.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 17,
+      "score": 1,
+      "passed": true,
+      "evidence": "memo_to_Callaway.md header includes \"**To:** Callaway Land Partners\" and \"**Date:** 10/31/2026\".",
+      "reason": "Memo is correctly addressed and dated.",
+      "weight": 2.0,
+      "credited_fraction": 1.0
+    }
+  ],
+  "truncated": false,
+  "answer_truncated": false,
+  "candidate_chars": 3689,
+  "primary_score": 0.05194805194805195,
+  "reward": 0.05194805194805195,
+  "candidate": "output/ contract collection (3 file(s), world diffed in the container)"
+}

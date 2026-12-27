@@ -1,0 +1,441 @@
+{
+ "files": {
+  "app/output/.helpers_cache/db_diff.log": {
+   "bytes": 2963,
+   "mode": "644"
+  },
+  "app/output/.helpers_cache/db_diff.txt": {
+   "bytes": 258263,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/mysql/database_dump.sql": {
+   "bytes": 41,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/database_dump.sql": {
+   "bytes": 2176598,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/nextcloud.db": {
+   "bytes": 1728512,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/.export_complete": {
+   "bytes": 0,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Applications/2025-05-22_Elmsworth_Cover_Email.eml": {
+   "bytes": 2851,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Applications/PXA-2023-0412_Elmsworth.pdf": {
+   "bytes": 5043,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Applications/PXA-2024-0117_Harkwell_Ridge.pdf": {
+   "bytes": 3410,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Applications/PXA-2025-0198_Elmsworth.pdf": {
+   "bytes": 3650,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Applications/PXA-2025-0231_Inverter_Spec_Sheets.pdf": {
+   "bytes": 13072,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Applications/PXA-2025-0231_Stated_480kW.pdf": {
+   "bytes": 8903,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Applications/PXA-2025-0244_Merrow_Creamery.pdf": {
+   "bytes": 5969,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Commissioning/2017-09-28_Merrow_Creamery_Commissioning.pdf": {
+   "bytes": 5118,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Commissioning/Municipal/Checklist_Cravenwood_High.pdf": {
+   "bytes": 4931,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Commissioning/Municipal/Checklist_Darnwick_Elementary.pdf": {
+   "bytes": 3460,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Commissioning/Municipal/Checklist_Holcott_Library.pdf": {
+   "bytes": 4558,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Commissioning/Municipal/Checklist_Lockmere_Middle.pdf": {
+   "bytes": 6022,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Commissioning/Municipal/Checklist_Marden_Falls_WRF.pdf": {
+   "bytes": 2772,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Commissioning/Municipal/Checklist_Tresbay_Community_Center.pdf": {
+   "bytes": 2257,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Commissioning/PC-CX-01_Prairie_Corridor_Commissioning_Checklist.pdf": {
+   "bytes": 2449,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Commissioning/PC-SAT-01_Prairie_Corridor_Site_Acceptance_Procedure.pdf": {
+   "bytes": 2485,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Commissioning/PXA-2023-0629_Corwyn_Commissioning_Checklist.pdf": {
+   "bytes": 2379,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Commissioning/PXA-2023-0629_Corwyn_Vexlar_Certificate_of_Conformance.pdf": {
+   "bytes": 2507,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Commissioning/PXA-2023-0629_Corwyn_Witness_Test_Record_WT-0629-01.pdf": {
+   "bytes": 9739,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Commissioning/PXA-2024-0002_Halbray_Commissioning_Checklist.pdf": {
+   "bytes": 1738,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Commissioning/PXA-2024-0099_Wintbrook_Commissioning_Checklist.pdf": {
+   "bytes": 1501,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Contracts/Harkwell_Ridge/2025-07-08_Amendment_Request.eml": {
+   "bytes": 3578,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Contracts/Harkwell_Ridge/Executed_ISA_Harkwell_Ridge.docx": {
+   "bytes": 10249,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Contracts/ISA-Corwyn-Office-Complex_Executed_Agreement.docx": {
+   "bytes": 12895,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Contracts/ISA-Corwyn-Office-Complex_Executed_Summary.pdf": {
+   "bytes": 1268,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Contracts/ISA-Halbray-Field-Site-3_Executed_Summary.pdf": {
+   "bytes": 1382,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Contracts/ISA-Wintbrook-Processing_Executed_Summary.pdf": {
+   "bytes": 849,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Correspondence/2025-05-12_Kelloway_Township_Electrical_Permit_EP-25-0418.pdf": {
+   "bytes": 1016,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Correspondence/2025-05-27_Wrenford_Electrical_Permit_WEP-25-0317.pdf": {
+   "bytes": 1035,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Correspondence/2025-06-18_Halston_Electrical_Permit_E-2025-0611.pdf": {
+   "bytes": 948,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Correspondence/2025-06-20_AML_Escalation_Letter.pdf": {
+   "bytes": 7140,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Correspondence/2025-06-27_Backlog_Review_Directive.docx": {
+   "bytes": 3181,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Correspondence/2025-06-30_Brookfen_Escalation.eml": {
+   "bytes": 5401,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Correspondence/2025-07-01_RegAffairs_Tasking_Memo.docx": {
+   "bytes": 7564,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Correspondence/2025-07-02_Wrenford_Final_Approval_WEP-25-0317.pdf": {
+   "bytes": 1509,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Correspondence/2025-07-07_APUC_Information_Request.pdf": {
+   "bytes": 7396,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Correspondence/2025-07-09_Halbray_Backfeed_Request.pdf": {
+   "bytes": 989,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Correspondence/2025-07-10_Corwyn_PTO_Request.pdf": {
+   "bytes": 721,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/DER_Program_Contact_Directory.xlsx": {
+   "bytes": 3130,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Equipment/2025-06_Supplier_Lead_Time_Report.xlsx": {
+   "bytes": 6829,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Equipment/Completed_Sites_Awaiting_Equipment.xlsx": {
+   "bytes": 4647,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Equipment/Corvane_OL-1500R_UPS_Data_Sheet.pdf": {
+   "bytes": 947,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Equipment/Norstead_NPC-38_DNP3_Device_Profile.pdf": {
+   "bytes": 1068,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Equipment/PC-POI-R1_Prairie_Corridor_Settings_Sheet_RevA.pdf": {
+   "bytes": 2808,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Equipment/PC-POI-R1_Prairie_Corridor_Settings_Sheet_RevB.pdf": {
+   "bytes": 2987,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Equipment/PC-RTU-01_Prairie_Corridor_Configuration_Record.xlsx": {
+   "bytes": 4709,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Equipment/PC-RTU-01_Prairie_Corridor_Modbus_Device_Table.xlsx": {
+   "bytes": 1150,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Equipment/PC-RTU-01_Prairie_Corridor_RTU_Installation_Drawing.pdf": {
+   "bytes": 2731,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Equipment/PXA-2023-0629_Corwyn_Canopy_Cable_Schedule.xlsx": {
+   "bytes": 3054,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Equipment/PXA-2023-0629_Corwyn_Canopy_String_and_Combiner_Schedule.xlsx": {
+   "bytes": 2378,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Equipment/PXA-2023-0629_Corwyn_Equipment_Schedule.xlsx": {
+   "bytes": 4557,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Equipment/PXA-2023-0629_Corwyn_Monitoring_and_Communications_Schedule.xlsx": {
+   "bytes": 2656,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Equipment/PXA-2024-0002_Halbray_Auxiliary_Power_and_Controls_Schedule.xlsx": {
+   "bytes": 1004,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Equipment/PXA-2024-0002_Halbray_Equipment_Schedule.xlsx": {
+   "bytes": 3099,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Equipment/PXA-2024-0002_Halbray_Inverter_Skid_Schedule.xlsx": {
+   "bytes": 2323,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Equipment/PXA-2024-0002_Halbray_Tracker_Row_Wiring_Schedule.xlsx": {
+   "bytes": 1238,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Equipment/PXA-2024-0099_Wintbrook_125V_DC_Battery_Sizing.xlsx": {
+   "bytes": 1845,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Equipment/PXA-2024-0099_Wintbrook_125V_DC_Panel_Schedule.xlsx": {
+   "bytes": 1156,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Equipment/PXA-2024-0099_Wintbrook_Cable_Schedule.xlsx": {
+   "bytes": 4928,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Equipment/PXA-2024-0099_Wintbrook_DER_Breaker_and_Relay_Data.pdf": {
+   "bytes": 910,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Equipment/PXA-2024-0099_Wintbrook_One-Line_Diagram.pdf": {
+   "bytes": 3781,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Equipment/PXA-2024-0099_Wintbrook_Racking_Submittal.pdf": {
+   "bytes": 1245,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Equipment/PXA-2024-0099_Wintbrook_Trip_Battery_Rack_Drawing.pdf": {
+   "bytes": 936,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Equipment/Ravenell_RCB-12-1000_Combiner_Data_Sheet.pdf": {
+   "bytes": 581,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Equipment/SOC_PTO_Hold_Log.xlsx": {
+   "bytes": 3149,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Equipment/Vexlar_VX-C_Series_Inverter_Data_Sheet.pdf": {
+   "bytes": 957,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Planning/2024-10-15_ALN-108_Planning_Study.docx": {
+   "bytes": 7468,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Planning/2025-07-02_PreApp_Request_ALN-108.pdf": {
+   "bytes": 3903,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Planning/Hosting_Capacity_Map_Export_2024-05-15.xlsx": {
+   "bytes": 5770,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Queue/2025-07-14_Active_Queue_Report.xlsx": {
+   "bytes": 43806,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Queue/2025-07-14_On_Hold_Queue_Report.xlsx": {
+   "bytes": 17589,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Queue/Construction_WO_Payment_Ledger.xlsx": {
+   "bytes": 5413,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Queue/Notices/2025-04-22_NOIW_PXA-2024-0161.pdf": {
+   "bytes": 3687,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Queue/Remittances/2025-06-09_Remittance_PXA-2023-0871.pdf": {
+   "bytes": 925,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Queue/Remittances/2025-06-17_Remittance_PXA-2024-0155.pdf": {
+   "bytes": 793,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Queue/Remittances/2025-06-24_Remittance_PXA-2024-0203.pdf": {
+   "bytes": 556,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Queue/Withdrawal_Notice_Log.xlsx": {
+   "bytes": 2072,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Screening/Abnormality_Hold_List.xlsx": {
+   "bytes": 1835,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Screening/Existing_DER_Register_Extract.xlsx": {
+   "bytes": 5743,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Screening/Standards_Conflict_Hold_List.xlsx": {
+   "bytes": 3090,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Standards/CEL-2025-Q2_Certified_Equipment_List.xlsx": {
+   "bytes": 6350,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Standards/DIS-01_Rev4_DER_Interconnection_Standard.pdf": {
+   "bytes": 19115,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Standards/DPS-07_Rev2_Distribution_Protection_Standard.pdf": {
+   "bytes": 12475,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Standards/ERP-9_Engineering_Referral_Procedure.pdf": {
+   "bytes": 13462,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Standards/OG-17_Equipment_Deployment_Prioritization.pdf": {
+   "bytes": 10562,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Standards/Queue_Management_Withdrawal_Policy.docx": {
+   "bytes": 14307,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Standards/SRP-3_Rev3_Supplemental_Review_Procedure.pdf": {
+   "bytes": 8711,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Standards/Superseded/CEL-2024-Q4_Certified_Equipment_List.xlsx": {
+   "bytes": 5478,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Standards/TCS-02_Telemetry_Comms_Standard.pdf": {
+   "bytes": 13967,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Standards/Tariff_Excerpt_S12_Interconnection.pdf": {
+   "bytes": 8478,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Standards/Witness_Test_Waiver_Procedure.pdf": {
+   "bytes": 7673,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Studies/ALN-214_AMI_Interval_Load_Export.xlsx": {
+   "bytes": 124911,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Studies/Bramwick_Commons_Screening_Memo_v1.docx": {
+   "bytes": 2926,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Studies/SIS-2025-006_Prairie_Corridor_Report.pdf": {
+   "bytes": 3214,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Studies/SIS_Backlog_Status_2025-07.xlsx": {
+   "bytes": 9327,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/openproject/openproject_dump.sql": {
+   "bytes": 1833704,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/wiki_js/wiki_dump.sql": {
+   "bytes": 2696367,
+   "mode": "644"
+  },
+  "filesystem/Corryn_PTO_Memo.docx": {
+   "bytes": 37940,
+   "mode": "644"
+  },
+  "filesystem/Corwyn_PTO_Memo.docx": {
+   "bytes": 37940,
+   "mode": "644"
+  },
+  "filesystem/constraint_register.csv": {
+   "bytes": 12639,
+   "mode": "644"
+  },
+  "filesystem/constraint_register.xlsx": {
+   "bytes": 8928,
+   "mode": "644"
+  },
+  "filesystem/outputs/Corwyn_PTO_Memo.docx": {
+   "bytes": 37940,
+   "mode": "644"
+  }
+ },
+ "deleted": [],
+ "skipped": [],
+ "baseline": true,
+ "note": null,
+ "error": null
+}

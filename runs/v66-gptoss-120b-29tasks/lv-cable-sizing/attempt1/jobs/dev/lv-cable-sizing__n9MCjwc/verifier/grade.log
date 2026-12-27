@@ -1,0 +1,11 @@
+{
+  "task_id": "lv-cable-sizing",
+  "judge_model": "openai/gpt-oss-120b",
+  "score_key": "combined_score",
+  "reward": 0.0014248608534322823,
+  "exec_status": "ok",
+  "valid": 1.0,
+  "judge_status": "ok",
+  "judge_calls": 1
+}
+paper score 0.0187012987012987 -> /logs/verifier/grade.json

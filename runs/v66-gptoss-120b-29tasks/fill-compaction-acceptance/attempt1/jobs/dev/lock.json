@@ -1,0 +1,87 @@
+{
+    "schema_version": 2,
+    "created_at": "2026-12-27T06:55:08.780471Z",
+    "harbor": {
+        "version": "0.20.0",
+        "is_editable": false
+    },
+    "n_concurrent_trials": 1,
+    "retry": {
+        "max_retries": 0,
+        "exclude_exceptions": [
+            "AgentAuthenticationError",
+            "AgentTimeoutError",
+            "VerifierOutputParseError",
+            "RewardFileEmptyError",
+            "VerifierTimeoutError",
+            "RewardFileNotFoundError",
+            "ModelNotFoundError",
+            "AgentSafetyRefusalError",
+            "ApiUsageLimitError"
+        ],
+        "wait_multiplier": 1.0,
+        "min_wait_sec": 1.0,
+        "max_wait_sec": 60.0
+    },
+    "trials": [
+        {
+            "schema_version": 1,
+            "task": {
+                "name": "fill-compaction-acceptance",
+                "type": "local",
+                "digest": "sha256:2ff7643736e0152a32d61e3dbcdef68eab331c79cb78175cfb059fdccd5bdc46",
+                "path": "/home/viji/ple/runs/v66-gptoss-120b-29tasks/fill-compaction-acceptance/tasks/fill-compaction-acceptance"
+            },
+            "install_only": false,
+            "timeout_multiplier": 1.0,
+            "agent": {
+                "import_path": "kit.harbor_agent:ServeAgent",
+                "model_name": "openai-compatible/openai/gpt-oss-120b:floor",
+                "skills": [],
+                "resume_trajectory": false,
+                "extra_allowed_hosts": [],
+                "kwargs": {
+                    "harness": "ple-lean-staged-critic-v66",
+                    "image": "plebench-serve:61d1dbf0e7c152af",
+                    "serve": "/opt/harness/venv/bin/python /opt/harness/src/serve.py",
+                    "allow": [
+                        "openrouter.ai:443"
+                    ],
+                    "exceptions": [],
+                    "run": "fb3b94157fa3",
+                    "deliverables": {
+                        "fill-compaction-acceptance": [
+                            "/filesystem/",
+                            "/app/output/",
+                            "/app/tools/.apps_data/"
+                        ]
+                    },
+                    "env_file": "/home/viji/.cache/plebench/.kit/private_env/281657-17d77d374c39/serve.env"
+                },
+                "mcp_servers": []
+            },
+            "skills": [],
+            "environment": {
+                "import_path": "kit.harbor_docker:KitDockerEnvironment",
+                "force_build": false,
+                "delete": true,
+                "cpu_enforcement_policy": "auto",
+                "memory_enforcement_policy": "auto",
+                "extra_docker_compose": [
+                    "/home/viji/ple/runs/v66-gptoss-120b-29tasks/fill-compaction-acceptance/attempt1/task-limits.yaml"
+                ],
+                "kwargs": {},
+                "extra_allowed_hosts": []
+            },
+            "extra_docker_compose": [
+                {
+                    "path": "/home/viji/ple/runs/v66-gptoss-120b-29tasks/fill-compaction-acceptance/attempt1/task-limits.yaml",
+                    "digest": "sha256:e85cbd536ab161eb02f3f3298073716bb2163b2a211635db55082bef88131523"
+                }
+            ],
+            "verifier": {
+                "disable": false
+            }
+        }
+    ]
+}

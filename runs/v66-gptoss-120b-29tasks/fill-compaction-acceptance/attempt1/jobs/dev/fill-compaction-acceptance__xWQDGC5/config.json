@@ -1,0 +1,36 @@
+{
+    "task": {
+        "path": "/home/viji/ple/runs/v66-gptoss-120b-29tasks/fill-compaction-acceptance/tasks/fill-compaction-acceptance"
+    },
+    "trial_name": "fill-compaction-acceptance__xWQDGC5",
+    "trials_dir": "/home/viji/ple/runs/v66-gptoss-120b-29tasks/fill-compaction-acceptance/attempt1/jobs/dev",
+    "agent": {
+        "import_path": "kit.harbor_agent:ServeAgent",
+        "model_name": "openai-compatible/openai/gpt-oss-120b:floor",
+        "kwargs": {
+            "harness": "ple-lean-staged-critic-v66",
+            "image": "plebench-serve:61d1dbf0e7c152af",
+            "serve": "/opt/harness/venv/bin/python /opt/harness/src/serve.py",
+            "allow": [
+                "openrouter.ai:443"
+            ],
+            "exceptions": [],
+            "run": "fb3b94157fa3",
+            "deliverables": {
+                "fill-compaction-acceptance": [
+                    "/filesystem/",
+                    "/app/output/",
+                    "/app/tools/.apps_data/"
+                ]
+            },
+            "env_file": "/home/viji/.cache/plebench/.kit/private_env/281657-17d77d374c39/serve.env"
+        }
+    },
+    "environment": {
+        "import_path": "kit.harbor_docker:KitDockerEnvironment",
+        "extra_docker_compose": [
+            "/home/viji/ple/runs/v66-gptoss-120b-29tasks/fill-compaction-acceptance/attempt1/task-limits.yaml"
+        ]
+    },
+    "job_id": "50a9bac2-01a4-4299-a0e2-88ec2849a596"
+}

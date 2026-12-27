@@ -1,0 +1,1 @@
+/usr/bin/mariadbd-safe-helper: Can't create/write to file '/.apps_data/mysql/mysqld_startup.log' (Errcode: 13 "Permission denied")

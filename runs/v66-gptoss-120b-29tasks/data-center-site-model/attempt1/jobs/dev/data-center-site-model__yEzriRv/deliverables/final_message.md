@@ -1,0 +1,1 @@
+Completed task (budget_exhausted) in 100 calls. Deliverables written: ['/filesystem/frontier__DCBim__p6_002/output/constraint_register.csv', '/filesystem/frontier__DCBim__p6_002/output/constraint_register.xlsx', '/filesystem/frontier__DCBim__p6_002/output/submission/model.ifc', '/filesystem/frontier__DCBim__p6_002/output/summary.txt']

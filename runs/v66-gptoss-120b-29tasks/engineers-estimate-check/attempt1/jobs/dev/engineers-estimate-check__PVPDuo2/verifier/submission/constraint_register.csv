@@ -1,0 +1,11 @@
+id,document,clause,requirement,value,items_bound
+CR-001,DSR_Ph3_Engineers_Estimate.xlsx,Bond,Bond: 10% of Section 2 subtotal,0.1,bond
+CR-002,DSR_Ph3_Engineers_Estimate.xlsx,Section 2 Subtotal,Section 2 Subtotal: sum of listed items,0,subtotal
+CR-003,DSR_Ph3_Improvement_Plans_C1-C9.pdf,C-6 Drainage Pipe Length,Drainage Pipe Length C-6: as shown on plan,0,pipe length
+CR-004,DSR_Ph3_Improvement_Plans_C1-C9.pdf,C-8 Drainage Pipe Length,Drainage Pipe Length C-8: as shown on plan,0,pipe length
+CR-005,DSR_Ph3_Improvement_Plans_C1-C9.pdf,C-9 Drainage Pipe Length,Drainage Pipe Length C-9: as shown on plan,0,pipe length
+CR-006,DSR_Ph3_StormDrain_HGL.xlsx,Pipe Schedule Length,Storm Drain Pipe Length: as per schedule,0,pipe length
+CR-007,DSR_Ph3_StormDrain_HGL.xlsx,Pipe Unit Price,Pipe Unit Price: as per schedule,0,unit price
+CR-008,DSR_Ph3_StormDrain_HGL.xlsx,Pipe Quantity,Pipe Quantity: as per schedule,0,quantity
+CR-009,DSR_Ph3_Detention_Calc_prelim.xlsx,Detention Volume,Detention Volume: as calculated,0,detention
+CR-010,DSR_Ph3_Water_Budget.xlsx,Water Budget Total,Water Budget Total: as calculated,0,budget

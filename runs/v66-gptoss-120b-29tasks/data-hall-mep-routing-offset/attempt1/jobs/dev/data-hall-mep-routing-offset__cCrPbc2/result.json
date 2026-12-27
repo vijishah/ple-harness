@@ -1,0 +1,136 @@
+{
+    "id": "93fe4ded-4142-4749-83ff-23ebf8540396",
+    "task_name": "ple/data-hall-mep-routing-offset",
+    "trial_name": "data-hall-mep-routing-offset__cCrPbc2",
+    "trial_uri": "file:///home/viji/ple/runs/v66-gptoss-120b-29tasks/data-hall-mep-routing-offset/attempt1/jobs/dev/data-hall-mep-routing-offset__cCrPbc2",
+    "task_id": {
+        "path": "/home/viji/ple/runs/v66-gptoss-120b-29tasks/data-hall-mep-routing-offset/tasks/data-hall-mep-routing-offset"
+    },
+    "source": null,
+    "task_checksum": "3ed96f64c7f35b77ef83bafd4f9d8c0dc9ffc9c9e0152a80d42f0681d7066a0d",
+    "config": {
+        "task": {
+            "path": "/home/viji/ple/runs/v66-gptoss-120b-29tasks/data-hall-mep-routing-offset/tasks/data-hall-mep-routing-offset",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": null
+        },
+        "trial_name": "data-hall-mep-routing-offset__cCrPbc2",
+        "trials_dir": "/home/viji/ple/runs/v66-gptoss-120b-29tasks/data-hall-mep-routing-offset/attempt1/jobs/dev",
+        "install_only": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": null,
+            "import_path": "kit.harbor_agent:ServeAgent",
+            "model_name": "openai-compatible/openai/gpt-oss-120b:floor",
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {
+                "harness": "ple-lean-staged-critic-v66",
+                "image": "plebench-serve:29c98460d0d6917a",
+                "serve": "/opt/harness/venv/bin/python /opt/harness/src/serve.py",
+                "allow": [
+                    "openrouter.ai:443"
+                ],
+                "exceptions": [],
+                "run": "6b7172168d60",
+                "deliverables": {
+                    "data-hall-mep-routing-offset": [
+                        "/app/files/dc_model__hall_seed005_d100__mep_routing/output/solution.py"
+                    ]
+                },
+                "env_file": "/home/viji/.cache/plebench/.kit/private_env/121514-8f4866615327/serve.env"
+            },
+            "mcp_servers": []
+        },
+        "environment": {
+            "type": null,
+            "import_path": "kit.harbor_docker:KitDockerEnvironment",
+            "force_build": false,
+            "delete": true,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [
+                "/home/viji/ple/runs/v66-gptoss-120b-29tasks/data-hall-mep-routing-offset/attempt1/task-limits.yaml"
+            ],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "job_id": "2ccdd359-e324-4f6b-9d42-4f27f74f1222"
+    },
+    "agent_info": {
+        "name": "plebench-serve",
+        "version": "ple-lean-staged-critic-v66 (plebench-serve:29c98460d0d6917a)",
+        "model_info": {
+            "name": "openai/gpt-oss-120b:floor",
+            "provider": "openai-compatible"
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": 999250,
+        "n_cache_tokens": 869312,
+        "n_output_tokens": 48648,
+        "cost_usd": null,
+        "rollout_details": null,
+        "metadata": {
+            "serve_status": "completed",
+            "serve_requests": 28,
+            "serve_models": [
+                "openai/gpt-oss-120b:floor"
+            ]
+        }
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 0.0
+        }
+    },
+    "exception_info": null,
+    "started_at": "2026-12-26T07:39:53.087106Z",
+    "finished_at": "2026-12-26T07:46:25.140539Z",
+    "environment_setup": {
+        "started_at": "2026-12-26T07:39:53.118991Z",
+        "finished_at": "2026-12-26T07:39:59.545448Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-12-26T07:39:59.545510Z",
+        "finished_at": "2026-12-26T07:40:01.261704Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-12-26T07:40:01.261972Z",
+        "finished_at": "2026-12-26T07:45:50.287620Z"
+    },
+    "verifier": {
+        "started_at": "2026-12-26T07:46:02.844518Z",
+        "finished_at": "2026-12-26T07:46:25.140518Z"
+    },
+    "step_results": null
+}

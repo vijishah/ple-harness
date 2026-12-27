@@ -1,0 +1,39 @@
+{
+    "id": "c0dca8e0-5f22-4ffa-bd2d-314839448aa3",
+    "started_at": "2026-12-27T09:09:16.521786",
+    "updated_at": "2026-12-27T09:28:58.756795",
+    "finished_at": "2026-12-27T09:28:58.756795",
+    "n_total_trials": 1,
+    "stats": {
+        "n_completed_trials": 1,
+        "n_errored_trials": 0,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "plebench-serve__openai/gpt-oss-120b:floor__adhoc": {
+                "n_trials": 1,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "mean": 0.05194805194805195
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "reward": {
+                        "0.05194805194805195": [
+                            "solar-supplemental-review__TpAjgNd"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        },
+        "n_input_tokens": 11538625,
+        "n_cache_tokens": 11277536,
+        "n_output_tokens": 44177,
+        "cost_usd": null
+    }
+}

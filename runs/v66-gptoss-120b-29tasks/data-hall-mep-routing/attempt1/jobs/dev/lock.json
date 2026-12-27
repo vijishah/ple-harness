@@ -1,0 +1,85 @@
+{
+    "schema_version": 2,
+    "created_at": "2026-12-26T07:20:56.016084Z",
+    "harbor": {
+        "version": "0.20.0",
+        "is_editable": false
+    },
+    "n_concurrent_trials": 1,
+    "retry": {
+        "max_retries": 0,
+        "exclude_exceptions": [
+            "VerifierOutputParseError",
+            "RewardFileEmptyError",
+            "ApiUsageLimitError",
+            "ModelNotFoundError",
+            "AgentAuthenticationError",
+            "VerifierTimeoutError",
+            "RewardFileNotFoundError",
+            "AgentTimeoutError",
+            "AgentSafetyRefusalError"
+        ],
+        "wait_multiplier": 1.0,
+        "min_wait_sec": 1.0,
+        "max_wait_sec": 60.0
+    },
+    "trials": [
+        {
+            "schema_version": 1,
+            "task": {
+                "name": "data-hall-mep-routing",
+                "type": "local",
+                "digest": "sha256:4d68939aff0d864824672371de098eedd35a7b1e9d4773e1ec42ce886975ee67",
+                "path": "/home/viji/ple/runs/v66-gptoss-120b-29tasks/data-hall-mep-routing/tasks/data-hall-mep-routing"
+            },
+            "install_only": false,
+            "timeout_multiplier": 1.0,
+            "agent": {
+                "import_path": "kit.harbor_agent:ServeAgent",
+                "model_name": "openai-compatible/openai/gpt-oss-120b:floor",
+                "skills": [],
+                "resume_trajectory": false,
+                "extra_allowed_hosts": [],
+                "kwargs": {
+                    "harness": "ple-lean-staged-critic-v66",
+                    "image": "plebench-serve:29c98460d0d6917a",
+                    "serve": "/opt/harness/venv/bin/python /opt/harness/src/serve.py",
+                    "allow": [
+                        "openrouter.ai:443"
+                    ],
+                    "exceptions": [],
+                    "run": "82be6092401f",
+                    "deliverables": {
+                        "data-hall-mep-routing": [
+                            "/app/files/dc_model__hall_seed000_d000__mep_routing/output/solution.py"
+                        ]
+                    },
+                    "env_file": "/home/viji/.cache/plebench/.kit/private_env/84515-969c78989a6e/serve.env"
+                },
+                "mcp_servers": []
+            },
+            "skills": [],
+            "environment": {
+                "import_path": "kit.harbor_docker:KitDockerEnvironment",
+                "force_build": false,
+                "delete": true,
+                "cpu_enforcement_policy": "auto",
+                "memory_enforcement_policy": "auto",
+                "extra_docker_compose": [
+                    "/home/viji/ple/runs/v66-gptoss-120b-29tasks/data-hall-mep-routing/attempt1/task-limits.yaml"
+                ],
+                "kwargs": {},
+                "extra_allowed_hosts": []
+            },
+            "extra_docker_compose": [
+                {
+                    "path": "/home/viji/ple/runs/v66-gptoss-120b-29tasks/data-hall-mep-routing/attempt1/task-limits.yaml",
+                    "digest": "sha256:7983ddc727ed427172c6e226919aa3c1f40cb6acc9ae28e11310c1dd112f4784"
+                }
+            ],
+            "verifier": {
+                "disable": false
+            }
+        }
+    ]
+}

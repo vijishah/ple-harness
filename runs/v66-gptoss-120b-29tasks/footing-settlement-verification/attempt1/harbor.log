@@ -1,0 +1,26 @@
+  1/1 Mean: 0.048 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 0:09:50 0:00:00
+adhoc • plebench-serve • openai/gpt-oss-120b:floor
+┏━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━┓
+┃ Trials ┃ Exceptions ┃  Mean ┃
+┡━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━┩
+│      1 │          0 │ 0.048 │
+└────────┴────────────┴───────┘
+
+┏━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━┓
+┃ Reward              ┃ Count ┃
+┡━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━┩
+│ 0.04838709677419355 │     1 │
+└─────────────────────┴───────┘
+
+Job Info
+Total runtime: 9m 51s
+Results written to 
+/home/viji/ple/runs/v66-gptoss-120b-29tasks/footing-settlement-verification/atte
+mpt1/jobs/dev/result.json
+Inspect results by running `harbor view 
+/home/viji/ple/runs/v66-gptoss-120b-29tasks/footing-settlement-verification/atte
+mpt1/jobs`
+Share results by running `harbor upload 
+/home/viji/ple/runs/v66-gptoss-120b-29tasks/footing-settlement-verification/atte
+mpt1/jobs/dev`
+

@@ -1,0 +1,59 @@
+SUPPLEMENTAL REVIEW SCREEN DETERMINATION
+To: Meera Vellanki, Manager, Interconnection Studies
+From: Priya Ranganathan, Interconnection Studies
+Date: 07/14/2025
+Subject: Bramwick Commons Solar (1.8 MW, Feeder ALN-214) — 
+Supplemental Review Screen Determination
+1. Project
+Applicant
+Bramwick Commons Solar LLC
+Project
+Bramwick Commons Solar
+Requested capacity
+1.8 MW
+Point of Interconnection (POI)
+Feeder ALN-214
+Resource type
+Solar
+2. Screen applied
+100%-of-minimum-load screen for solar, per SRP-3 Rev 3 §4 (effective 
+02/10/2025).
+3. Analysis
+Reviewed AMI interval load data for Feeder ALN-214 (file 
+ALN-214_AMI_Interval_Load_Export.xlsx). The minimum feeder load over 
+the 12-month period (2024-07-01 to 2025-06-30) is 1.1 MW (1100 kW).
+4. Comparison
+Requested capacity
+Feeder minimum 
+load
+Result
+1.8 MW
+1.1 MW
+FAILED
+5. Recommendation
+A Study Agreement is required prior to advancement. The application should 
+not proceed on the supplemental-review track. Offer a Study Agreement to 
+Bramwick Commons Solar LLC covering the technical conditions that caused 
+the failed screen.
+
+6. Disposition
+
+Return supplemental review file to Interconnection Studies queue with a 
+failed-screen flag on Feeder ALN-214.
+
+Notify the applicant of the screen result and forward the Study 
+Agreement package.
+
+Hold advancement of the PXA record for Bramwick Commons Solar until 
+the Study Agreement is executed.
+Signed:
+Priya Ranganathan
+Staff Analyst, Interconnection Studies
+Alleniom Utilities
+priya.ranganathan@alleniom.com
+07/14/2025
+Reviewed by:
+Meera Vellanki
+Manager, Interconnection Studies
+07/14/2025
+Reference standard: SRP-3 Rev 3 §4 (Supplemental Review Procedure)

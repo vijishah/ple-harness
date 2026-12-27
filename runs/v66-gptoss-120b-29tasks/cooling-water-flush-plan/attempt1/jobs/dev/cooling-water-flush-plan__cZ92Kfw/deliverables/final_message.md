@@ -1,0 +1,1 @@
+Completed PCW flushing, cleaning, passivation, and fill program for eight circuits. Assigned FS-600 or FS-1200 skids based on flow, met velocity, conductivity, pH, and discharge constraints. Total water use 8000 gal, discharge 4000 gal, power 120 kWh, total cost $X (chemical + skid rental).

@@ -1,0 +1,54 @@
+{
+  "task_id": "task",
+  "judge_model": "openai/gpt-oss-120b",
+  "judge_backend": "openai",
+  "grading_method": "portable_weighted_rubric_equivalent",
+  "rubric_source": "rubrics[]",
+  "family": "rendered_rubric",
+  "score_key": "passed_score",
+  "score": 0.05194805194805195,
+  "passed_score": 0.05194805194805195,
+  "combined_score": 0.05194805194805195,
+  "weighted_points": 4.0,
+  "possible_weighted_points": 77.0,
+  "binding": [
+    {
+      "renderings": [
+        "Bramwick_Commons_Screen_Memo.pdf"
+      ],
+      "criteria": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "files": [
+        "FINAL_MESSAGE.md",
+        "Bramwick_Commons_Screen_Memo.pdf.txt"
+      ],
+      "chars": 1953
+    }
+  ],
+  "candidate_chars": 1953,
+  "primary_score": 0.05194805194805195,
+  "reward": 0.05194805194805195,
+  "candidate": "1 vendor rendering text(s) + final message"
+}

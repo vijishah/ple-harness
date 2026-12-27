@@ -1,0 +1,14 @@
+{
+  "combined_score": 0.0,
+  "valid": 0.0,
+  "script_seconds": 0.6,
+  "exec_status": "ERR_EXEC",
+  "reason": "script exited 1: grade_i3nxnqll/solution.py\", line 611, in <module>\n    main()\n  File \"/tmp/dcgrade_i3nxnqll/solution.py\", line 597, in main\n    f = build_model()\n        ^^^^^^^^^^^^^\n  File \"/tmp/dcgrade_i3nxnqll/solution.py\", line 355, in build_model\n    f, storey = create_ifc_project()\n                ^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/dcgrade_i3nxnqll/solution.py\", line 128, in create_ifc_project\n    f.create_entity(\"IfcSIUnit\", UnitType=\"LENGTHUNIT\", Name=\"MILLIMETRE\"),\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.11/site-packages/ifcopenshell/file.py\", line 746, in create_entity\n    e[idx] = arg\n    ~^^^^^\n  File \"/usr/local/lib/python3.11/site-packages/ifcopenshell/entity_instance.py\", line 378, in __setitem__\n    self.method_list[idx](self.wrapped_data, idx, entity_instance.unwrap_value(value))\n  File \"/usr/local/lib/python3.11/site-packages/ifcopenshell/ifcopenshell_wrapper.py\", line 6294, in setArgumentAsString\n    return _ifcopenshell_wrapper.entity_instance_setArgumentAsString(self, i, a)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Unable to find keyword in schema: MILLIMETRE\n"
+}{
+  "combined_score": 0.0,
+  "valid": 0.0,
+  "script_seconds": 0.6,
+  "exec_status": "ERR_EXEC",
+  "reason": "script exited 1: grade_i3nxnqll/solution.py\", line 611, in <module>\n    main()\n  File \"/tmp/dcgrade_i3nxnqll/solution.py\", line 597, in main\n    f = build_model()\n        ^^^^^^^^^^^^^\n  File \"/tmp/dcgrade_i3nxnqll/solution.py\", line 355, in build_model\n    f, storey = create_ifc_project()\n                ^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/dcgrade_i3nxnqll/solution.py\", line 128, in create_ifc_project\n    f.create_entity(\"IfcSIUnit\", UnitType=\"LENGTHUNIT\", Name=\"MILLIMETRE\"),\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.11/site-packages/ifcopenshell/file.py\", line 746, in create_entity\n    e[idx] = arg\n    ~^^^^^\n  File \"/usr/local/lib/python3.11/site-packages/ifcopenshell/entity_instance.py\", line 378, in __setitem__\n    self.method_list[idx](self.wrapped_data, idx, entity_instance.unwrap_value(value))\n  File \"/usr/local/lib/python3.11/site-packages/ifcopenshell/ifcopenshell_wrapper.py\", line 6294, in setArgumentAsString\n    return _ifcopenshell_wrapper.entity_instance_setArgumentAsString(self, i, a)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Unable to find keyword in schema: MILLIMETRE\n"
+}
+evaluator exit: 0

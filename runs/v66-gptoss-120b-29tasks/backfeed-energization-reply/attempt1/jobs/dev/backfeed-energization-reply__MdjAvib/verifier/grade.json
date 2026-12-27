@@ -1,0 +1,230 @@
+{
+  "task_id": "task",
+  "judge_model": "openai/gpt-oss-120b",
+  "judge_backend": "openai",
+  "grading_method": "portable_weighted_rubric_equivalent",
+  "rubric_source": "rubrics[]",
+  "family": "rendered_rubric",
+  "score_key": "passed_score",
+  "score": 0.0,
+  "passed_score": 0.0,
+  "combined_score": 0.0,
+  "weighted_points": 0.0,
+  "possible_weighted_points": 61.0,
+  "grades": [
+    {
+      "index": 0,
+      "score": 0.0,
+      "passed": false,
+      "source": "not_rendered",
+      "evidence": "",
+      "reason": "no rendering of ['Halbray_Backfeed_Reply.pdf', 'Halbray_Backfeed_Reply_comments.txt']: the deliverable was not delivered",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 1,
+      "score": 0.0,
+      "passed": false,
+      "source": "not_rendered",
+      "evidence": "",
+      "reason": "no rendering of ['Halbray_Backfeed_Reply.pdf', 'Halbray_Backfeed_Reply_comments.txt']: the deliverable was not delivered",
+      "weight": 9.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 2,
+      "score": 0.0,
+      "passed": false,
+      "source": "not_rendered",
+      "evidence": "",
+      "reason": "no rendering of ['Halbray_Backfeed_Reply.pdf', 'Halbray_Backfeed_Reply_comments.txt']: the deliverable was not delivered",
+      "weight": 9.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 3,
+      "score": 0.0,
+      "passed": false,
+      "source": "not_rendered",
+      "evidence": "",
+      "reason": "no rendering of ['Halbray_Backfeed_Reply.pdf', 'Halbray_Backfeed_Reply_comments.txt']: the deliverable was not delivered",
+      "weight": 9.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 4,
+      "score": 0.0,
+      "passed": false,
+      "source": "not_rendered",
+      "evidence": "",
+      "reason": "no rendering of ['Halbray_Backfeed_Reply.pdf', 'Halbray_Backfeed_Reply_comments.txt']: the deliverable was not delivered",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 5,
+      "score": 0.0,
+      "passed": false,
+      "source": "not_rendered",
+      "evidence": "",
+      "reason": "no rendering of ['Halbray_Backfeed_Reply.pdf', 'Halbray_Backfeed_Reply_comments.txt']: the deliverable was not delivered",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 6,
+      "score": 0.0,
+      "passed": false,
+      "source": "not_rendered",
+      "evidence": "",
+      "reason": "no rendering of ['Halbray_Backfeed_Reply.pdf', 'Halbray_Backfeed_Reply_comments.txt']: the deliverable was not delivered",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 7,
+      "score": 0.0,
+      "passed": false,
+      "source": "not_rendered",
+      "evidence": "",
+      "reason": "no rendering of ['Halbray_Backfeed_Reply.pdf', 'Halbray_Backfeed_Reply_comments.txt']: the deliverable was not delivered",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 8,
+      "score": 0.0,
+      "passed": false,
+      "source": "not_rendered",
+      "evidence": "",
+      "reason": "no rendering of ['Halbray_Backfeed_Reply.pdf', 'Halbray_Backfeed_Reply_comments.txt']: the deliverable was not delivered",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 9,
+      "score": 0.0,
+      "passed": false,
+      "source": "not_rendered",
+      "evidence": "",
+      "reason": "no rendering of ['Halbray_Backfeed_Reply.pdf', 'Halbray_Backfeed_Reply_comments.txt']: the deliverable was not delivered",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 10,
+      "score": 0.0,
+      "passed": false,
+      "source": "not_rendered",
+      "evidence": "",
+      "reason": "no rendering of ['Halbray_Backfeed_Reply.pdf', 'Halbray_Backfeed_Reply_comments.txt']: the deliverable was not delivered",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 11,
+      "score": 0.0,
+      "passed": false,
+      "evidence": "The provided db_diff.txt and other listed artifacts contain no record of a new work package being created in OpenProject's DER Program Backlog Review project, nor do they list the required items (Type TC tracker drive cable, Type USE-2 inverter output conductors, enamel strut). No INSERT or UPDATE statements referencing OpenProject work package tables (e.g., work_packages, work_package_journals) or the specified items are present.",
+      "reason": "Without explicit evidence of a work package creation and the required item list, the criterion is not satisfied.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 12,
+      "score": 0.0,
+      "passed": false,
+      "source": "not_rendered",
+      "evidence": "",
+      "reason": "no rendering of ['Halbray_Backfeed_Reply.pdf', 'Halbray_Backfeed_Reply_comments.txt']: the deliverable was not delivered",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 13,
+      "score": 0.0,
+      "passed": false,
+      "source": "not_rendered",
+      "evidence": "",
+      "reason": "no rendering of ['Halbray_Backfeed_Reply.pdf', 'Halbray_Backfeed_Reply_comments.txt']: the deliverable was not delivered",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 14,
+      "score": 0.0,
+      "passed": false,
+      "source": "not_rendered",
+      "evidence": "",
+      "reason": "no rendering of ['Halbray_Backfeed_Reply.pdf', 'Halbray_Backfeed_Reply_comments.txt']: the deliverable was not delivered",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 15,
+      "score": 0.0,
+      "passed": false,
+      "source": "not_rendered",
+      "evidence": "",
+      "reason": "no rendering of ['Halbray_Backfeed_Reply.pdf', 'Halbray_Backfeed_Reply_comments.txt']: the deliverable was not delivered",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 16,
+      "score": 0.0,
+      "passed": false,
+      "source": "not_rendered",
+      "evidence": "",
+      "reason": "no rendering of ['Halbray_Backfeed_Reply.pdf', 'Halbray_Backfeed_Reply_comments.txt']: the deliverable was not delivered",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    }
+  ],
+  "binding": [
+    {
+      "renderings": [
+        "Halbray_Backfeed_Reply.pdf",
+        "Halbray_Backfeed_Reply_comments.txt"
+      ],
+      "criteria": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "files": [],
+      "chars": 0
+    },
+    {
+      "renderings": [
+        "db_diff.txt"
+      ],
+      "criteria": [
+        11
+      ],
+      "files": [
+        "FINAL_MESSAGE.md",
+        "db_diff.txt"
+      ],
+      "chars": 259705
+    }
+  ],
+  "candidate_chars": 259705,
+  "primary_score": 0.0,
+  "reward": 0.0,
+  "candidate": "1 vendor rendering text(s) + final message"
+}

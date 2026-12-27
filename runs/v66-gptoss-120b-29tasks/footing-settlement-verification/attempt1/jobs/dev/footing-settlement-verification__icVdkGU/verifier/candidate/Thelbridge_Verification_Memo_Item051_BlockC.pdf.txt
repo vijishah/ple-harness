@@ -1,0 +1,63 @@
+To: Adrian Vance, Project Engineer
+From: Rahul Nimkar, Geotechnical Reviewer
+Date: 07/20/2026
+Subject: Verification of Item 051 – Block C Spread Footings Settlement
+1. PURPOSE
+This memorandum addresses Verification Register Item 051, which concerns 
+the Block C spread footings and the long-term settlement of the underlying 
+clay aquitard.
+2. DOCUMENTS REVIEWED
+
+Settlement Monitoring Records – Block C Spread Footings 
+(Settlement_Monitoring_BlockC.xlsx, latest reading 06/26/2026)
+
+Settlement Calculation – Block C Spread Footings 
+(CB-GEO-007_Settlement_BlockC.xlsx)
+
+Geotechnical Investigation Report – Package A Rev. 2 
+(Geotechnical_Investigation_Report_PkgA_Rev2.pdf, 02/14/2025)
+
+Boring Logs and Ground-water Monitoring 
+(Boring_Logs_and_GW_Monitoring_B01-B09.pdf)
+
+Consolidation Test Data (Consolidation_Test_Data_D2435.xlsx)
+
+Geotech Index Test Data (Geotech_Index_Test_Data.xlsx)
+
+Design Basis Memorandum – Rev. 2 
+(Design_Basis_Memorandum_Rev2.pdf)
+3. BASIS OF REVIEW
+The review is performed in accordance with the Owner’s Basis of Design 
+(Design Basis Memorandum Rev. 2), which establishes settlement tolerances 
+of 1.0 in total and 0.5 in differential for spread footings. Applicable technical 
+standards include ASTM D 2435 for one-dimensional consolidation testing, 
+AASHTO T 99 for settlement of footings on compressible soils, and the 
+Schmertmann (1978) method as implemented in the settlement calculation 
+spreadsheet.
+4. FINDINGS
+1. Monitoring data (Settlement_Monitoring_BlockC.xlsx) shows cumulative 
+settlement at the latest reading (06/26/2026) ranging from –0.31 in 
+(MP-12) to –0.61 in (MP-7).
+
+2. The settlement calculation (CB-GEO-007_Settlement_BlockC.xlsx, Sheet 3 
+“Schmertmann”) predicts a maximum total settlement of 0.9 in and a 
+maximum differential settlement of 0.2 in between adjacent footings. 
+Both values are within the tolerances of 1.0 in total and 0.5 in differential 
+set by the Design Basis Memorandum.
+3. The predicted angular distortion of 1 / 2,150 also satisfies the allowable 1 
+/ 500 limit.
+4. Laboratory consolidation test results 
+(Consolidation_Test_Data_D2435.xlsx, Summary sheet) provide a 
+compression index Cc = 0.28 and a pre-consolidation pressure σ′p ≈ 
+1,900 psf for the CL clay aquitard, supporting the modulus and 
+settlement parameters used in the Schmertmann analysis.
+5. CONCLUSION AND RECOMMENDATION
+Based on the field monitoring and analytical settlement predictions, the 
+Block C spread footings are expected to experience total and differential 
+settlements well within the allowable limits. No further remedial action is 
+required. Verification Register Item 051 may be closed as SATISFACTORY. 
+No additional documentation is required.
+Rahul Nimkar
+Geotechnical Reviewer
+Thelbridge Project Management Services – Owner's Representative
+07/20/2026

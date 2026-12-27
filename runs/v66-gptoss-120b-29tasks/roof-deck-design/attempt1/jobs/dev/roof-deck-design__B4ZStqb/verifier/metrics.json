@@ -1,0 +1,470 @@
+{
+  "split": "heldout",
+  "items": [
+    "S02",
+    "S03",
+    "S04",
+    "S06",
+    "S08",
+    "S10"
+  ],
+  "parse_ok": true,
+  "parse_errors": [],
+  "combined_score": 0.004592,
+  "exec_status": "ok",
+  "mean_p": 0.10714285714285714,
+  "hard_pass_rate": 0.0,
+  "full_compliance_rate": 0.0,
+  "mean_objective": 0.0,
+  "objective_raw": 0.9345663253900859,
+  "cost": 178936.0,
+  "cost_bound": 167227.5600000004,
+  "feasible_all_scenarios": false,
+  "register_recall_hard": 0.18518518518518517,
+  "register_recall_all": 0.14285714285714285,
+  "register_precision": 0.9918032786885246,
+  "register_active": true,
+  "register_filed": 122,
+  "register_wrong": 1,
+  "families_satisfied": {
+    "H01": 0,
+    "H02": 0,
+    "H03": 1,
+    "H04": 0,
+    "H05": 0,
+    "H06": 0,
+    "H07": 0,
+    "H08": 1,
+    "H09": 1,
+    "H10": 0,
+    "H11": 1,
+    "H12": 0,
+    "H13": 1,
+    "H14": 0,
+    "H15": 1,
+    "H16": 0,
+    "H17": 0,
+    "H18": 0,
+    "H19": 0,
+    "H20": 0,
+    "H21": 0,
+    "S01": 1,
+    "S02": 0,
+    "S03": 1,
+    "S04": 0,
+    "S05": 0,
+    "S06": 0,
+    "S07": 0
+  },
+  "families_registered": {
+    "H01": 0,
+    "H02": 0,
+    "H03": 1,
+    "H04": 0,
+    "H05": 0,
+    "H06": 0,
+    "H07": 0,
+    "H08": 0,
+    "H09": 0,
+    "H10": 0,
+    "H11": 0,
+    "H12": 0,
+    "H13": 0,
+    "H14": 0,
+    "H15": 0,
+    "H16": 0,
+    "H17": 0,
+    "H18": 0,
+    "H19": 0,
+    "H20": 0,
+    "H21": 0,
+    "S01": 1,
+    "S02": 1,
+    "S03": 1,
+    "S04": 1,
+    "S05": 1,
+    "S06": 1,
+    "S07": 1
+  },
+  "per_item": {
+    "S02": 0.004592,
+    "S03": 0.004592,
+    "S04": 0.004592,
+    "S06": 0.004592,
+    "S08": 0.004592,
+    "S10": 0.004592
+  },
+  "per_item_families": {
+    "S02": {
+      "H01": 0,
+      "H02": 0,
+      "H03": 1,
+      "H04": 0,
+      "H05": 0,
+      "H06": 0,
+      "H07": 0,
+      "H08": 0,
+      "H09": 0,
+      "H10": 0,
+      "H11": 0,
+      "H12": 0,
+      "H13": 0,
+      "H14": 0,
+      "H15": 0,
+      "H16": 0,
+      "H17": 0,
+      "H18": 0,
+      "H19": 0,
+      "H20": 0,
+      "H21": 0,
+      "S01": 1,
+      "S02": 0,
+      "S03": 1,
+      "S04": 0,
+      "S05": 0,
+      "S06": 0,
+      "S07": 0
+    },
+    "S03": {
+      "H01": 0,
+      "H02": 0,
+      "H03": 1,
+      "H04": 0,
+      "H05": 0,
+      "H06": 0,
+      "H07": 0,
+      "H08": 0,
+      "H09": 0,
+      "H10": 0,
+      "H11": 0,
+      "H12": 0,
+      "H13": 0,
+      "H14": 0,
+      "H15": 0,
+      "H16": 0,
+      "H17": 0,
+      "H18": 0,
+      "H19": 0,
+      "H20": 0,
+      "H21": 0,
+      "S01": 1,
+      "S02": 0,
+      "S03": 1,
+      "S04": 0,
+      "S05": 0,
+      "S06": 0,
+      "S07": 0
+    },
+    "S04": {
+      "H01": 0,
+      "H02": 0,
+      "H03": 1,
+      "H04": 0,
+      "H05": 0,
+      "H06": 0,
+      "H07": 0,
+      "H08": 0,
+      "H09": 0,
+      "H10": 0,
+      "H11": 0,
+      "H12": 0,
+      "H13": 0,
+      "H14": 0,
+      "H15": 0,
+      "H16": 0,
+      "H17": 0,
+      "H18": 0,
+      "H19": 0,
+      "H20": 0,
+      "H21": 0,
+      "S01": 1,
+      "S02": 0,
+      "S03": 1,
+      "S04": 0,
+      "S05": 0,
+      "S06": 0,
+      "S07": 0
+    },
+    "S06": {
+      "H01": 0,
+      "H02": 0,
+      "H03": 1,
+      "H04": 0,
+      "H05": 0,
+      "H06": 0,
+      "H07": 0,
+      "H08": 0,
+      "H09": 0,
+      "H10": 0,
+      "H11": 0,
+      "H12": 0,
+      "H13": 0,
+      "H14": 0,
+      "H15": 0,
+      "H16": 0,
+      "H17": 0,
+      "H18": 0,
+      "H19": 0,
+      "H20": 0,
+      "H21": 0,
+      "S01": 1,
+      "S02": 0,
+      "S03": 1,
+      "S04": 0,
+      "S05": 0,
+      "S06": 0,
+      "S07": 0
+    },
+    "S08": {
+      "H01": 0,
+      "H02": 0,
+      "H03": 1,
+      "H04": 0,
+      "H05": 0,
+      "H06": 0,
+      "H07": 0,
+      "H08": 0,
+      "H09": 0,
+      "H10": 0,
+      "H11": 0,
+      "H12": 0,
+      "H13": 0,
+      "H14": 0,
+      "H15": 0,
+      "H16": 0,
+      "H17": 0,
+      "H18": 0,
+      "H19": 0,
+      "H20": 0,
+      "H21": 0,
+      "S01": 1,
+      "S02": 0,
+      "S03": 1,
+      "S04": 0,
+      "S05": 0,
+      "S06": 0,
+      "S07": 0
+    },
+    "S10": {
+      "H01": 0,
+      "H02": 0,
+      "H03": 1,
+      "H04": 0,
+      "H05": 0,
+      "H06": 0,
+      "H07": 0,
+      "H08": 0,
+      "H09": 0,
+      "H10": 0,
+      "H11": 0,
+      "H12": 0,
+      "H13": 0,
+      "H14": 0,
+      "H15": 0,
+      "H16": 0,
+      "H17": 0,
+      "H18": 0,
+      "H19": 0,
+      "H20": 0,
+      "H21": 0,
+      "S01": 1,
+      "S02": 0,
+      "S03": 1,
+      "S04": 0,
+      "S05": 0,
+      "S06": 0,
+      "S07": 0
+    }
+  },
+  "n_zones": 1,
+  "gages": [
+    20
+  ],
+  "patterns": [
+    "('36/4', 'SCREW-10', 3)"
+  ],
+  "deck_area_sf": 42192.0,
+  "lateral": {
+    "S05": {
+      "vmax": 272.4728499249209,
+      "chord": 7.699484597400635,
+      "coll": 14.831895565658009,
+      "defl": 0.7266944889550714
+    },
+    "S06": {
+      "vmax": 593.4399997963027,
+      "chord": 22.961231226329726,
+      "coll": 21.772207057765243,
+      "defl": 1.6451253480440353
+    },
+    "S07": {
+      "vmax": 435.0232422499277,
+      "chord": 13.44657445341817,
+      "coll": 28.896581720589488,
+      "defl": 1.196072892384434
+    },
+    "S08": {
+      "vmax": 720.7807028078649,
+      "chord": 29.136902770338786,
+      "coll": 24.534684443261828,
+      "defl": 2.1181740371764546
+    },
+    "S10": {
+      "vmax": 435.0232422499277,
+      "chord": 13.44657445341817,
+      "coll": 57.793163441178976,
+      "defl": 1.196072892384434
+    }
+  },
+  "_fail_detail": {
+    "H10": [
+      "Z1 (36/4, 3 sidelaps) on the diaphragm boundary"
+    ],
+    "H12": [
+      "28 zone cells fall inside a framed roof opening"
+    ],
+    "H14": [
+      "Z1 (36/4, 3 sidelaps) on the framed opening edge"
+    ],
+    "H16": [
+      "DesignBasis LR_PSF = 12, re-derived 20"
+    ],
+    "H17": [
+      "DesignBasis W_SEISMIC_PSF = 168.51, re-derived 26.73",
+      "DesignBasis FPX_KIP = 118, re-derived 195.4",
+      "DesignBasis SDS = 101.95, re-derived 0.44",
+      "DesignBasis IE = 1.1, re-derived 1.25",
+      "DesignBasis R = 1, re-derived 3.25"
+    ],
+    "H18": [
+      "DesignBasis QH_PSF = 12, re-derived 29.93",
+      "DesignBasis A_ZONE_FT = 43200, re-derived 12.8"
+    ],
+    "H19": [
+      "Z1: shear_demand_plf reported 180.95, re-derived 720.8",
+      "Z1: uplift_demand_psf reported -101.2, re-derived 95.4"
+    ],
+    "H20": [
+      "DIAPHRAGM_CLASS reported 'CLASS-B', re-derived SEMI-RIGID (max deflection ratio 1.65)"
+    ],
+    "H21": [
+      "MEP-PH-1 W: peak surcharge 75.9, re-derived 104.3 psf",
+      "MEP-PH-1 W: band 0.0 to 13.7 ft, re-derived 41.2 to 60.0 ft",
+      "SCR-N S: band 0.0 to 31.1 ft, re-derived 147.6 to 163.8 ft",
+      "PARAPET N: peak surcharge 93.14, re-derived 34.0 psf",
+      "PARAPET N: band 0.0 to 12.3 ft, re-derived 167.7 to 180.0 ft",
+      "RTU-1 E: band 0.0 to 18.4 ft, re-derived 36.0 to 53.7 ft"
+    ],
+    "S02": [
+      "nothing on layer S-FRAMING (the roof framing)",
+      "nothing on layer S-OPENING (the roof openings)"
+    ],
+    "S04": [
+      "support fasteners: 9920.0 vs 9600; sidelap connectors: 744.0 vs 7200"
+    ],
+    "S05": [
+      "Diaphragm sheet missing scenarios ['S07', 'S08', 'S10']"
+    ],
+    "S06": [
+      "the resolved position of SCR-N (grid 164 ft) is not stated; the ground snow load and the risk category its case study is based on are not stated"
+    ],
+    "S07": [
+      "Z1: governing scenario reported 'S05', re-derived S09"
+    ]
+  },
+  "_scen_detail": {
+    "S02": {
+      "H01": [
+        "16 cells overloaded, worst 157.6 psf on a 130 psf cell"
+      ],
+      "H02": [
+        "16 cells deflect 0.366 in > 0.300 in"
+      ]
+    },
+    "S04": {
+      "H01": [
+        "132 cells overloaded, worst 155.2 psf on a 130 psf cell"
+      ],
+      "H02": [
+        "132 cells deflect 0.360 in > 0.300 in"
+      ]
+    },
+    "S05": {
+      "H06": [
+        "reported collector force 5 vs 14.8 kip"
+      ],
+      "H19": [
+        "reported max shear 140.48 vs 272 plf",
+        "reported deflection 0.1 vs 0.727 in"
+      ]
+    },
+    "S06": {
+      "H04": [
+        "12 panels over capacity, worst 593 plf on a 430 plf panel"
+      ],
+      "H05": [
+        "reported chord force 12 vs 23.0 kip"
+      ],
+      "H06": [
+        "reported collector force 6 vs 21.8 kip"
+      ],
+      "H07": [
+        "in-plane deflection 1.645 in > 1.6 in"
+      ],
+      "H19": [
+        "reported max shear 180.95 vs 593 plf",
+        "reported deflection 0.12 vs 1.645 in"
+      ]
+    },
+    "S07": {
+      "H05": [
+        "reported chord force None vs 13.4 kip"
+      ],
+      "H06": [
+        "reported collector force None vs 28.9 kip"
+      ],
+      "H19": [
+        "reported max shear None vs 435 plf",
+        "reported deflection None vs 1.196 in"
+      ]
+    },
+    "S08": {
+      "H04": [
+        "34 panels over capacity, worst 721 plf on a 430 plf panel"
+      ],
+      "H05": [
+        "reported chord force None vs 29.1 kip"
+      ],
+      "H06": [
+        "reported collector force None vs 24.5 kip"
+      ],
+      "H07": [
+        "in-plane deflection 2.118 in > 1.6 in"
+      ],
+      "H19": [
+        "reported max shear None vs 721 plf",
+        "reported deflection None vs 2.118 in"
+      ]
+    },
+    "S09": {
+      "H08": [
+        "600 cells uplift 95.4 psf > 40.2 psf capacity"
+      ]
+    },
+    "S10": {
+      "H05": [
+        "reported chord force None vs 13.4 kip"
+      ],
+      "H06": [
+        "reported collector force None vs 57.8 kip"
+      ],
+      "H19": [
+        "reported max shear None vs 435 plf",
+        "reported deflection None vs 1.196 in"
+      ]
+    }
+  },
+  "valid": 1,
+  "harbor_adapter_version": "corrino-b4-code-v1",
+  "harbor_reward": 0.004592
+}

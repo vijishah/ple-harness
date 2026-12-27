@@ -1,0 +1,885 @@
+{
+ "files": {
+  "app/tools/.apps_data/mysql/database_dump.sql": {
+   "bytes": 41,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/database_dump.sql": {
+   "bytes": 2259665,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/DER_Program/Applications/2025-05-22_Elmsworth_Cover_Email.eml": {
+   "bytes": 2851,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/DER_Program/Applications/PXA-2023-0412_Elmsworth.pdf": {
+   "bytes": 5043,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/DER_Program/Applications/PXA-2024-0117_Harkwell_Ridge.pdf": {
+   "bytes": 3410,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/DER_Program/Applications/PXA-2025-0198_Elmsworth.pdf": {
+   "bytes": 3650,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/DER_Program/Applications/PXA-2025-0231_Inverter_Spec_Sheets.pdf": {
+   "bytes": 13072,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/DER_Program/Applications/PXA-2025-0231_Stated_480kW.pdf": {
+   "bytes": 8903,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/DER_Program/Applications/PXA-2025-0244_Merrow_Creamery.pdf": {
+   "bytes": 5969,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/DER_Program/Commissioning/2017-09-28_Merrow_Creamery_Commissioning.pdf": {
+   "bytes": 5118,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/DER_Program/Commissioning/Municipal/Checklist_Cravenwood_High.pdf": {
+   "bytes": 4931,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/DER_Program/Commissioning/Municipal/Checklist_Darnwick_Elementary.pdf": {
+   "bytes": 3460,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/DER_Program/Commissioning/Municipal/Checklist_Holcott_Library.pdf": {
+   "bytes": 4558,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/DER_Program/Commissioning/Municipal/Checklist_Lockmere_Middle.pdf": {
+   "bytes": 6022,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/DER_Program/Commissioning/Municipal/Checklist_Marden_Falls_WRF.pdf": {
+   "bytes": 2772,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/DER_Program/Commissioning/Municipal/Checklist_Tresbay_Community_Center.pdf": {
+   "bytes": 2257,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/DER_Program/Contracts/Harkwell_Ridge/2025-07-08_Amendment_Request.eml": {
+   "bytes": 3578,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/DER_Program/Contracts/Harkwell_Ridge/Executed_ISA_Harkwell_Ridge.docx": {
+   "bytes": 10249,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/DER_Program/Correspondence/2025-06-20_AML_Escalation_Letter.pdf": {
+   "bytes": 7140,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/DER_Program/Correspondence/2025-06-27_Backlog_Review_Directive.docx": {
+   "bytes": 3181,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/DER_Program/Correspondence/2025-06-30_Brookfen_Escalation.eml": {
+   "bytes": 5401,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/DER_Program/Correspondence/2025-07-01_RegAffairs_Tasking_Memo.docx": {
+   "bytes": 7564,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/DER_Program/Correspondence/2025-07-07_APUC_Information_Request.pdf": {
+   "bytes": 7396,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/DER_Program/DER_Program_Contact_Directory.xlsx": {
+   "bytes": 3130,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/DER_Program/Equipment/2025-06_Supplier_Lead_Time_Report.xlsx": {
+   "bytes": 6829,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/DER_Program/Equipment/Completed_Sites_Awaiting_Equipment.xlsx": {
+   "bytes": 4647,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/DER_Program/Equipment/SOC_PTO_Hold_Log.xlsx": {
+   "bytes": 3149,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/DER_Program/Planning/2024-10-15_ALN-108_Planning_Study.docx": {
+   "bytes": 7468,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/DER_Program/Planning/2025-07-02_PreApp_Request_ALN-108.pdf": {
+   "bytes": 3903,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/DER_Program/Planning/Hosting_Capacity_Map_Export_2024-05-15.xlsx": {
+   "bytes": 5770,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/DER_Program/Queue/2025-07-14_Active_Queue_Report.xlsx": {
+   "bytes": 43806,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/DER_Program/Queue/2025-07-14_On_Hold_Queue_Report.xlsx": {
+   "bytes": 17589,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/DER_Program/Queue/Construction_WO_Payment_Ledger.xlsx": {
+   "bytes": 5413,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/DER_Program/Queue/Notices/2025-04-22_NOIW_PXA-2024-0161.pdf": {
+   "bytes": 3687,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/DER_Program/Queue/Remittances/2025-06-09_Remittance_PXA-2023-0871.pdf": {
+   "bytes": 925,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/DER_Program/Queue/Remittances/2025-06-17_Remittance_PXA-2024-0155.pdf": {
+   "bytes": 793,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/DER_Program/Queue/Remittances/2025-06-24_Remittance_PXA-2024-0203.pdf": {
+   "bytes": 556,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/DER_Program/Queue/Withdrawal_Notice_Log.xlsx": {
+   "bytes": 2072,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/DER_Program/Screening/Abnormality_Hold_List.xlsx": {
+   "bytes": 1835,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/DER_Program/Screening/Existing_DER_Register_Extract.xlsx": {
+   "bytes": 5743,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/DER_Program/Screening/Standards_Conflict_Hold_List.xlsx": {
+   "bytes": 3090,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/DER_Program/Standards/CEL-2025-Q2_Certified_Equipment_List.xlsx": {
+   "bytes": 6350,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/DER_Program/Standards/DIS-01_Rev4_DER_Interconnection_Standard.pdf": {
+   "bytes": 19115,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/DER_Program/Standards/DPS-07_Rev2_Distribution_Protection_Standard.pdf": {
+   "bytes": 12475,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/DER_Program/Standards/ERP-9_Engineering_Referral_Procedure.pdf": {
+   "bytes": 13462,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/DER_Program/Standards/OG-17_Equipment_Deployment_Prioritization.pdf": {
+   "bytes": 10562,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/DER_Program/Standards/Queue_Management_Withdrawal_Policy.docx": {
+   "bytes": 14307,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/DER_Program/Standards/SRP-3_Rev3_Supplemental_Review_Procedure.pdf": {
+   "bytes": 8711,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/DER_Program/Standards/Superseded/CEL-2024-Q4_Certified_Equipment_List.xlsx": {
+   "bytes": 5478,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/DER_Program/Standards/TCS-02_Telemetry_Comms_Standard.pdf": {
+   "bytes": 13967,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/DER_Program/Standards/Tariff_Excerpt_S12_Interconnection.pdf": {
+   "bytes": 8478,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/DER_Program/Standards/Witness_Test_Waiver_Procedure.pdf": {
+   "bytes": 7673,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/DER_Program/Studies/ALN-214_AMI_Interval_Load_Export.xlsx": {
+   "bytes": 124911,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/DER_Program/Studies/Bramwick_Commons_Screening_Memo_v1.docx": {
+   "bytes": 2926,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/DER_Program/Studies/SIS_Backlog_Status_2025-07.xlsx": {
+   "bytes": 9327,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/Documents/Example.md": {
+   "bytes": 1095,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/Documents/Nextcloud flyer.pdf": {
+   "bytes": 1083339,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/Documents/Readme.md": {
+   "bytes": 136,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/Documents/Welcome to Nextcloud Hub.docx": {
+   "bytes": 23876,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/Nextcloud Manual.pdf": {
+   "bytes": 15760803,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/Nextcloud intro.mp4": {
+   "bytes": 3963036,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/Nextcloud.png": {
+   "bytes": 50598,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/Photos/Birdie.jpg": {
+   "bytes": 593508,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/Photos/Frog.jpg": {
+   "bytes": 457744,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/Photos/Gorilla.jpg": {
+   "bytes": 474653,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/Photos/Library.jpg": {
+   "bytes": 2170375,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/Photos/Nextcloud community.jpg": {
+   "bytes": 797325,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/Photos/Readme.md": {
+   "bytes": 150,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/Photos/Steps.jpg": {
+   "bytes": 567689,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/Photos/Toucan.jpg": {
+   "bytes": 167989,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/Photos/Vineyard.jpg": {
+   "bytes": 427030,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/Readme.md": {
+   "bytes": 197,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/Reasons to use Nextcloud.pdf": {
+   "bytes": 976625,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/Templates credits.md": {
+   "bytes": 2403,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/Templates/Brainstorming.whiteboard": {
+   "bytes": 30780,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/Templates/Business model canvas.odg": {
+   "bytes": 16988,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/Templates/Business model canvas.ods": {
+   "bytes": 52843,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/Templates/Business model canvas.whiteboard": {
+   "bytes": 30290,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/Templates/Diagram & table.ods": {
+   "bytes": 13378,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/Templates/Elegant.odp": {
+   "bytes": 14316,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/Templates/Expense report.ods": {
+   "bytes": 13441,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/Templates/Flowchart.odg": {
+   "bytes": 11836,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/Templates/Flowchart.whiteboard": {
+   "bytes": 31132,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/Templates/Gotong royong.odp": {
+   "bytes": 3509628,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/Templates/Impact effort.whiteboard": {
+   "bytes": 30671,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/Templates/Invoice.odt": {
+   "bytes": 17276,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/Templates/Kanban board.whiteboard": {
+   "bytes": 25621,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/Templates/Letter.odt": {
+   "bytes": 15961,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/Templates/Meeting agenda.whiteboard": {
+   "bytes": 27629,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/Templates/Meeting notes.md": {
+   "bytes": 326,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/Templates/Mind map.whiteboard": {
+   "bytes": 35657,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/Templates/Mindmap.odg": {
+   "bytes": 13653,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/Templates/Modern company.odp": {
+   "bytes": 317015,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/Templates/Mother's day.odt": {
+   "bytes": 340061,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/Templates/Org chart.odg": {
+   "bytes": 13878,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/Templates/Party invitation.odt": {
+   "bytes": 868111,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/Templates/Photo book.odt": {
+   "bytes": 5155877,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/Templates/Product plan.md": {
+   "bytes": 573,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/Templates/Readme.md": {
+   "bytes": 554,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/Templates/Resume.odt": {
+   "bytes": 39404,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/Templates/Simple.odp": {
+   "bytes": 14810,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/Templates/Sticky notes.whiteboard": {
+   "bytes": 45778,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/Templates/Syllabus.odt": {
+   "bytes": 30354,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/Templates/Timeline.whiteboard": {
+   "bytes": 31325,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/Templates/Timesheet.ods": {
+   "bytes": 88394,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/Templates/Venn diagram.whiteboard": {
+   "bytes": 23359,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/files/Templates/Yellow idea.odp": {
+   "bytes": 81196,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/nextcloud.db": {
+   "bytes": 1777664,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/.export_complete": {
+   "bytes": 0,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Applications/2025-05-22_Elmsworth_Cover_Email.eml": {
+   "bytes": 2851,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Applications/PXA-2023-0412_Elmsworth.pdf": {
+   "bytes": 5043,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Applications/PXA-2024-0117_Harkwell_Ridge.pdf": {
+   "bytes": 3410,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Applications/PXA-2025-0198_Elmsworth.pdf": {
+   "bytes": 3650,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Applications/PXA-2025-0231_Inverter_Spec_Sheets.pdf": {
+   "bytes": 13072,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Applications/PXA-2025-0231_Stated_480kW.pdf": {
+   "bytes": 8903,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Applications/PXA-2025-0244_Merrow_Creamery.pdf": {
+   "bytes": 5969,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Commissioning/2017-09-28_Merrow_Creamery_Commissioning.pdf": {
+   "bytes": 5118,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Commissioning/Municipal/Checklist_Cravenwood_High.pdf": {
+   "bytes": 4931,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Commissioning/Municipal/Checklist_Darnwick_Elementary.pdf": {
+   "bytes": 3460,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Commissioning/Municipal/Checklist_Holcott_Library.pdf": {
+   "bytes": 4558,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Commissioning/Municipal/Checklist_Lockmere_Middle.pdf": {
+   "bytes": 6022,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Commissioning/Municipal/Checklist_Marden_Falls_WRF.pdf": {
+   "bytes": 2772,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Commissioning/Municipal/Checklist_Tresbay_Community_Center.pdf": {
+   "bytes": 2257,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Contracts/Harkwell_Ridge/2025-07-08_Amendment_Request.eml": {
+   "bytes": 3578,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Contracts/Harkwell_Ridge/Executed_ISA_Harkwell_Ridge.docx": {
+   "bytes": 10249,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Correspondence/2025-06-20_AML_Escalation_Letter.pdf": {
+   "bytes": 7140,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Correspondence/2025-06-27_Backlog_Review_Directive.docx": {
+   "bytes": 3181,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Correspondence/2025-06-30_Brookfen_Escalation.eml": {
+   "bytes": 5401,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Correspondence/2025-07-01_RegAffairs_Tasking_Memo.docx": {
+   "bytes": 7564,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Correspondence/2025-07-07_APUC_Information_Request.pdf": {
+   "bytes": 7396,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/DER_Program_Contact_Directory.xlsx": {
+   "bytes": 3130,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Equipment/2025-06_Supplier_Lead_Time_Report.xlsx": {
+   "bytes": 6829,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Equipment/Completed_Sites_Awaiting_Equipment.xlsx": {
+   "bytes": 4647,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Equipment/SOC_PTO_Hold_Log.xlsx": {
+   "bytes": 3149,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Planning/2024-10-15_ALN-108_Planning_Study.docx": {
+   "bytes": 7468,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Planning/2025-07-02_PreApp_Request_ALN-108.pdf": {
+   "bytes": 3903,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Planning/Hosting_Capacity_Map_Export_2024-05-15.xlsx": {
+   "bytes": 5770,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Queue/2025-07-14_Active_Queue_Report.xlsx": {
+   "bytes": 43806,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Queue/2025-07-14_On_Hold_Queue_Report.xlsx": {
+   "bytes": 17589,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Queue/Construction_WO_Payment_Ledger.xlsx": {
+   "bytes": 5413,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Queue/Notices/2025-04-22_NOIW_PXA-2024-0161.pdf": {
+   "bytes": 3687,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Queue/Remittances/2025-06-09_Remittance_PXA-2023-0871.pdf": {
+   "bytes": 925,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Queue/Remittances/2025-06-17_Remittance_PXA-2024-0155.pdf": {
+   "bytes": 793,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Queue/Remittances/2025-06-24_Remittance_PXA-2024-0203.pdf": {
+   "bytes": 556,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Queue/Withdrawal_Notice_Log.xlsx": {
+   "bytes": 2072,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Screening/Abnormality_Hold_List.xlsx": {
+   "bytes": 1835,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Screening/Existing_DER_Register_Extract.xlsx": {
+   "bytes": 5743,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Screening/Standards_Conflict_Hold_List.xlsx": {
+   "bytes": 3090,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Standards/CEL-2025-Q2_Certified_Equipment_List.xlsx": {
+   "bytes": 6350,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Standards/DIS-01_Rev4_DER_Interconnection_Standard.pdf": {
+   "bytes": 19115,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Standards/DPS-07_Rev2_Distribution_Protection_Standard.pdf": {
+   "bytes": 12475,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Standards/ERP-9_Engineering_Referral_Procedure.pdf": {
+   "bytes": 13462,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Standards/OG-17_Equipment_Deployment_Prioritization.pdf": {
+   "bytes": 10562,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Standards/Queue_Management_Withdrawal_Policy.docx": {
+   "bytes": 14307,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Standards/SRP-3_Rev3_Supplemental_Review_Procedure.pdf": {
+   "bytes": 8711,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Standards/Superseded/CEL-2024-Q4_Certified_Equipment_List.xlsx": {
+   "bytes": 5478,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Standards/TCS-02_Telemetry_Comms_Standard.pdf": {
+   "bytes": 13967,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Standards/Tariff_Excerpt_S12_Interconnection.pdf": {
+   "bytes": 8478,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Standards/Witness_Test_Waiver_Procedure.pdf": {
+   "bytes": 7673,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Studies/ALN-214_AMI_Interval_Load_Export.xlsx": {
+   "bytes": 124911,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Studies/Bramwick_Commons_Screening_Memo_v1.docx": {
+   "bytes": 2926,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/DER_Program/Studies/SIS_Backlog_Status_2025-07.xlsx": {
+   "bytes": 9327,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/Documents/Example.md": {
+   "bytes": 1095,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/Documents/Nextcloud flyer.pdf": {
+   "bytes": 1083339,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/Documents/Readme.md": {
+   "bytes": 136,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/Documents/Welcome to Nextcloud Hub.docx": {
+   "bytes": 23876,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/Nextcloud Manual.pdf": {
+   "bytes": 15760803,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/Nextcloud intro.mp4": {
+   "bytes": 3963036,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/Nextcloud.png": {
+   "bytes": 50598,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/Photos/Birdie.jpg": {
+   "bytes": 593508,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/Photos/Frog.jpg": {
+   "bytes": 457744,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/Photos/Gorilla.jpg": {
+   "bytes": 474653,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/Photos/Library.jpg": {
+   "bytes": 2170375,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/Photos/Nextcloud community.jpg": {
+   "bytes": 797325,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/Photos/Readme.md": {
+   "bytes": 150,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/Photos/Steps.jpg": {
+   "bytes": 567689,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/Photos/Toucan.jpg": {
+   "bytes": 167989,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/Photos/Vineyard.jpg": {
+   "bytes": 427030,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/Readme.md": {
+   "bytes": 197,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/Reasons to use Nextcloud.pdf": {
+   "bytes": 976625,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/Templates credits.md": {
+   "bytes": 2403,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/Templates/Brainstorming.whiteboard": {
+   "bytes": 30780,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/Templates/Business model canvas.odg": {
+   "bytes": 16988,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/Templates/Business model canvas.ods": {
+   "bytes": 52843,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/Templates/Business model canvas.whiteboard": {
+   "bytes": 30290,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/Templates/Diagram & table.ods": {
+   "bytes": 13378,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/Templates/Elegant.odp": {
+   "bytes": 14316,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/Templates/Expense report.ods": {
+   "bytes": 13441,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/Templates/Flowchart.odg": {
+   "bytes": 11836,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/Templates/Flowchart.whiteboard": {
+   "bytes": 31132,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/Templates/Gotong royong.odp": {
+   "bytes": 3509628,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/Templates/Impact effort.whiteboard": {
+   "bytes": 30671,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/Templates/Invoice.odt": {
+   "bytes": 17276,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/Templates/Kanban board.whiteboard": {
+   "bytes": 25621,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/Templates/Letter.odt": {
+   "bytes": 15961,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/Templates/Meeting agenda.whiteboard": {
+   "bytes": 27629,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/Templates/Meeting notes.md": {
+   "bytes": 326,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/Templates/Mind map.whiteboard": {
+   "bytes": 35657,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/Templates/Mindmap.odg": {
+   "bytes": 13653,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/Templates/Modern company.odp": {
+   "bytes": 317015,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/Templates/Mother's day.odt": {
+   "bytes": 340061,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/Templates/Org chart.odg": {
+   "bytes": 13878,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/Templates/Party invitation.odt": {
+   "bytes": 868111,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/Templates/Photo book.odt": {
+   "bytes": 5155877,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/Templates/Product plan.md": {
+   "bytes": 573,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/Templates/Readme.md": {
+   "bytes": 554,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/Templates/Resume.odt": {
+   "bytes": 39404,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/Templates/Simple.odp": {
+   "bytes": 14810,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/Templates/Sticky notes.whiteboard": {
+   "bytes": 45778,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/Templates/Syllabus.odt": {
+   "bytes": 30354,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/Templates/Timeline.whiteboard": {
+   "bytes": 31325,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/Templates/Timesheet.ods": {
+   "bytes": 88394,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/Templates/Venn diagram.whiteboard": {
+   "bytes": 23359,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/nextcloud_browser/user_files/admin/Templates/Yellow idea.odp": {
+   "bytes": 81196,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/openproject/openproject_dump.sql": {
+   "bytes": 1108171,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/wiki_js/config.yml": {
+   "bytes": 298,
+   "mode": "644"
+  },
+  "app/tools/.apps_data/wiki_js/wiki_dump.sql": {
+   "bytes": 1027027,
+   "mode": "644"
+  },
+  "filesystem/constraint_register.csv": {
+   "bytes": 8800,
+   "mode": "644"
+  },
+  "filesystem/constraint_register.xlsx": {
+   "bytes": 6543,
+   "mode": "644"
+  }
+ },
+ "deleted": [],
+ "skipped": [],
+ "baseline": true,
+ "note": null,
+ "error": null
+}

@@ -1,0 +1,254 @@
+{
+  "task_id": "task",
+  "judge_model": "openai/gpt-oss-120b",
+  "judge_backend": "openai",
+  "grading_method": "portable_weighted_rubric_equivalent",
+  "rubric_source": "rubrics[]",
+  "family": "rendered_rubric",
+  "score_key": "passed_score",
+  "score": 0.05194805194805195,
+  "passed_score": 0.05194805194805195,
+  "combined_score": 0.05194805194805195,
+  "weighted_points": 4.0,
+  "possible_weighted_points": 77.0,
+  "grades": [
+    {
+      "index": 0,
+      "score": 0,
+      "passed": false,
+      "evidence": "Disposition section states a Study Agreement is required but does not say the earlier memo's disposition stands.",
+      "reason": "The memo does not contain the required statement that the earlier memo's disposition stands despite its Screen D basis.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 1,
+      "score": 0,
+      "passed": false,
+      "evidence": "Disposition section contains no citation to SRP-3 §2.",
+      "reason": "The required rule citation that an inconclusive supplemental‑review screen is advanced to a study agreement is missing.",
+      "weight": 7.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 2,
+      "score": 0,
+      "passed": false,
+      "evidence": "No Screen A section appears in the document.",
+      "reason": "The memo does not state that DIS‑01 sets no aggregate DER penetration threshold.",
+      "weight": 3.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 3,
+      "score": 0,
+      "passed": false,
+      "evidence": "No Screen A section is present.",
+      "reason": "The memo does not declare Screen A inconclusive due to lack of DER‑penetration record.",
+      "weight": 5.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 4,
+      "score": 0,
+      "passed": false,
+      "evidence": "No Screen B section is present.",
+      "reason": "The memo does not state that no feeder planning study for ALN‑214 is on file.",
+      "weight": 3.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 5,
+      "score": 0,
+      "passed": false,
+      "evidence": "No Screen B section is present.",
+      "reason": "The memo does not claim Screen B is inconclusive because voltage‑rise, flicker or impedance data are missing.",
+      "weight": 5.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 6,
+      "score": 0,
+      "passed": false,
+      "evidence": "No Screen C section is present.",
+      "reason": "The memo does not state that no interrupting rating, short‑circuit contribution, or protection coordination margin is on file.",
+      "weight": 3.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 7,
+      "score": 0,
+      "passed": false,
+      "evidence": "No Screen C section is present.",
+      "reason": "The memo does not declare Screen C inconclusive.",
+      "weight": 5.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 8,
+      "score": 0,
+      "passed": false,
+      "evidence": "No Screen E section is present.",
+      "reason": "The memo does not mention lack of certified reverse‑power capability for the Larkspur Ridge transformer.",
+      "weight": 3.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 9,
+      "score": 0,
+      "passed": false,
+      "evidence": "No Screen E section is present.",
+      "reason": "The memo does not state that Screen E is inconclusive.",
+      "weight": 5.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 10,
+      "score": 0,
+      "passed": false,
+      "evidence": "The document never references a 4.9 MW hosting‑capacity figure.",
+      "reason": "The required statement about the 4.9 MW figure is missing.",
+      "weight": 4.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 11,
+      "score": 0,
+      "passed": false,
+      "evidence": "Screen D section reports a minimum load of 1.1 MW, not 2,400 kW.",
+      "reason": "The memo does not state the daytime‑window minimum load as 2,400 kW.",
+      "weight": 3.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 12,
+      "score": 0,
+      "passed": false,
+      "evidence": "Screen D section contains no count of fifteen‑minute intervals.",
+      "reason": "The required interval‑count statement is absent.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 13,
+      "score": 1,
+      "passed": true,
+      "evidence": "Screen D analysis line: \"The minimum feeder load over the 12‑month period (2024-07-01 to 2025-06-30) is 1.1 MW (1100 kW).\"",
+      "reason": "The memo explicitly identifies the twelve‑month data window required by SRP‑3 §6(c).",
+      "weight": 2.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 14,
+      "score": 0,
+      "passed": false,
+      "evidence": "Screen D section merely reports the 1.1 MW minimum; it does not discuss overnight‑minimum exclusion.",
+      "reason": "The memo does not explain that the earlier 1,100 kW figure is the absolute overnight minimum and therefore invalid for Screen D.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 15,
+      "score": 0,
+      "passed": false,
+      "evidence": "Screen D section provides no list of interval exclusions or reasons.",
+      "reason": "The required description of interval exclusions is missing.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 16,
+      "score": 0,
+      "passed": false,
+      "evidence": "Neither header nor closing mentions that this memo supersedes the earlier screening memo.",
+      "reason": "The supersession statement required by SRP‑3 §6(f) is absent.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 17,
+      "score": 0,
+      "passed": false,
+      "evidence": "Closing section does not comment on the contents of the earlier memo.",
+      "reason": "The memo does not state that the earlier memo lacked per‑screen determinations beyond Screen D and had no interval count.",
+      "weight": 3.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 18,
+      "score": 1,
+      "passed": true,
+      "evidence": "Header section lists: Applicant – Bramwick Commons Solar LLC; Project – Bramwick Commons Solar; Requested capacity – 1.8 MW; Point of Interconnection – Feeder ALN‑214.",
+      "reason": "All four required identifiers are present in the header.",
+      "weight": 2.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 19,
+      "score": 0,
+      "passed": false,
+      "evidence": "The closing section does not name the superseded file Bramwick_Commons_Screening_Memo_v1.docx.",
+      "reason": "The required filename of the superseded memo is not stated.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 20,
+      "score": 0,
+      "passed": false,
+      "evidence": "The memo only contains a determination for Screen D (FAILED); Screens A, B, C, and E are absent.",
+      "reason": "The document does not provide a pass/fail/inconclusive determination for each of the five screens.",
+      "weight": 3.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 21,
+      "score": 0,
+      "passed": false,
+      "evidence": "The delivered output file is a PDF (Bramwick_Commons_Screen_Memo.pdf), not a .docx.",
+      "reason": "The required .docx file named Bramwick_Commons_Screen_Memo.docx is not present.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    }
+  ],
+  "binding": [
+    {
+      "renderings": [
+        "Bramwick_Commons_Screen_Memo.pdf"
+      ],
+      "criteria": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "files": [
+        "FINAL_MESSAGE.md",
+        "Bramwick_Commons_Screen_Memo.pdf.txt"
+      ],
+      "chars": 1953
+    }
+  ],
+  "candidate_chars": 1953,
+  "primary_score": 0.05194805194805195,
+  "reward": 0.05194805194805195,
+  "candidate": "1 vendor rendering text(s) + final message"
+}

@@ -1,0 +1,7 @@
+== docx_to_pdf: /app/files/outputs/Thelbridge_Verification_Memo_Item051_BlockC.docx -> Thelbridge_Verification_Memo_Item051_BlockC.pdf
+== source b3V0cHV0cy9UaGVsYnJpZGdlX1ZlcmlmaWNhdGlvbl9NZW1vX0l0ZW0wNTFfQmxvY2tDLmRvY3g= for Thelbridge_Verification_Memo_Item051_BlockC.pdf
+OK: docx_to_pdf | /tmp/tmp.sxfxTRzgPj/Thelbridge_Verification_Memo_Item051_BlockC.docx -> /logs/verifier/renderings/Thelbridge_Verification_Memo_Item051_BlockC.pdf (45,116 bytes)
+== status 0 for Thelbridge_Verification_Memo_Item051_BlockC.pdf
+/usr/local/lib/python3.13/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+  warnings.warn(
+OK: pdf_to_text | /logs/verifier/renderings/Thelbridge_Verification_Memo_Item051_BlockC.pdf -> /logs/verifier/renderings/Thelbridge_Verification_Memo_Item051_BlockC.pdf.txt (2,829 chars)

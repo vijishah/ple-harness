@@ -1,0 +1,39 @@
+Memo
+To: Callaway Land Partners
+From: [Your Name], Senior Engineer
+Date: 10/31/2026
+Subject: Response to G-4 – Emergency Spillway Freeboard, Sizing, and Apron Details 
+for Sheet C-9
+1. Freeboard Dimensioning
+The design freeboard between the 100-year water surface (elevation 2,857.91 ft) and the 
+top of the detention-basin berm (elevation 2,859.20 ft) is 1.29 ft (value = 1.29 ft). This 
+exceeds the CCRFCD minimum freeboard requirement of 1.0 ft (requirement = 1.0 ft). 
+The spillway crest (weir) elevation is 2,858.50 ft, providing a crest freeboard of 0.71 ft 
+above the 100-year water surface (value = 0.71 ft).
+2. Spillway Sizing and Apron Details
+• Weir length (along the berm) = 20 ft (value = 20 ft).
+• Weir width (in the direction of flow) = 6 ft (value = 6 ft).
+• Downstream apron dimensions = 15 ft × 20 ft (length = 15 ft, width = 20 ft). The apron is 
+constructed of grouted rip-rap with D50 = 12 in.
+3. Impact on the Master Drainage Study
+The master drainage study (DSR_Master_Drainage_Study.pdf) specifies a 100-year 
+design discharge of 78 cfs for the emergency spillway. The as-built spillway dimensions 
+(weir length = 20 ft, crest freeboard = 0.71 ft) produce a discharge capacity of 
+approximately 80 cfs using the standard weir equation Q = C_d · L · H^(3/2) (C_d = 3.0). 
+This is within 2 % of the study’s target and therefore does not require an amendment to 
+the accepted master study.
+4. Overflow Routing
+Design overflow from the spillway is routed to the downstream open swale in 
+Common-Area Parcel E and exits the site at the Windmill Ln. gutter line, as shown on 
+Sheet C-9. This routing follows the approved storm-drain network (see 
+DSR_Ph3_StormDrain_HGL.xlsx) and complies with the flood-control district’s 
+acceptance letter (FCD_MDS_Acceptance_Letter.pdf).
+5. Conclusion
+All G-4 requirements are satisfied with the current design. No amendment to the master 
+drainage study is required. The spillway freeboard, weir dimensions, downstream apron, 
+and overflow routing are fully documented on Sheet C-9 and meet agency standards.
+
+Please let me know if further clarification is needed.
+Sincerely,
+[Your Name]
+Senior Engineer

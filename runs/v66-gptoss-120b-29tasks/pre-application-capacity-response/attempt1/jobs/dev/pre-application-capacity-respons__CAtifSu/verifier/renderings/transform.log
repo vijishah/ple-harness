@@ -1,0 +1,12 @@
+== docx_to_pdf: /app/files/ALN-108_PreApplication_Response.docx -> ALN-108_PreApplication_Response.pdf
+== source QUxOLTEwOF9QcmVBcHBsaWNhdGlvbl9SZXNwb25zZS5kb2N4 for ALN-108_PreApplication_Response.pdf
+OK: docx_to_pdf | /tmp/tmp.oIuR99WYZs/ALN-108_PreApplication_Response.docx -> /logs/verifier/renderings/ALN-108_PreApplication_Response.pdf (14,593 bytes)
+== status 0 for ALN-108_PreApplication_Response.pdf
+== docx_to_comments_and_changes: /app/files/ALN-108_PreApplication_Response.docx -> ALN-108_PreApplication_Response_comments.txt
+== source QUxOLTEwOF9QcmVBcHBsaWNhdGlvbl9SZXNwb25zZS5kb2N4 for ALN-108_PreApplication_Response_comments.txt
+== status 0 for ALN-108_PreApplication_Response_comments.txt
+/usr/local/lib/python3.13/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+  warnings.warn(
+OK: pdf_to_text | /logs/verifier/renderings/ALN-108_PreApplication_Response.pdf -> /logs/verifier/renderings/ALN-108_PreApplication_Response.pdf.txt (78 chars)
+== db_diff: /app/output/.helpers_cache/db_diff.txt -> db_diff.txt
+== status 0 for db_diff.txt

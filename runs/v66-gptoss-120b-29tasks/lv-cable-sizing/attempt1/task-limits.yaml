@@ -1,0 +1,7 @@
+services:
+  main:
+    ulimits:
+      fsize: 8589934592
+    pids_limit: 4096
+    labels:
+      plebench.run: 8231cc56a8d3

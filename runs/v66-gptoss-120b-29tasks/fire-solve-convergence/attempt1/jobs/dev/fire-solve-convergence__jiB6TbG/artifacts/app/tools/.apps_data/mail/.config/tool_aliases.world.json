@@ -1,0 +1,13 @@
+{
+  "aliases": {
+    "forward_mail": "forward_email",
+    "list_mails": "list_emails",
+    "mail": "manage_email",
+    "mail_schema": "get_email_schema",
+    "read_mail": "read_email",
+    "reply_all_mail": "reply_all",
+    "reply_mail": "reply",
+    "search_mail": "search_emails",
+    "send_mail": "send_email"
+  }
+}

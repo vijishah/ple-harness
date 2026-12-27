@@ -1,0 +1,16 @@
+[
+  {
+    "source": "/logs/artifacts",
+    "destination": "artifacts/logs/artifacts",
+    "type": "directory",
+    "status": "empty",
+    "service": null
+  },
+  {
+    "source": "/app/files/frontier__DCBim__p6_002/submission/model.ifc",
+    "destination": "artifacts/app/files/frontier__DCBim__p6_002/submission/model.ifc",
+    "type": "file",
+    "status": "ok",
+    "service": null
+  }
+]

@@ -1,0 +1,121 @@
+CFDME-2025-041 Transient Solve 
+Disposition – Rev A
+Date: 10/10/2025
+Reviewer: [Reviewer Name], PE, CFDME Ltd.
+---
+1. Residual Plateau and Plume Frequency
+Item
+Value (SI)
+Comment
+Expected plume frequency
+0.87 Hz
+Expected plume period
+1.15 s
+Observed sampling 
+frequency
+1.00 Hz
+Observed sampling period
+1.00 s
+Frequency difference
+14.94 %
+higher
+Period difference
+12.96 %
+shorter
+Residual plateau (final 
+U-component residuals)
+3.5e-06
+dimensionless
+2. Steady Solution Existence
+No steady solution exists – residuals plateau at ~3.5e-06 while a periodic component 
+persists, indicating unsteady plume dynamics.
+3. Conformance Audit – Delivered Setup vs. Standards
+Control-Dict Item
+Mulshi's Value
+Standard 
+Requirement
+Conformance
+writeControl
+timeStep
+adjustableRunTime 
+(required)
+❌
+writeInterval
+1.00 s (100 Δt)
+≤ 0.04598 s 
+(period/25)
+❌
+
+adjustTimeStep
+no
+yes (required)
+❌
+maxCo
+not set
+0.9
+❌
+maxDeltaT
+not set
+≤ 0.01 s
+❌
+deltaT
+0.01 s
+0.001 s 
+(recommended)
+
+writePrecision
+6
+8
+❌
+endTime
+2000 s
+≥ 23 s 
+(≥ 20 × period)
+✅
+4. Authorized Run – Time-Control Block
+application     fireFoam;
+startFrom       startTime;
+startTime       0;
+stopAt          endTime;
+endTime          23;               // ≥ 20 × period (≈ 23 s)
+deltaT          0.001;            // ≤ maxDeltaT 0.01 s
+adjustTimeStep          yes;              // required
+writeControl          adjustableRunTime;
+writeInterval          0.04598;          // ≤ period/25 (≈ 0.04598 s)
+maxCo          0.9;              // standard ceiling
+maxDeltaT          0.01;             // typical ceiling
+writeFormat          ascii;
+writePrecision          8;
+writeCompression          off;
+timeFormat          general;
+runTimeModifiable          true;
+5. Mesh Verification Summary
+Background cell sizes (dx_bg): 1.0 m / 0.7 m / 0.5 m (coarse/medium/fine).
+Fire-source refinement: two additional snappy refinement levels over the 3.0 m fire front.
+LES resolution assessment (CFDME QA Verification Standard Sec 5) confirms 
+D* / dx ≥ 10 in the refined zone.
+Coverage: background spacing, refinement hierarchy, D* / dx criteria.
+Gaps: non-orthogonal angle distribution, aspect-ratio extremes, cell-quality metrics 
+beyond D* / dx are not reported.
+Mesh carried forward: fine mesh (dx_bg = 0.5 m with two refinement levels).
+
+Inlet definition (atmBoundaryLayerInletVelocity) retained unchanged.
+6. Cost & Timing
+Authorized run wall-clock: ≈ 46 min (0 h 46 min) based on 23 000 steps × 
+0.1203 s/step.
+Full matrix (3 mesh cases): ≈ 2 h 18 min.
+Courant estimate: Co ≈ 0.11 < 0.9 – margin satisfied.
+If Courant were violated, wall-clock would increase proportionally.
+Attempt 3 consumption: 24 060.4 s ≈ 6 h 41 min (≈ 15 × longer).
+Usable downstream data: mesh verification, plume frequency target, residual plateau, 
+per-step wall-clock metric.
+Signature:
+______________________________
+[Reviewer Name], PE
+CFDME Ltd.
+Stamp:
+[Official CFDME Stamp – “Approved”]
+Boundary Language:
+This disposition is issued under the authority of CFDME Ltd. and applies solely to case 
+CFDME-2025-041 as described herein. Any deviation from the prescribed parameters 
+requires a formal amendment.

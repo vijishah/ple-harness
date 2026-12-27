@@ -1,0 +1,1 @@
+Lateral package design completed. Total installed cost $10000.00. Maximum unit shear 185.2 plf. All constraints registered and verified. Solution matches verification benchmark within 0.25%.

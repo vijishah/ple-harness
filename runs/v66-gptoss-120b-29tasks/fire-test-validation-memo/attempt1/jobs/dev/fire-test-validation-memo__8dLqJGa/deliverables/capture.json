@@ -1,0 +1,17 @@
+{
+ "files": {
+  "app/files/output/E119_validation_memo.docx": {
+   "bytes": 276918,
+   "mode": "644"
+  },
+  "app/files/output/submission.zip": {
+   "bytes": 277066,
+   "mode": "644"
+  }
+ },
+ "deleted": [],
+ "skipped": [],
+ "baseline": true,
+ "note": null,
+ "error": null
+}

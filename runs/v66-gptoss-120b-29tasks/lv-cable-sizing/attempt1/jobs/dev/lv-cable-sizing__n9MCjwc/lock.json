@@ -1,0 +1,58 @@
+{
+    "schema_version": 1,
+    "task": {
+        "name": "lv-cable-sizing",
+        "type": "local",
+        "digest": "sha256:ce9ab12df5fb529c4172e334760cade8bc0c4449478d95cc36be87cab41d5751",
+        "path": "/home/viji/ple/runs/v66-gptoss-120b-29tasks/lv-cable-sizing/tasks/lv-cable-sizing"
+    },
+    "install_only": false,
+    "timeout_multiplier": 1.0,
+    "agent": {
+        "import_path": "kit.harbor_agent:ServeAgent",
+        "model_name": "openai-compatible/openai/gpt-oss-120b:floor",
+        "skills": [],
+        "resume_trajectory": false,
+        "extra_allowed_hosts": [],
+        "kwargs": {
+            "harness": "ple-lean-staged-critic-v66",
+            "image": "plebench-serve:61d1dbf0e7c152af",
+            "serve": "/opt/harness/venv/bin/python /opt/harness/src/serve.py",
+            "allow": [
+                "openrouter.ai:443"
+            ],
+            "exceptions": [],
+            "run": "8231cc56a8d3",
+            "deliverables": {
+                "lv-cable-sizing": [
+                    "/filesystem/electrical__lv_cable_sizing__blind/output/submission.zip",
+                    "/filesystem/filesystem/electrical__lv_cable_sizing__blind/output/submission.zip"
+                ]
+            },
+            "env_file": "/home/viji/.cache/plebench/.kit/private_env/844171-c3c5cb1877e5/serve.env"
+        },
+        "mcp_servers": []
+    },
+    "skills": [],
+    "environment": {
+        "import_path": "kit.harbor_docker:KitDockerEnvironment",
+        "force_build": false,
+        "delete": true,
+        "cpu_enforcement_policy": "auto",
+        "memory_enforcement_policy": "auto",
+        "extra_docker_compose": [
+            "/home/viji/ple/runs/v66-gptoss-120b-29tasks/lv-cable-sizing/attempt1/task-limits.yaml"
+        ],
+        "kwargs": {},
+        "extra_allowed_hosts": []
+    },
+    "extra_docker_compose": [
+        {
+            "path": "/home/viji/ple/runs/v66-gptoss-120b-29tasks/lv-cable-sizing/attempt1/task-limits.yaml",
+            "digest": "sha256:de30801b5836450db0d9a6e59b41057140299473fc7bde477c79829384fb61e7"
+        }
+    ],
+    "verifier": {
+        "disable": false
+    }
+}

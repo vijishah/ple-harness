@@ -1,0 +1,25 @@
+  1/1 Mean: 0.037 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 0:04:48 0:00:00
+adhoc • plebench-serve • openai/gpt-oss-120b:floor
+┏━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━┓
+┃ Trials ┃ Exceptions ┃  Mean ┃
+┡━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━┩
+│      1 │          0 │ 0.037 │
+└────────┴────────────┴───────┘
+
+┏━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━┓
+┃ Reward              ┃ Count ┃
+┡━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━┩
+│ 0.03711254262978401 │     1 │
+└─────────────────────┴───────┘
+
+Job Info
+Total runtime: 4m 48s
+Results written to 
+/home/viji/ple/runs/v66-gptoss-120b-29tasks/mv-conveyance-study/attempt1/jobs/de
+v/result.json
+Inspect results by running `harbor view 
+/home/viji/ple/runs/v66-gptoss-120b-29tasks/mv-conveyance-study/attempt1/jobs`
+Share results by running `harbor upload 
+/home/viji/ple/runs/v66-gptoss-120b-29tasks/mv-conveyance-study/attempt1/jobs/de
+v`
+

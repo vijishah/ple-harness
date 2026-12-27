@@ -1,0 +1,26 @@
+  1/1 Mean: 0.007 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 0:05:23 0:00:00
+adhoc • plebench-serve • openai/gpt-oss-120b:floor
+┏━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━┓
+┃ Trials ┃ Exceptions ┃  Mean ┃
+┡━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━┩
+│      1 │          0 │ 0.007 │
+└────────┴────────────┴───────┘
+
+┏━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━┓
+┃ Reward               ┃ Count ┃
+┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━┩
+│ 0.007058823529411765 │     1 │
+└──────────────────────┴───────┘
+
+Job Info
+Total runtime: 5m 23s
+Results written to 
+/home/viji/ple/runs/v66-gptoss-120b-29tasks/eor-review-corrections/attempt1/jobs
+/dev/result.json
+Inspect results by running `harbor view 
+/home/viji/ple/runs/v66-gptoss-120b-29tasks/eor-review-corrections/attempt1/jobs
+`
+Share results by running `harbor upload 
+/home/viji/ple/runs/v66-gptoss-120b-29tasks/eor-review-corrections/attempt1/jobs
+/dev`
+

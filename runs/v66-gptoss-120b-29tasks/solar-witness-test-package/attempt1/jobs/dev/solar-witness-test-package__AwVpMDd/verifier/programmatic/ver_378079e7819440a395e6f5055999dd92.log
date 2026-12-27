@@ -1,0 +1,4 @@
+exit 0
+verdict: fail
+
+[code_verifier] valid: the delivered package could not be read: the delivered package is not readable: no readable copy at ['filesystem/DER_Program/Commissioning/Municipal/Municipal_Witness_Test_Package.docx', 'filesystem/Municipal_Witness_Test_Package.docx', 'Municipal_Witness_Test_Package.docx']

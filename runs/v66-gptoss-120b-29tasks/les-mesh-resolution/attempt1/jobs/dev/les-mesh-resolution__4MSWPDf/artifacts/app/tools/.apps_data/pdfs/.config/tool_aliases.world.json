@@ -1,0 +1,10 @@
+{
+  "aliases": {
+    "pdf": "manage_pdfs",
+    "pdf_schema": "get_pdf_schema",
+    "read_image": "read_embedded_image",
+    "read_page_as_image": "render_page_as_image",
+    "read_pdf_pages": "read_pages",
+    "search_pdf": "search_text"
+  }
+}

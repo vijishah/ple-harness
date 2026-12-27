@@ -1,0 +1,4 @@
+exit 0
+verdict: fail
+
+[code_verifier] valid: no journal note with text on work package 45

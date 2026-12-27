@@ -1,0 +1,26 @@
+{
+  "aliases": {
+    "accessibility_checker": "check_accessibility",
+    "add_content_text": "insert_text",
+    "apply_formatting": "format_text",
+    "bookmarks": "manage_bookmarks",
+    "comments": "manage_comments",
+    "custom_styles": "manage_custom_styles",
+    "delete_content_text": "delete_content",
+    "document_properties": "manage_document_properties",
+    "document_protection": "manage_document_protection",
+    "edit_content_text": "replace_text",
+    "header_footer": "manage_headers_and_footers",
+    "hyperlinks": "manage_hyperlinks",
+    "list_formatting": "manage_list_formatting",
+    "page_margins": "manage_page_margins",
+    "page_orientation": "manage_page_orientation",
+    "page_size": "manage_page_size",
+    "paragraph_formatting": "format_paragraph",
+    "read_image": "read_embedded_image",
+    "table_formatting": "format_table",
+    "table_merge_cells": "merge_table_cells",
+    "table_rows_columns": "modify_table_structure",
+    "watermark": "manage_watermark"
+  }
+}

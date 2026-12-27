@@ -1,0 +1,7 @@
+== docx_to_pdf: /app/files/outputs/Bramwick_Commons_Screen_Memo.docx -> Bramwick_Commons_Screen_Memo.pdf
+== source b3V0cHV0cy9CcmFtd2lja19Db21tb25zX1NjcmVlbl9NZW1vLmRvY3g= for Bramwick_Commons_Screen_Memo.pdf
+OK: docx_to_pdf | /tmp/tmp.QkAbYykad7/Bramwick_Commons_Screen_Memo.docx -> /logs/verifier/renderings/Bramwick_Commons_Screen_Memo.pdf (61,828 bytes)
+== status 0 for Bramwick_Commons_Screen_Memo.pdf
+/usr/local/lib/python3.13/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+  warnings.warn(
+OK: pdf_to_text | /logs/verifier/renderings/Bramwick_Commons_Screen_Memo.pdf -> /logs/verifier/renderings/Bramwick_Commons_Screen_Memo.pdf.txt (1,668 chars)

@@ -1,0 +1,26 @@
+  1/1 Mean: 0.052 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 0:19:41 0:00:00
+adhoc • plebench-serve • openai/gpt-oss-120b:floor
+┏━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━┓
+┃ Trials ┃ Exceptions ┃  Mean ┃
+┡━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━┩
+│      1 │          0 │ 0.052 │
+└────────┴────────────┴───────┘
+
+┏━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━┓
+┃ Reward              ┃ Count ┃
+┡━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━┩
+│ 0.05194805194805195 │     1 │
+└─────────────────────┴───────┘
+
+Job Info
+Total runtime: 19m 42s
+Results written to 
+/home/viji/ple/runs/v66-gptoss-120b-29tasks/solar-supplemental-review/attempt1/j
+obs/dev/result.json
+Inspect results by running `harbor view 
+/home/viji/ple/runs/v66-gptoss-120b-29tasks/solar-supplemental-review/attempt1/j
+obs`
+Share results by running `harbor upload 
+/home/viji/ple/runs/v66-gptoss-120b-29tasks/solar-supplemental-review/attempt1/j
+obs/dev`
+

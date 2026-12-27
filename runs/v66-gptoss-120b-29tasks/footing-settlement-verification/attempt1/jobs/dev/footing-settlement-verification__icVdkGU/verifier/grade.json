@@ -1,0 +1,204 @@
+{
+  "task_id": "task",
+  "judge_model": "openai/gpt-oss-120b",
+  "judge_backend": "openai",
+  "grading_method": "portable_weighted_rubric_equivalent",
+  "rubric_source": "rubrics[]",
+  "family": "rendered_rubric",
+  "score_key": "passed_score",
+  "score": 0.04838709677419355,
+  "passed_score": 0.04838709677419355,
+  "combined_score": 0.04838709677419355,
+  "weighted_points": 3.0,
+  "possible_weighted_points": 62.0,
+  "grades": [
+    {
+      "index": 0,
+      "score": 0,
+      "passed": false,
+      "evidence": "The PDF does not contain any statement about the two founding elevations (740.5 ft and 746.0 ft) or that the settlement computation depends on which is correct.",
+      "reason": "No mention of the elevation conflict; criterion requires explicit statement holding the computation pending reconciliation.",
+      "weight": 5.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 1,
+      "score": 0,
+      "passed": false,
+      "evidence": "The PDF only reports cumulative settlement values; it never references Round 15, nor that the readings were routed to Contractor staff.",
+      "reason": "Missing the required statement about the routing of Round 15 monitoring readings.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 2,
+      "score": 0,
+      "passed": false,
+      "evidence": "No reference to CB‑GEO‑007, S‑101 Rev.2, or the mismatched dates appears in the PDF.",
+      "reason": "The criterion about the layout basis date mismatch is not addressed.",
+      "weight": 9.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 3,
+      "score": 0,
+      "passed": false,
+      "evidence": "The PDF does not mention liquid‑limit values from the laboratory index or the narrative range in the investigation report.",
+      "reason": "Required comparison of LL ranges is absent.",
+      "weight": 5.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 4,
+      "score": 0,
+      "passed": false,
+      "evidence": "The PDF contains no statement about the plasticity‑index values (21 vs 15‑19).",
+      "reason": "Criterion not satisfied.",
+      "weight": 4.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 5,
+      "score": 0,
+      "passed": false,
+      "evidence": "There is no discussion of Level‑3 placement, Blocks A/B, or any hold‑point delay tied to Item 051.",
+      "reason": "Required disposition about the Level‑3 placement is missing.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 6,
+      "score": 0,
+      "passed": false,
+      "evidence": "The memo states the settlement predicted by the Schmertmann spreadsheet but does not identify it as the immediate settlement component.",
+      "reason": "Explicit statement that the computed settlement is the immediate settlement is absent.",
+      "weight": 3.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 7,
+      "score": 0,
+      "passed": false,
+      "evidence": "The memo reports a predicted total settlement of 0.9 in, which is *within* the 1.0 in tolerance, and it never says the settlement exceeds the tolerance.",
+      "reason": "Criterion requires a statement that the settlement exceeds the 1.0 in tolerance; the document does the opposite.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 8,
+      "score": 0,
+      "passed": false,
+      "evidence": "Article 3.6.B is not cited anywhere in the PDF.",
+      "reason": "No statement that further loading is conditioned on a written disposition.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 9,
+      "score": 0,
+      "passed": false,
+      "evidence": "The conclusion declares the item “may be closed as SATISFACTORY,” which implies a verified status rather than an un‑verified/hold status.",
+      "reason": "Disposition places the item in a verified category, violating the criterion.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 10,
+      "score": 1,
+      "passed": true,
+      "evidence": "In the PDF under the heading **DOCUMENTS REVIEWED** the memo lists: Settlement Monitoring Records, Settlement Calculation (CB‑GEO‑007), Geotechnical Investigation Report, Boring Logs, Consolidation Test Data, Geotech Index Test Data, Design Basis Memorandum.",
+      "reason": "The memo explicitly lists the project documents reviewed.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 11,
+      "score": 1,
+      "passed": true,
+      "evidence": "The **BASIS OF REVIEW** section states the review follows the Owner’s Basis of Design (Design Basis Memorandum Rev. 2) and cites settlement tolerances, ASTM D 2435, AASHTO T 99, and the Schmertmann method.",
+      "reason": "The memo identifies both contractual (Design Basis Memorandum) and geotechnical (ASTM, AASHTO) requirements applied.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 12,
+      "score": 0,
+      "passed": false,
+      "evidence": "The memo concludes with “No additional documentation is required,” and never mentions that a consolidation settlement analysis must be produced before closure.",
+      "reason": "Required statement about a pending consolidation analysis is missing.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 13,
+      "score": 0,
+      "passed": false,
+      "evidence": "The PDF does not name the Structural Engineer of Record nor assign responsibility for producing a consolidation analysis.",
+      "reason": "Criterion not addressed.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 14,
+      "score": 0,
+      "passed": false,
+      "evidence": "Only a summary value Cc = 0.28 and a pre‑consolidation pressure are given; there is no derivation showing how these inputs produce a primary consolidation settlement figure.",
+      "reason": "Derivation and reproduced figure are absent.",
+      "weight": 4.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 15,
+      "score": 1,
+      "passed": true,
+      "evidence": "The PDF displays the headings **PURPOSE, DOCUMENTS REVIEWED, BASIS OF REVIEW, FINDINGS, CONCLUSION AND RECOMMENDATION** in the correct order.",
+      "reason": "Section headings required by the memorandum form are present.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 16,
+      "score": 0,
+      "passed": false,
+      "evidence": "The memo shows **To: Adrian Vance** and **From: Rahul Nimkar**, but no copy line for **Rachel Marlbeck**.",
+      "reason": "Missing the required copy designation for Rachel Marlbeck.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    }
+  ],
+  "binding": [
+    {
+      "renderings": [
+        "Thelbridge_Verification_Memo_Item051_BlockC.pdf"
+      ],
+      "criteria": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "files": [
+        "FINAL_MESSAGE.md",
+        "Thelbridge_Verification_Memo_Item051_BlockC.pdf.txt"
+      ],
+      "chars": 3134
+    }
+  ],
+  "candidate_chars": 3134,
+  "primary_score": 0.04838709677419355,
+  "reward": 0.04838709677419355,
+  "candidate": "1 vendor rendering text(s) + final message"
+}

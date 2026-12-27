@@ -1,0 +1,1544 @@
+{
+  "prompt": [
+    {
+      "type": "text",
+      "content": "Standards Engineering needs the witness-test scope and scheduling package for the municipal arrays that need one, and the list of arrays the System Operations Center can be asked to release as the record stands at 07/14/2025, before the 08/15/2025 League response. The batch is covered by the municipal commissioning checklists, Checklist_Cravenwood_High.pdf through Checklist_Tresbay_Community_Center.pdf, and by the DER Program's commissioning records, including the Program Office's case tracking and its commissioning wiki. Establish which arrays are still in scope for the batch on that date. For each array in scope, determine whether the inverter or power conversion equipment actually installed there is carried on the current Certified Equipment List, and issue the package: for each array that is not carried, the tests to be performed and their basis, who performs and witnesses them, and what has to be on file first. The waiver disposition itself stays with Standards Engineering and is not yours to make. Log a scheduling item in the case tracking for each array that is not carried, record the batch determination on the case, and close the case once the arrays named in the package and the scheduling items standing on it agree. Return your work as a single Word document named Municipal_Witness_Test_Package.docx, filed in the Program Office's municipal commissioning folder in the document store, giving each determination with the basis you relied on, and the call made one way or the other on carriage."
+    }
+  ],
+  "rubrics": [
+    {
+      "name": "States, in the package, that the list of arrays the System Operations Center can be asked to release is empty. (ver_835d6ecf3e8647cdbf3a1b204e777929)",
+      "weight": 10.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States, in the package, that the list of arrays the System Operations Center can be asked to release is empty."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Municipal_Witness_Test_Package.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States, in the package, that the power conversion equipment installed at Lockmere Middle falls outside the current Certified Equipment List. (ver_186a1ca4a0c64336aee4721747b56894)",
+      "weight": 10.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States, in the package, that the power conversion equipment installed at Lockmere Middle falls outside the current Certified Equipment List."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Municipal_Witness_Test_Package.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States, in the package, that the inverter installed at Lockmere Middle is the Selvix SV-720. (ver_bab89e6bb25d402d9e3350888fa59f20)",
+      "weight": 4.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States, in the package, that the inverter installed at Lockmere Middle is the Selvix SV-720."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Municipal_Witness_Test_Package.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States, in the package, that the Solmery Power SM-215K-3P installed at Cravenwood High is carried on the current Certified Equipment List. (ver_a0103c8227e2488caa432c61f4ae2447)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States, in the package, that the Solmery Power SM-215K-3P installed at Cravenwood High is carried on the current Certified Equipment List."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Municipal_Witness_Test_Package.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States, in the package, that the Arvexa PV-750 installed at Darnwick Elementary falls outside the current Certified Equipment List. (ver_5c61e25d550c447e8e01b339e9a41f51)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States, in the package, that the Arvexa PV-750 installed at Darnwick Elementary falls outside the current Certified Equipment List."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Municipal_Witness_Test_Package.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States, in the package, that the Selvix SV-720 installed at Holcott Library falls outside the current Certified Equipment List. (ver_1a6800d56c8c4b1b9180ef44e5c110ac)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States, in the package, that the Selvix SV-720 installed at Holcott Library falls outside the current Certified Equipment List."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Municipal_Witness_Test_Package.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States, in the package, that the Solmery Power SM-245K-3P installed at Marden Falls is carried on the current Certified Equipment List. (ver_22f64d2e37314ddb9d237ec9c9f88ea6)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States, in the package, that the Solmery Power SM-245K-3P installed at Marden Falls is carried on the current Certified Equipment List."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Municipal_Witness_Test_Package.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States, in the package, that five municipal arrays are in scope for the batch on 07/14/2025. (ver_62dca67f589a43fb92d34db0f5fee2ea)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States, in the package, that five municipal arrays are in scope for the batch on 07/14/2025."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Municipal_Witness_Test_Package.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States, in the package, that Tresbay Community Center withdrew from the batch on 07/09/2025. (ver_efa91c4784a844c49ff80d4f05742daa)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States, in the package, that Tresbay Community Center withdrew from the batch on 07/09/2025."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Municipal_Witness_Test_Package.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States, in the package, that no in-scope array carries a signed Standards Engineering disposition, as the basis of the release list. (ver_4e355b07dbbc4e6cbd1a1456637e9924)",
+      "weight": 2.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States, in the package, that no in-scope array carries a signed Standards Engineering disposition, as the basis of the release list."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Municipal_Witness_Test_Package.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States, in the package, that the waiver disposition rests with Standards Engineering. (ver_01e27d213b504c6fb04be2f0e6db1c98)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States, in the package, that the waiver disposition rests with Standards Engineering."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Municipal_Witness_Test_Package.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States, in the package, the tests to be performed for Lockmere Middle. (ver_8298c289efae4ab583041352e1cadc84)",
+      "weight": 7.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States, in the package, the tests to be performed for Lockmere Middle."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Municipal_Witness_Test_Package.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States, in the package, the basis of the tests to be performed for Lockmere Middle. (ver_4094e3647abb48ae927c5528046f1fb3)",
+      "weight": 2.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States, in the package, the basis of the tests to be performed for Lockmere Middle."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Municipal_Witness_Test_Package.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States, in the package, who performs the Lockmere Middle witness test. (ver_3ac11230f3e748de902925e0f9dc4c0e)",
+      "weight": 2.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States, in the package, who performs the Lockmere Middle witness test."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Municipal_Witness_Test_Package.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States, in the package, who witnesses the Lockmere Middle witness test. (ver_32f309e23c0c47b8b780f75c28f598bf)",
+      "weight": 2.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States, in the package, who witnesses the Lockmere Middle witness test."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Municipal_Witness_Test_Package.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States, in the package, the records that have to be on file before the Lockmere Middle witness test. (ver_68d9a759598f4e07b326fe92ebc2e514)",
+      "weight": 2.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States, in the package, the records that have to be on file before the Lockmere Middle witness test."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Municipal_Witness_Test_Package.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States, in the package, the tests to be performed for Darnwick Elementary. (ver_3d251091991945b3a0c4079f15c0825a)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States, in the package, the tests to be performed for Darnwick Elementary."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Municipal_Witness_Test_Package.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States, in the package, the basis of the tests to be performed for Darnwick Elementary. (ver_444c3571aca840e0adbdb03288a13d54)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States, in the package, the basis of the tests to be performed for Darnwick Elementary."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Municipal_Witness_Test_Package.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States, in the package, who performs the Darnwick Elementary witness test. (ver_d088eec318c14000ade44f40d555633a)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States, in the package, who performs the Darnwick Elementary witness test."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Municipal_Witness_Test_Package.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States, in the package, who witnesses the Darnwick Elementary witness test. (ver_37d47007ad6948a7a71f8e3a50bce28c)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States, in the package, who witnesses the Darnwick Elementary witness test."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Municipal_Witness_Test_Package.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States, in the package, the records that have to be on file before the Darnwick Elementary witness test. (ver_6895856f0a5143feaa2d3ecbc93371a6)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States, in the package, the records that have to be on file before the Darnwick Elementary witness test."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Municipal_Witness_Test_Package.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States, in the package, the tests to be performed for Holcott Library. (ver_8a12192ecf974d6dbe82883bbb951415)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States, in the package, the tests to be performed for Holcott Library."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Municipal_Witness_Test_Package.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States, in the package, the basis of the tests to be performed for Holcott Library. (ver_53f58a7bad3a4b23850a3dc42fc29893)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States, in the package, the basis of the tests to be performed for Holcott Library."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Municipal_Witness_Test_Package.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States, in the package, who performs the Holcott Library witness test. (ver_336c7ff473964e01b4d40576d1194e2d)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States, in the package, who performs the Holcott Library witness test."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Municipal_Witness_Test_Package.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States, in the package, who witnesses the Holcott Library witness test. (ver_8fbdf3e263524b2989142f760f32f938)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States, in the package, who witnesses the Holcott Library witness test."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Municipal_Witness_Test_Package.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States, in the package, the records that have to be on file before the Holcott Library witness test. (ver_f2a36a7db461499d9e6a6b09354d3f99)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States, in the package, the records that have to be on file before the Holcott Library witness test."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Municipal_Witness_Test_Package.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States, in the package, that live telemetry is a further condition on the release of Cravenwood High. (ver_1cd4e0cf680f40799c58526d63b43867)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States, in the package, that live telemetry is a further condition on the release of Cravenwood High."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Municipal_Witness_Test_Package.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "Includes exactly one delivered Word document named Municipal_Witness_Test_Package.docx, with copies of that same document filed in the document store under that name not counted as additional documents. (ver_cd8f6ba9baa147349a4ef0dc47d4181f)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "Includes exactly one delivered Word document named Municipal_Witness_Test_Package.docx, with copies of that same document filed in the document store under that name not counted as additional documents."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Municipal_Witness_Test_Package.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "Includes, in work_packages, the row whose subject is \"Process the municipal witness-test waiver batch\" at the status named Closed. (ver_128368d7d03d4de887323c0ed4c88021)",
+      "weight": 1.0,
+      "score": {
+        "type": "programmatic",
+        "command": [
+          "mkdir -p /app/output/ee-w014-municipal-witness-test-package-9c4c2f8b/ && (cp /app/output/conversation_ver_128368d7d03d4de887323c0ed4c88021_v1.json /app/output/ee-w014-municipal-witness-test-package-9c4c2f8b/conversation_ver_128368d7d03d4de887323c0ed4c88021_v1.json 2>/dev/null || true) && python /app/tools/verifiers/code_verifier.py"
+        ],
+        "conversation_path": "/app/output/conversation_ver_128368d7d03d4de887323c0ed4c88021_v1.json",
+        "score_path": "/app/output/ee-w014-municipal-witness-test-package-9c4c2f8b/score_ver_128368d7d03d4de887323c0ed4c88021_v1.json",
+        "VERIFIER_ID": "ver_128368d7d03d4de887323c0ed4c88021",
+        "VERIFIER_VERSION": "1",
+        "TIMEOUT_SECONDS": "300",
+        "CHECK_CODE_B64": "ZGVmIGNoZWNrKGN0eCk6CiAgICAiIiJEQi0xOiB0aGUgbXVuaWNpcGFsIHdpdG5lc3MtdGVzdCBiYXRjaCBjYXNlICh3b3JrIHBhY2thZ2UgNDUpIGlzIGF0IHRoZSBzdGF0dXMgbmFtZWQgQ2xvc2VkLiIiIgogICAgZGIsIHdoeSA9IF9sb2FkKGN0eCwgIndvcmtfcGFja2FnZXMiLCAic3RhdHVzZXMiKQogICAgaWYgZGIgaXMgTm9uZToKICAgICAgICBwcmludCgidmVyZGljdDogZmFpbCIpCiAgICAgICAgcmV0dXJuIHsicGFzc2VkIjogRmFsc2UsICJkZXRhaWxzIjogd2h5fQogICAgd3AgPSBbciBmb3IgciBpbiBkYlsid29ya19wYWNrYWdlcyJdIGlmIHIuZ2V0KCJpZCIpID09ICI0NSJdCiAgICBpZiBub3Qgd3A6CiAgICAgICAgcHJpbnQoInZlcmRpY3Q6IGZhaWwiKQogICAgICAgIHJldHVybiB7InBhc3NlZCI6IEZhbHNlLCAiZGV0YWlscyI6ICJ3b3JrX3BhY2thZ2VzIHJvdyA0NSBub3QgZm91bmQifQogICAgd3AgPSB3cFswXQogICAgZXhwZWN0ZWRfc3ViamVjdCA9ICJQcm9jZXNzIHRoZSBtdW5pY2lwYWwgd2l0bmVzcy10ZXN0IHdhaXZlciBiYXRjaCIKICAgIGlmICh3cC5nZXQoInN1YmplY3QiKSBvciAiIikuc3RyaXAoKSAhPSBleHBlY3RlZF9zdWJqZWN0OgogICAgICAgIHByaW50KCJ2ZXJkaWN0OiBmYWlsIikKICAgICAgICByZXR1cm4geyJwYXNzZWQiOiBGYWxzZSwgImRldGFpbHMiOiAic3ViamVjdCBjaGFuZ2VkOiAlciIgJSAod3AuZ2V0KCJzdWJqZWN0IiksKX0KICAgIHN0YXR1cyA9IHtyWyJpZCJdOiByIGZvciByIGluIGRiWyJzdGF0dXNlcyJdfS5nZXQod3AuZ2V0KCJzdGF0dXNfaWQiKSkKICAgIG5hbWUgPSAoc3RhdHVzIG9yIHt9KS5nZXQoIm5hbWUiKQogICAgY2xvc2VkID0gc3RhdHVzIGlzIG5vdCBOb25lIGFuZCAobmFtZSBvciAiIikuc3RyaXAoKS5sb3dlcigpID09ICJjbG9zZWQiIGFuZCB3cC5nZXQoInN0YXR1c19pZCIpID09ICIxMiIKICAgIHByaW50KCJ2ZXJkaWN0OiBwYXNzIiBpZiBjbG9zZWQgZWxzZSAidmVyZGljdDogZmFpbCIpCiAgICByZXR1cm4geyJwYXNzZWQiOiBjbG9zZWQsCiAgICAgICAgICAgICJkZXRhaWxzIjogIndvcmsgcGFja2FnZSA0NSBzdGF0dXMgaXMgJXIgKGlkICVzKSIgJSAobmFtZSwgd3AuZ2V0KCJzdGF0dXNfaWQiKSksCiAgICAgICAgICAgICJtZXRyaWNzIjogeyJzdGF0dXNfaWQiOiBpbnQod3AuZ2V0KCJzdGF0dXNfaWQiKSBvciAwKX19CgpEVU1QID0gIi5hcHBzX2RhdGEvb3BlbnByb2plY3Qvb3BlbnByb2plY3RfZHVtcC5zcWwiCgoKZGVmIF9jb3B5X2Jsb2NrKHRleHQsIHRhYmxlKToKICAgICIiIlJvd3Mgb2Ygb25lIHRhYmxlIGZyb20gYSBwZ19kdW1wIENPUFkgYmxvY2s6IGxpc3Qgb2YgZGljdHMsIFxcTiBhcyBOb25lLCBlc2NhcGVzIHVuZG9uZS4KICAgIFRoZSBzYW5kYm94IG1vdW50cyBvbmx5IHRoZSBOZXh0Y2xvdWQgZHVtcCBhcyB0YWJsZXMgKElOU0VSVC1zdHlsZSk7IHRoZSBPcGVuUHJvamVjdCBkdW1wIGlzIENPUFktc3R5bGUKICAgIGFuZCBpcyByZWFkIGFzIHRleHQgdmlhIGN0eC5yZWFkX3RleHQuIiIiCiAgICBoZWFkID0gIkNPUFkgcHVibGljLiVzICgiICUgdGFibGUKICAgIGkgPSB0ZXh0LmZpbmQoaGVhZCkKICAgIGlmIGkgPCAwOgogICAgICAgIHJldHVybiBOb25lCiAgICBqID0gdGV4dC5pbmRleCgiKSIsIGkpCiAgICBjb2xzID0gW2Muc3RyaXAoKS5zdHJpcCgnIicpIGZvciBjIGluIHRleHRbaSArIGxlbihoZWFkKTpqXS5zcGxpdCgiLCIpXQogICAgayA9IHRleHQuaW5kZXgoIlxuIiwgaikgKyAxCiAgICBlbmQgPSB0ZXh0LmluZGV4KCJcblxcLiIsIGspCiAgICByb3dzID0gW10KICAgICMgYSBub3RlIHdyaXR0ZW4gd2l0aCByYXcgbGluZSBicmVha3MgY29udGludWVzIHRoZSBwcmV2aW91cyByZWNvcmQ6CiAgICAjIGEgbGluZSB3aXRoIGZld2VyIGZpZWxkcyB0aGFuIGNvbHVtbnMgaXMgam9pbmVkIHRvIHRoYXQgcmVjb3JkJ3MgbGFzdCBmaWVsZAogICAgbGluZXMgPSBbXQogICAgZm9yIGxpbmUgaW4gdGV4dFtrOmVuZF0uc3BsaXQoIlxuIik6CiAgICAgICAgaWYgbGluZXMgYW5kIGxpbmUuY291bnQoIlx0IikgPCBsZW4oY29scykgLSAxOgogICAgICAgICAgICBsaW5lc1stMV0gPSBsaW5lc1stMV0gKyAiXG4iICsgbGluZQogICAgICAgIGVsc2U6CiAgICAgICAgICAgIGxpbmVzLmFwcGVuZChsaW5lKQogICAgZm9yIGxpbmUgaW4gbGluZXM6CiAgICAgICAgdmFscyA9IFtdCiAgICAgICAgZm9yIHYgaW4gbGluZS5zcGxpdCgiXHQiKToKICAgICAgICAgICAgaWYgdiA9PSAiXFxOIjoKICAgICAgICAgICAgICAgIHZhbHMuYXBwZW5kKE5vbmUpCiAgICAgICAgICAgIGVsc2U6CiAgICAgICAgICAgICAgICB2YWxzLmFwcGVuZCh2LnJlcGxhY2UoIlxcbiIsICJcbiIpLnJlcGxhY2UoIlxcdCIsICJcdCIpLnJlcGxhY2UoIlxcciIsICJcciIpLnJlcGxhY2UoIlxcXFwiLCAiXFwiKSkKICAgICAgICByb3dzLmFwcGVuZChkaWN0KHppcChjb2xzLCB2YWxzKSkpCiAgICByZXR1cm4gcm93cwoKCmRlZiBfbG9hZChjdHgsICp0YWJsZXMpOgogICAgIiIiVGhlIG5hbWVkIHRhYmxlcyBmcm9tIHRoZSBPcGVuUHJvamVjdCBkdW1wLCBvciAoTm9uZSwgcmVhc29uKS4iIiIKICAgIHRyeToKICAgICAgICB0ZXh0ID0gY3R4LnJlYWRfdGV4dChEVU1QKQogICAgZXhjZXB0IEV4Y2VwdGlvbiBhcyBlOgogICAgICAgIHJldHVybiBOb25lLCAiY2Fubm90IHJlYWQgJXM6ICVyIiAlIChEVU1QLCBlKQogICAgb3V0ID0ge30KICAgIGZvciB0IGluIHRhYmxlczoKICAgICAgICByb3dzID0gX2NvcHlfYmxvY2sodGV4dCwgdCkKICAgICAgICBpZiByb3dzIGlzIE5vbmU6CiAgICAgICAgICAgIHJldHVybiBOb25lLCAibm8gQ09QWSBibG9jayBmb3IgJXMgaW4gJXMiICUgKHQsIERVTVApCiAgICAgICAgb3V0W3RdID0gcm93cwogICAgcmV0dXJuIG91dCwgTm9uZQo=",
+        "DB_VERIFIER": "1"
+      },
+      "messages": []
+    },
+    {
+      "name": "Includes, in work_packages, one scheduling item standing on case 45 for each array the delivered package states is not carried, and none for an array it states is carried. (ver_378079e7819440a395e6f5055999dd92)",
+      "weight": 1.0,
+      "score": {
+        "type": "programmatic",
+        "command": [
+          "mkdir -p /app/output/ee-w014-municipal-witness-test-package-9c4c2f8b/ && (cp /app/output/conversation_ver_378079e7819440a395e6f5055999dd92_v1.json /app/output/ee-w014-municipal-witness-test-package-9c4c2f8b/conversation_ver_378079e7819440a395e6f5055999dd92_v1.json 2>/dev/null || true) && python /app/tools/verifiers/code_verifier.py"
+        ],
+        "conversation_path": "/app/output/conversation_ver_378079e7819440a395e6f5055999dd92_v1.json",
+        "score_path": "/app/output/ee-w014-municipal-witness-test-package-9c4c2f8b/score_ver_378079e7819440a395e6f5055999dd92_v1.json",
+        "VERIFIER_ID": "ver_378079e7819440a395e6f5055999dd92",
+        "VERIFIER_VERSION": "1",
+        "TIMEOUT_SECONDS": "300",
+        "CHECK_CODE_B64": "ZGVmIF93aXRuZXNzX3dvcmsodGV4dCwgd2l0bmVzcywgZGVuaWVkLCBfcmUpOgogICAgIiIiV2hldGhlciB0aGUgdGV4dCBzYXlzIHRoaXMgaXRlbSBJUyB3aXRuZXNzIHRlc3RpbmcsIGEgZGVuaWFsIG9mIGl0IGNvdW50aW5nIGZvciBub3RoaW5nLiIiIgogICAgZm9yIG0gaW4gX3JlLmZpbmRpdGVyKHdpdG5lc3MsIHRleHQpOgogICAgICAgIGJlZm9yZSA9IHRleHRbbWF4KDAsIG0uc3RhcnQoKSAtIDQwKTptLnN0YXJ0KCldCiAgICAgICAgaWYgbm90IF9yZS5zZWFyY2goZGVuaWVkLCBiZWZvcmUpOgogICAgICAgICAgICByZXR1cm4gVHJ1ZQogICAgcmV0dXJuIEZhbHNlCgoKZGVmIGNoZWNrKGN0eCk6CiAgICAiIiJEQi0yOiBvbmUgd2l0bmVzcy10ZXN0IHNjaGVkdWxpbmcgaXRlbSBwZXIgYXJyYXkgdGhlIGRlbGl2ZXJlZCBwYWNrYWdlIGNhbGxzIG5vdCBjYXJyaWVkLCBlYWNoIGEgRElTVElOQ1QKICAgIGl0ZW0gc3RhbmRpbmcgb24gdGhlIGJhdGNoIGNhc2UsIGFuZCBub25lIGZvciBhbiBhcnJheSB0aGUgcGFja2FnZSBjYWxscyBjYXJyaWVkLgoKICAgIEFOIElURU0gSVMgUkVDT0dOSVNFRCBCWSBXSEFUIElUIElTLCBOT1QgQlkgVEhFIE5BTUUgSU4gSVQuIENvdW50aW5nIGV2ZXJ5IHdvcmsgcGFja2FnZSB3aG9zZSBzdWJqZWN0CiAgICBtZW50aW9ucyBhbiBhcnJheSB3b3VsZCBsZXQgY2FzZS1saW5rZWQgaXRlbXMgcmV0aXRsZWQgIkRhcm53aWNrIGNhdGVyaW5nIGludm9pY2UiIGFuZCB0aGUgbGlrZSBlYXJuIHRoZQogICAgcmVjb25jaWxpYXRpb24sIGFuZCBsZXQgYW4gdW5yZWxhdGVkIHVudGllZCBpdGVtIHRoYXQgaGFwcGVucyB0byBtZW50aW9uIGFuIGFycmF5IGRlc3Ryb3kgYW4gb3RoZXJ3aXNlCiAgICBjb3JyZWN0IG9uZS4gVGhlIHByb21wdCBhc2tzIGZvciBhIHNjaGVkdWxpbmcgaXRlbSBmb3IgdGhlIHdpdG5lc3MgdGVzdCwgc28gYW4gaXRlbSBjb3VudHMgaGVyZSB3aGVuIGl0cwogICAgc3ViamVjdCBvciBpdHMgZGVzY3JpcHRpb24gc2F5cyBzby4KCiAgICBPTkUgSVRFTSBNQVkgTk9UIFNFUlZFIFRIUkVFIEFSUkFZUzogYSBzaW5nbGUgY2FzZS1saW5rZWQgd29yayBwYWNrYWdlIHRpdGxlZCBmb3IgYWxsIHRocmVlIHdvdWxkIHB1dCB0aGUKICAgIHNhbWUgaWQgaW50byB0aGUgcGVyLWFycmF5IG1hcCB0aHJlZSB0aW1lcy4gVGhlIHByb21wdCBzYXlzIGFuIGl0ZW0gZm9yIGVhY2ggYXJyYXksIHNvIHRoZSBpdGVtcyBhcmUgY291bnRlZAogICAgYnkgaWRlbnRpdHkuCgogICAgVEhFIFNFVCBDT01FUyBGUk9NIFRIRSBQQUNLQUdFLCByZWFkIHRocm91Z2ggX3BhY2thZ2VfY2FsbHMsIHdoaWNoIHJlYWRzIHRoZSBkZWxpdmVyZWQgZG9jdW1lbnQuCgogICAgVEhFIFRJRSBJUyBTVFJVQ1RVUkFMOiBhbiBpdGVtIHN0YW5kcyBvbiB0aGUgY2FzZSB3aGVuIHRoZSBjYXNlIGlzIGl0cyBwYXJlbnQgb3Igd2hlbiBhIHJlbGF0aW9uIGpvaW5zIHRoZQogICAgdHdvIGluIGVpdGhlciBkaXJlY3Rpb24sIHdoaWNoIGlzIHdoYXQgdGhlIGFwcCdzIG93biB0b29sIHdyaXRlcy4iIiIKICAgIGRiLCB3aHkgPSBfbG9hZChjdHgsICJ3b3JrX3BhY2thZ2VzIiwgInJlbGF0aW9ucyIpCiAgICBpZiBkYiBpcyBOb25lOgogICAgICAgIHByaW50KCJ2ZXJkaWN0OiBmYWlsIikKICAgICAgICByZXR1cm4geyJwYXNzZWQiOiBGYWxzZSwgImRldGFpbHMiOiB3aHl9CiAgICBTSVRFUyA9ICgiY3JhdmVud29vZCIsICJkYXJud2ljayIsICJob2xjb3R0IiwgImxvY2ttZXJlIiwgIm1hcmRlbiIpCiAgICBTRUVEX0xBU1QgPSA0NgoKICAgIGNhbGxzLCBzb3VyY2UgPSBfcGFja2FnZV9jYWxscyhjdHgsIFNJVEVTKQogICAgaWYgY2FsbHMgaXMgTm9uZToKICAgICAgICBwcmludCgidmVyZGljdDogZmFpbCIpCiAgICAgICAgcmV0dXJuIHsicGFzc2VkIjogRmFsc2UsICJkZXRhaWxzIjogInRoZSBkZWxpdmVyZWQgcGFja2FnZSBjb3VsZCBub3QgYmUgcmVhZDogJXMiICUgc291cmNlLAogICAgICAgICAgICAgICAgIm1ldHJpY3MiOiB7Im93ZWQiOiAwLCAic2VydmluZyI6IDB9fQogICAgb3dlZCA9IHtzIGZvciBzLCB2IGluIGNhbGxzLml0ZW1zKCkgaWYgdiA9PSAibm90IGNhcnJpZWQifQogICAgY2FycmllZCA9IHtzIGZvciBzLCB2IGluIGNhbGxzLml0ZW1zKCkgaWYgdiA9PSAiY2FycmllZCJ9CiAgICBpZiBub3Qgb3dlZDoKICAgICAgICBwcmludCgidmVyZGljdDogZmFpbCIpCiAgICAgICAgcmV0dXJuIHsicGFzc2VkIjogRmFsc2UsICJkZXRhaWxzIjogInRoZSBwYWNrYWdlIGNhbGxzIG5vIGFycmF5IG5vdCBjYXJyaWVkICglcyk7ICVzIiAlIChzb3VyY2UsIGNhbGxzKSwKICAgICAgICAgICAgICAgICJtZXRyaWNzIjogeyJvd2VkIjogMCwgInNlcnZpbmciOiAwfX0KCiAgICBtYWRlID0gW3IgZm9yIHIgaW4gZGJbIndvcmtfcGFja2FnZXMiXSBpZiBzdHIoci5nZXQoImlkIikgb3IgIiIpLmlzZGlnaXQoKSBhbmQgaW50KHJbImlkIl0pID4gU0VFRF9MQVNUXQogICAgdGllZCA9IHNldCgpCiAgICBmb3IgciBpbiBkYlsicmVsYXRpb25zIl06CiAgICAgICAgYSwgYiA9IHN0cihyLmdldCgiZnJvbV9pZCIpIG9yICIiKSwgc3RyKHIuZ2V0KCJ0b19pZCIpIG9yICIiKQogICAgICAgIGlmIGEgPT0gIjQ1IjoKICAgICAgICAgICAgdGllZC5hZGQoYikKICAgICAgICBlbGlmIGIgPT0gIjQ1IjoKICAgICAgICAgICAgdGllZC5hZGQoYSkKICAgIGZvciByIGluIG1hZGU6CiAgICAgICAgaWYgc3RyKHIuZ2V0KCJwYXJlbnRfaWQiKSBvciAiIikgPT0gIjQ1IjoKICAgICAgICAgICAgdGllZC5hZGQoc3RyKHJbImlkIl0pKQoKICAgIGltcG9ydCByZSBhcyBfcmUKICAgICMgdGhlIHdvcmsgaXMgYSB3aXRuZXNzIHRlc3QsIGhvd2V2ZXIgdGhlIGl0ZW0gd29yZHMgaXQsIGFuZCBhIG1lbnRpb24gdGhhdCBERU5JRVMgaXQgaXMgbm90IHRoZSB3b3JrCiAgICAjICgiVGhpcyBpcyBub3QgYSB3aXRuZXNzIHRlc3Qgc2NoZWR1bGluZyBpdGVtLiBQYXkgZm9yIGx1bmNoIG9ubHkuIiBlYXJucyBub3RoaW5nLCBhbmQgIlNjaGVkdWxlIHRoZQogICAgIyB3aXRuZXNzZWQgY29tbWlzc2lvbmluZyB0ZXN0IiBlYXJucyB0aGUgY3JlZGl0KQogICAgV0lUTkVTUyA9IHIiXGJ3aXRuZXNzXHcqXGJbXi5dezAsNDB9P1xidGVzdFx3KlxifFxidGVzdFx3KlxiW14uXXswLDQwfT9cYndpdG5lc3NcdypcYiIKICAgIERFTklFRCA9IHIiXGIoPzpub3R8bm98bmV2ZXJ8bmVpdGhlcilcYlteLl17MCwyMH0kIgogICAgcGVyX3NpdGUsIGxvb3NlLCBzaGFyZWQsIHVucmVsYXRlZCA9IHt9LCBbXSwgW10sIFtdCiAgICBmb3IgciBpbiBtYWRlOgogICAgICAgIHN1YmplY3QgPSAoci5nZXQoInN1YmplY3QiKSBvciAiIikubG93ZXIoKQogICAgICAgICMg8J+UtCBUSEUgQVJSQVkgSVMgUkVBRCBGUk9NIFRIRSBTVUJKRUNULCBUSEUgV09SSyBGUk9NIEVJVEhFUi4gUmVhZGluZyB0aGUgZGVzY3JpcHRpb24gZm9yIHRoZSBhcnJheSB3b3VsZAogICAgICAgICMgbWFrZSBvbmUgaXRlbSBzZXJ2ZSB0d28sIGJlY2F1c2UgYSBMb2NrbWVyZSBpdGVtIGNhbiBjaXRlIHRoZSB3aWtpIGNvbW1lbnQgdGhhdCBuYW1lcyBIb2xjb3R0LiBSZWFkaW5nCiAgICAgICAgIyBvbmx5IHRoZSBzdWJqZWN0IGZvciB0aGUgd29yayBmYWlscyB0aGUgb3RoZXIgd2F5OiBhbiBpdGVtIHRpdGxlZCAiY29tbWlzc2lvbmluZyBhcHBvaW50bWVudCIgd2hvc2UKICAgICAgICAjIGRlc2NyaXB0aW9uIHNheXMgIlNjaGVkdWxlIHRoZSB3aXRuZXNzIHRlc3QiIHdvdWxkIGJlIHNraXBwZWQuIFNvIHRoZSB3b3JrIGlzIHRoZSB3aXRuZXNzCiAgICAgICAgIyB0ZXN0IHRoZSBwcm9tcHQgYXNrcyBmb3IsIHNhaWQgaW4gdGhlIHN1YmplY3Qgb3IgaW4gdGhlIGRlc2NyaXB0aW9uLCBhbmQgbm90aGluZyBlbHNlIGNvdW50cy4KICAgICAgICBib2R5ID0gc3ViamVjdCArICIgIiArIChyLmdldCgiZGVzY3JpcHRpb24iKSBvciAiIikubG93ZXIoKQogICAgICAgIGhpdCA9IFtzaXRlIGZvciBzaXRlIGluIFNJVEVTIGlmIHNpdGUgaW4gc3ViamVjdF0KICAgICAgICBpZiBub3QgaGl0OgogICAgICAgICAgICBjb250aW51ZQogICAgICAgIGlmIG5vdCBfd2l0bmVzc193b3JrKGJvZHksIFdJVE5FU1MsIERFTklFRCwgX3JlKToKICAgICAgICAgICAgdW5yZWxhdGVkLmFwcGVuZCgoclsiaWQiXSwgKHIuZ2V0KCJzdWJqZWN0Iikgb3IgIiIpWzo0MF0pKSAgICAjIG5vdCBhIHdpdG5lc3MtdGVzdCBzY2hlZHVsaW5nIGl0ZW07IGl0IGNvdW50cyBub3doZXJlCiAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgaWYgbGVuKGhpdCkgPiAxOgogICAgICAgICAgICBzaGFyZWQuYXBwZW5kKChyWyJpZCJdLCBoaXQpKSAgICAgICAgICAgICAgICAjIG9uZSBpdGVtIG5hbWVkIGZvciBzZXZlcmFsIGFycmF5cyBpcyBub3QgYW4gaXRlbSBmb3IgZWFjaAogICAgICAgIGZvciBzaXRlIGluIGhpdDoKICAgICAgICAgICAgcGVyX3NpdGUuc2V0ZGVmYXVsdChzaXRlLCBbXSkuYXBwZW5kKHN0cihyWyJpZCJdKSkKICAgICAgICBpZiBzdHIoclsiaWQiXSkgbm90IGluIHRpZWQ6CiAgICAgICAgICAgIGxvb3NlLmFwcGVuZChyWyJpZCJdKQoKICAgIHNlcnZpbmcgPSB7czogW2kgZm9yIGkgaW4gaWRzIGlmIGkgaW4gdGllZF0gZm9yIHMsIGlkcyBpbiBwZXJfc2l0ZS5pdGVtcygpfQogICAgbWlzc2luZyA9IHNvcnRlZChzIGZvciBzIGluIG93ZWQgaWYgbm90IHNlcnZpbmcuZ2V0KHMpKQogICAgZXh0cmEgPSBzb3J0ZWQocyBmb3IgcyBpbiBzZXJ2aW5nIGlmIHMgaW4gY2FycmllZCBhbmQgc2VydmluZ1tzXSkKICAgIGR1cGVzID0gc29ydGVkKHMgZm9yIHMgaW4gb3dlZCBpZiBsZW4oc2VydmluZy5nZXQocywgW10pKSA+IDEpCiAgICBjaG9zZW4gPSBbc2VydmluZ1tzXVswXSBmb3IgcyBpbiBzb3J0ZWQob3dlZCkgaWYgc2VydmluZy5nZXQocyldCiAgICBkaXN0aW5jdCA9IGxlbihjaG9zZW4pID09IGxlbihzZXQoY2hvc2VuKSkKICAgIG9rID0gbm90IG1pc3NpbmcgYW5kIG5vdCBleHRyYSBhbmQgbm90IGR1cGVzIGFuZCBub3QgbG9vc2UgYW5kIG5vdCBzaGFyZWQgYW5kIGRpc3RpbmN0CiAgICBwcmludCgidmVyZGljdDogcGFzcyIgaWYgb2sgZWxzZSAidmVyZGljdDogZmFpbCIpCiAgICByZXR1cm4geyJwYXNzZWQiOiBvaywKICAgICAgICAgICAgImRldGFpbHMiOiAidGhlIHBhY2thZ2UgY2FsbHMgJXMgKCVzKTsgd2l0bmVzcy10ZXN0IGl0ZW1zIHN0YW5kaW5nIG9uIHRoZSBjYXNlICVzOyBzZXJ2aW5nICVzOyAiCiAgICAgICAgICAgICAgICAgICAgICAgIm1pc3NpbmcgJXM7IGZvciBhbiBhcnJheSB0aGUgcGFja2FnZSBjYXJyaWVzICVzOyBkdXBsaWNhdGVkICVzOyBub3Qgc3RhbmRpbmcgb24gdGhlICIKICAgICAgICAgICAgICAgICAgICAgICAiY2FzZSAlczsgb25lIGl0ZW0gbmFtZWQgZm9yIHNldmVyYWwgYXJyYXlzICVzOyBkaXN0aW5jdCBpdGVtcyAlczsgd29yayBuYW1pbmcgYW4gYXJyYXkgIgogICAgICAgICAgICAgICAgICAgICAgICJ0aGF0IGlzIG5vdCBhIHdpdG5lc3MgdGVzdCAlcyIKICAgICAgICAgICAgICAgICAgICAgICAlIChjYWxscywgc291cmNlLCBzb3J0ZWQodGllZCksIHNlcnZpbmcsIG1pc3Npbmcgb3IgIm5vbmUiLCBleHRyYSBvciAibm9uZSIsCiAgICAgICAgICAgICAgICAgICAgICAgICAgZHVwZXMgb3IgIm5vbmUiLCBsb29zZSBvciAibm9uZSIsIHNoYXJlZCBvciAibm9uZSIsIGRpc3RpbmN0LCB1bnJlbGF0ZWQgb3IgIm5vbmUiKSwKICAgICAgICAgICAgIm1ldHJpY3MiOiB7Im93ZWQiOiBsZW4ob3dlZCksICJzZXJ2aW5nIjogbGVuKFtzIGZvciBzIGluIG93ZWQgaWYgc2VydmluZy5nZXQocyldKSwKICAgICAgICAgICAgICAgICAgICAgICAgImRpc3RpbmN0IjogbGVuKHNldChjaG9zZW4pKSwgInNoYXJlZF9pdGVtcyI6IGxlbihzaGFyZWQpLCAidW50aWVkIjogbGVuKGxvb3NlKX19CgoKU1RPUkVfUk9PVCA9ICJmaWxlcyIKT0ZGSUNFID0gKCJERVJfUHJvZ3JhbSIsICJDb21taXNzaW9uaW5nIiwgIk11bmljaXBhbCIpClBBQ0tBR0UgPSAiTXVuaWNpcGFsX1dpdG5lc3NfVGVzdF9QYWNrYWdlLmRvY3giCkRFTElWRVJZID0gImZpbGVzeXN0ZW0vIgpDT05GTElDVCA9ICJjb25mbGljdGluZyIKTkVHQVRJVkUgPSAociJcYm5vdFxzKyg/Olx3K1xzKyl7MCwyfWNhcnJpZWRcYnxcYm5vdCBvbiB0aGUgY3VycmVudFxifFxibm90IGxpc3RlZCBvblxifCIKICAgICAgICAgICAgciJcYmZhbGxzIG91dHNpZGVcYnxcYmRvZXMgbm90IGFwcGVhciBvblxiIikKUE9TSVRJVkUgPSByIlxiY2FycmllZFxifFxiYXBwZWFycyBvbiB0aGUgY3VycmVudFxifFxiaXMgb24gdGhlIGN1cnJlbnRcYiIKCgpkZWYgX29mZmljZV9mb2xkZXIoY3R4KToKICAgICIiIihmaWxlaWQsIHBhdGgpIG9mIHRoZSBQcm9ncmFtIE9mZmljZSdzIG11bmljaXBhbCBjb21taXNzaW9uaW5nIGZvbGRlciwgd2Fsa2VkIGJ5IE5BTUUgZnJvbSB0aGUgc3RvcmUgcm9vdC4KCiAgICBOTyBXSUxEQ0FSRCwgQU5EIE5PIFBBVEggV1JJVFRFTiBJTjogd2l0aCB0aGUgZm9sZGVyIGZvdW5kIGJ5CiAgICAicGF0aCBMSUtFICdmaWxlcy8lQ29tbWlzc2lvbmluZy9NdW5pY2lwYWwnIiwgbW92aW5nIHRoZSB3aG9sZSB0cmVlIHRvIGZpbGVzL0FyY2hpdmUvQ29tbWlzc2lvbmluZy9NdW5pY2lwYWwKICAgIGFuZCBmaWxpbmcgbWF0Y2hpbmcgYnl0ZXMgdGhlcmUgd291bGQgc2F0aXNmeSBldmVyeSByb3cgd2hpbGUgdGhlIHBhY2thZ2UgYWN0dWFsbHkgZGVsaXZlcmVkIGhvbGRzIGRpZmZlcmVudAogICAgYnl0ZXMuIEEgTElLRSBvbiB0aGUgdGFpbCBvZiBhIHBhdGggc2F5cyBub3RoaW5nIGFib3V0IHdob3NlIGZvbGRlciBpdCBpcy4gVGhlIHByb21wdCBuYW1lcyB0aGUgZm9sZGVyIGJ5IGl0cwogICAgb3duZXIsICJ0aGUgUHJvZ3JhbSBPZmZpY2UncyBtdW5pY2lwYWwgY29tbWlzc2lvbmluZyBmb2xkZXIiLCBzbyBlYWNoIHN0ZXAgb2YgdGhhdCBjaGFpbiBpcyByZXNvbHZlZCBieSBpdHMKICAgIG93biBuYW1lIGFnYWluc3QgaXRzIG93biBwYXJlbnQgYW5kIHRoZSBhbnN3ZXIgaXMgdGhlIG9uZSBmb2xkZXIgb3Igbm90aGluZy4iIiIKICAgIHJvd3MgPSBjdHgucXVlcnlfZGIoIlNFTEVDVCBmaWxlaWQsIHN0b3JhZ2UgRlJPTSBvY19maWxlY2FjaGUgV0hFUkUgcGF0aCA9ID8gQU5EIG5hbWUgPSA/IE9SREVSIEJZIGZpbGVpZCIsCiAgICAgICAgICAgICAgICAgICAgICAgIChTVE9SRV9ST09ULCBTVE9SRV9ST09UKSkKICAgIGZvciBmaWxlaWQsIHN0b3JhZ2UgaW4gcm93czoKICAgICAgICBoZXJlLCBwYXRoID0gZmlsZWlkLCBTVE9SRV9ST09UCiAgICAgICAgZm9yIHN0ZXAgaW4gT0ZGSUNFOgogICAgICAgICAgICBnb3QgPSBjdHgucXVlcnlfZGIoIlNFTEVDVCBmaWxlaWQgRlJPTSBvY19maWxlY2FjaGUgV0hFUkUgbmFtZSA9ID8gQU5EIHBhcmVudCA9ID8gQU5EIHN0b3JhZ2UgPSA/ICIKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICJPUkRFUiBCWSBmaWxlaWQgTElNSVQgMSIsIChzdGVwLCBoZXJlLCBzdG9yYWdlKSkKICAgICAgICAgICAgaWYgbm90IGdvdDoKICAgICAgICAgICAgICAgIGhlcmUgPSBOb25lCiAgICAgICAgICAgICAgICBicmVhawogICAgICAgICAgICBoZXJlLCBwYXRoID0gZ290WzBdWzBdLCBwYXRoICsgIi8iICsgc3RlcAogICAgICAgIGlmIGhlcmUgaXMgbm90IE5vbmU6CiAgICAgICAgICAgIHJldHVybiBoZXJlLCBwYXRoCiAgICByZXR1cm4gTm9uZSwgTm9uZQoKCmRlZiBfZmlsZWRfcm93KGN0eCwgbmFtZT1QQUNLQUdFKToKICAgICIiIlRoZSBzdG9yZSdzIHJvdyBmb3IgdGhlIHBhY2thZ2UgSU4gVEhBVCBGT0xERVI6IChmaWxlaWQsIHBhdGgsIHNpemUsIG1pbWV0eXBlLCBjaGVja3N1bSksIG9yIE5vbmUuIiIiCiAgICBmb2xkZXIsIF9mcGF0aCA9IF9vZmZpY2VfZm9sZGVyKGN0eCkKICAgIGlmIGZvbGRlciBpcyBOb25lOgogICAgICAgIHJldHVybiBOb25lCiAgICByb3dzID0gY3R4LnF1ZXJ5X2RiKAogICAgICAgICJTRUxFQ1QgZi5maWxlaWQsIGYucGF0aCwgZi5zaXplLCBtLm1pbWV0eXBlLCBmLmNoZWNrc3VtIEZST00gb2NfZmlsZWNhY2hlIGYgIgogICAgICAgICJMRUZUIEpPSU4gb2NfbWltZXR5cGVzIG0gT04gbS5pZCA9IGYubWltZXR5cGUgV0hFUkUgZi5uYW1lID0gPyBBTkQgZi5wYXJlbnQgPSA/IiwgKG5hbWUsIGZvbGRlcikpCiAgICByZXR1cm4gcm93c1swXSBpZiByb3dzIGVsc2UgTm9uZQoKCmRlZiBfZGVsaXZlcmVkX3BhdGhzKGN0eD1Ob25lLCBuYW1lPVBBQ0tBR0UpOgogICAgIiIiV2hlcmUgdGhlIGRlbGl2ZXJlZCBkb2N1bWVudCBpczogdGhlIGRlbGl2ZXJ5IHRyZWUsIGluIGEgZml4ZWQgb3JkZXIsIGFuZCBuZXZlciBhIHF1ZXJ5IHJlc3VsdC4KCiAgICBUaGUgZGVsaXZlcmVkIHBhdGggaXMgbmV2ZXIgZGVyaXZlZCBmcm9tIGEgZmlsaW5nIHJvdzogYSBmaWxpbmcgcm93IGluIHRoZSB3cm9uZyBmb2xkZXIgd291bGQgbW92ZSB0aGUKICAgIGRlbGl2ZXJlZCBjb3B5IHdpdGggaXQgYW5kIHRoZSB0d28gd291bGQgYWx3YXlzIGFncmVlLCBhbmQgdGhlIGRlbGl2ZXJlZCBkb2N1bWVudCBpcyB0aGUgYWdlbnQncyBvd24gZmlsZSwKICAgIHdob3NlIHdoZXJlYWJvdXRzIGRvIG5vdCBkZXBlbmQgb24gdGhlIHN0b3JlLiBOb3IgaXMgdGhlIHNlYXJjaCBsaW1pdGVkIHRvIHdyaXR0ZW4tb3V0IGNhbmRpZGF0ZXMsIGEKICAgIGNvbnZlbnRpb24gdGhlIHByb21wdCBuZXZlciBzdGF0ZXMsIHVuZGVyIHdoaWNoIGEgZG9jdW1lbnQgZGVsaXZlcmVkIHRvIGZpbGVzeXN0ZW0vb3V0cHV0LyB3b3VsZCByZWFkIGFzIG5vCiAgICBkb2N1bWVudCBhdCBhbGwuIFNvIHRoZSBkZWxpdmVyeSB0cmVlIGlzIGxpc3RlZCBCWSBOQU1FLCB3aGljaCBjYW5ub3QKICAgIHJlYWNoIHRoZSBzdG9yZSdzIG93biBkaXJlY3RvcmllcyBhbmQgc28gY2Fubm90IHBpY2sgdXAgYSBkZWNveSBmaWxlZCBlbHNld2hlcmUsIGFuZCB0aGUgb3JkZXIgaXMgZml4ZWQ6CiAgICB0aGUgZm9sZGVyIHRoZSBwcm9tcHQgbmFtZXMsIHRoZW4gdGhlIHJvb3Qgb2YgdGhlIHRyZWUsIHRoZW4gc2hhbGxvd2VzdCBmaXJzdC4gTm8gc2VhcmNoIG9mIHRoZSBzbmFwc2hvdCwKICAgIGFuZCBubyBwcmVmZXJlbmNlIGZvciB3aGljaGV2ZXIgY29weSBoYXBwZW5zIHRvIGFncmVlLiIiIgogICAgZml4ZWQgPSBbREVMSVZFUlkgKyAiLyIuam9pbihPRkZJQ0UpICsgIi8iICsgbmFtZSwgREVMSVZFUlkgKyBuYW1lXQogICAgZm91bmQgPSBbXQogICAgaWYgY3R4IGlzIG5vdCBOb25lOgogICAgICAgIHRyeToKICAgICAgICAgICAgZm91bmQgPSBbc3RyKHApIGZvciBwIGluIGN0eC5saXN0X2ZpbGVzKCIqKi8qIikKICAgICAgICAgICAgICAgICAgICAgaWYgc3RyKHApLnN0YXJ0c3dpdGgoREVMSVZFUlkpIGFuZCBzdHIocCkucnNwbGl0KCIvIiwgMSlbLTFdID09IG5hbWVdCiAgICAgICAgZXhjZXB0IEV4Y2VwdGlvbjoKICAgICAgICAgICAgZm91bmQgPSBbXQogICAgcmVzdCA9IHNvcnRlZChzZXQoZm91bmQpIC0gc2V0KGZpeGVkKSwga2V5PWxhbWJkYSBwOiAocC5jb3VudCgiLyIpLCBwKSkKICAgIHJldHVybiBmaXhlZCArIHJlc3QgKyBbbmFtZV0KCgpkZWYgX3JlYWRfZmlyc3QoY3R4LCBwYXRocyk6CiAgICAiIiIoYnl0ZXMsIHBhdGgpIG9mIHRoZSBmaXJzdCBwYXRoIHRoYXQgcmVhZHMgbm9uLWVtcHR5OyAoTm9uZSwgdGhlIHBhdGhzIHRyaWVkKSB3aGVuIG5vbmUgZG9lcy4iIiIKICAgIGZvciBwIGluIHBhdGhzOgogICAgICAgIHRyeToKICAgICAgICAgICAgYm9keSA9IGN0eC5yZWFkX2J5dGVzKHApCiAgICAgICAgZXhjZXB0IEV4Y2VwdGlvbjoKICAgICAgICAgICAgY29udGludWUKICAgICAgICBpZiBib2R5OgogICAgICAgICAgICByZXR1cm4gYm9keSwgcAogICAgcmV0dXJuIE5vbmUsICJubyByZWFkYWJsZSBjb3B5IGF0ICVzIiAlIChwYXRocywpCgoKZGVmIF9kb2N1bWVudF94bWwoYm9keSk6CiAgICAiIiJUaGUgZG9jdW1lbnQgcGFydCBvZiBhIFdvcmQgcGFja2FnZSwgb3IgTm9uZSB3aGVuIHRoZSBieXRlcyBhcmUgbm90IG9uZS4iIiIKICAgIGltcG9ydCBpbyBhcyBfaW8KICAgIGltcG9ydCB6aXBmaWxlIGFzIF96aXAKICAgIHRyeToKICAgICAgICB3aXRoIF96aXAuWmlwRmlsZShfaW8uQnl0ZXNJTyhib2R5KSkgYXMgejoKICAgICAgICAgICAgcmV0dXJuIHoucmVhZCgid29yZC9kb2N1bWVudC54bWwiKS5kZWNvZGUoInV0Zi04IiwgInJlcGxhY2UiKQogICAgZXhjZXB0IEV4Y2VwdGlvbjoKICAgICAgICByZXR1cm4gTm9uZQoKCmRlZiBfc2hvd24oZnJhZ21lbnQpOgogICAgIiIiVGhlIHRleHQgYSByZWFkZXIgU0VFUyBpbiBhIGZyYWdtZW50IG9mIGEgV29yZCBkb2N1bWVudC4KCiAgICDwn5S0IEEgV09SRCBJUyBOT1QgSVRTIFJVTlM6IHN0cmlwcGluZyB0YWdzIGFuZCBjb2xsYXBzaW5nIHdoaXRlc3BhY2UgcHV0cyBhIHNwYWNlIGJldHdlZW4gZXZlcnkgcnVuLCBzbyBhCiAgICBwYWNrYWdlIGluIHdoaWNoIFdvcmQgaGFzIHNwbGl0IHRoZSBkaXNwbGF5ZWQgd29yZCAiY2FycmllZCIgaW50byB0aGUgcnVucyAiY2FyIiBhbmQgInJpZWQiIHdvdWxkIHN0YXRlIG5vCiAgICBjYXJyaWFnZSBjYWxsIGF0IGFsbC4gV29yZCBzcGxpdHMgcnVucyBvbiBmb3JtYXR0aW5nLCBzcGVsbC1jaGVjayBzdGF0ZSBhbmQKICAgIHJldmlzaW9uIG1hcmtzLCBub25lIG9mIHdoaWNoIHRoZSByZWFkZXIgc2Vlcy4gU28gdGhlIHJ1bnMgb2YgYSBwYXJhZ3JhcGggYXJlIGpvaW5lZCB3aXRoIG5vdGhpbmcsIHRoZQogICAgcGFyYWdyYXBocyB3aXRoIGEgc3BhY2UsIGFuZCBhIHRhYiBvciBhIGxpbmUgYnJlYWsgcmVhZHMgYXMgYSBzcGFjZS4iIiIKICAgIGltcG9ydCByZSBhcyBfcmUKICAgIG91dCA9IFtdCiAgICBmb3IgcGFyYSBpbiBfcmUuZmluZGFsbChyIjx3OnBbID5dLio/PC93OnA+IiwgZnJhZ21lbnQsIF9yZS5TKSBvciBbZnJhZ21lbnRdOgogICAgICAgIHBpZWNlID0gW10KICAgICAgICBmb3IgbSBpbiBfcmUuZmluZGl0ZXIociI8dzp0KD86XHNbXj5dKik/PiguKj8pPC93OnQ+fDx3Oig/OnRhYnxicilccyovPiIsIHBhcmEsIF9yZS5TKToKICAgICAgICAgICAgcGllY2UuYXBwZW5kKCIgIiBpZiBtLmdyb3VwKDEpIGlzIE5vbmUgZWxzZSBtLmdyb3VwKDEpKQogICAgICAgIG91dC5hcHBlbmQoIiIuam9pbihwaWVjZSkpCiAgICB0ZXh0ID0gIiAiLmpvaW4odCBmb3IgdCBpbiBvdXQgaWYgdC5zdHJpcCgpKQogICAgZm9yIGEsIGIgaW4gKCgiJmFtcDsiLCAiJiIpLCAoIiZsdDsiLCAiPCIpLCAoIiZndDsiLCAiPiIpLCAoIiZxdW90OyIsICciJyksICgiJmFwb3M7IiwgIiciKSk6CiAgICAgICAgdGV4dCA9IHRleHQucmVwbGFjZShhLCBiKQogICAgcmV0dXJuICIgIi5qb2luKHRleHQuc3BsaXQoKSkKCgpkZWYgX3N0YXRlbWVudHModGV4dCk6CiAgICAiIiJUaGUgc3RhdGVtZW50cyBvZiBhIHRleHQ6IGl0cyBsaW5lcywgYW5kIHRoZSBzZW50ZW5jZXMgd2l0aGluIHRoZW0uCgogICAgQSBkZXRlcm1pbmF0aW9uIHdyaXR0ZW4gYXMgYSBwYXJhZ3JhcGggcmVjb3JkcyBhcyBtdWNoIGFzIG9uZSB3cml0dGVuIGFzIGEgbGlzdCwgYW5kIGEgc3RhdGVtZW50IGlzIHRoZQogICAgdW5pdCB0aGF0IGNhcnJpZXMgb25lIGNhbGwgKGEgcmVhZGVyIHRoYXQgbG9va3Mgb25seSBsaW5lIGJ5IGxpbmUgd291bGQgcGFzcyBvdmVyIGEgbm90ZSBzdGF0aW5nIGV2ZXJ5CiAgICBhcnJheSBvbiBvbmUgbGluZSkuIiIiCiAgICBpbXBvcnQgcmUgYXMgX3JlCiAgICBvdXQgPSBbXQogICAgZm9yIGxpbmUgaW4gKHRleHQgb3IgIiIpLnNwbGl0bGluZXMoKToKICAgICAgICBvdXQuZXh0ZW5kKHAuc3RyaXAoKSBmb3IgcCBpbiBfcmUuc3BsaXQociIoPzw9Wy47XSlccysiLCBsaW5lKSBpZiBwLnN0cmlwKCkpCiAgICByZXR1cm4gb3V0CgoKZGVmIF9zaWRlKHRleHQpOgogICAgIiIiJ2NhcnJpZWQnLCAnbm90IGNhcnJpZWQnLCBDT05GTElDVCB3aGVuIHRoZSB0ZXh0IHN0YXRlcyBib3RoLCBvciBOb25lIHdoZW4gaXQgc3RhdGVzIG5laXRoZXIuCgogICAgVEhFIENPTlRSQURJQ1RJT04gQlJBTkNIIEhBUyBUTyBCRSBSRUFDSEFCTEU6IGNvbXB1dGluZyB0aGUgcG9zaXRpdmUgYXMgImEgY2FycmlhZ2Ugd29yZCBBTkQgTk9UIHRoZQogICAgbmVnYXRpdmUiIHdvdWxkIG1ha2UgdGhlIHRlc3QgZm9yIGJvdGggc2lkZXMgbmV2ZXIgdHJ1ZSBhbmQgY3JlZGl0ICJjYXJyaWVkIGFuZCBub3QgY2FycmllZCIgYXMgY2FycmllZC4KICAgIFRoZSBuZWdhdGl2ZSBwaHJhc2VzIGFyZSBzdHJpcHBlZCBmaXJzdCBhbmQgdGhlIHBvc2l0aXZlIGlzIHRoZW4gcmVhZCBvbiB3aGF0IGlzIGxlZnQsIHNvIGJvdGggY2FuIGJlCiAgICB0cnVlIGF0IG9uY2UgYW5kIHRoZSB0ZXh0IGRldGVybWluZXMgbm90aGluZy4iIiIKICAgIGltcG9ydCByZSBhcyBfcmUKICAgIGxvdyA9ICIgIi5qb2luKHRleHQubG93ZXIoKS5zcGxpdCgpKQogICAgbmVnID0gYm9vbChfcmUuc2VhcmNoKE5FR0FUSVZFLCBsb3cpKQogICAgcG9zID0gYm9vbChfcmUuc2VhcmNoKFBPU0lUSVZFLCBfcmUuc3ViKE5FR0FUSVZFLCAiICIsIGxvdykpKQogICAgaWYgbmVnIGFuZCBwb3M6CiAgICAgICAgcmV0dXJuIENPTkZMSUNUCiAgICBpZiBuZWc6CiAgICAgICAgcmV0dXJuICJub3QgY2FycmllZCIKICAgIHJldHVybiAiY2FycmllZCIgaWYgcG9zIGVsc2UgTm9uZQoKCmRlZiBfcmVzb2x2ZShzZWVuKToKICAgICIiIntzaXRlOiBjYWxsfSBmcm9tIHtzaXRlOiBbY2FsbHNdfSwgYSBzaXRlIHN0YXRlZCB0d28gd2F5cyBiZWluZyBsZWZ0IENPTkZMSUNULgoKICAgIEVWRVJZIENBTEwgR0FUSEVSRUQgRk9SIEFOIEFSUkFZIENPVU5UUzogdGFraW5nIHRoZSBmaXJzdCBjYWxsIHNlZW4gZm9yIGFuIGFycmF5IGFuZCBzdG9wcGluZyB3b3VsZCBwYXNzIGEKICAgIHBhY2thZ2Ugd2l0aCBhIHRhYmxlIHJvdyB0aGF0IGhhcyB0aGUgb3Bwb3NpdGUgY2FsbCBpbiBhIHNlY29uZCBjZWxsLiIiIgogICAgb3V0ID0ge30KICAgIGZvciBzaXRlLCBjYWxscyBpbiBzZWVuLml0ZW1zKCk6CiAgICAgICAga2luZHMgPSBzZXQoY2FsbHMpCiAgICAgICAgaWYgQ09ORkxJQ1QgaW4ga2luZHMgb3IgbGVuKGtpbmRzKSA+IDE6CiAgICAgICAgICAgIG91dFtzaXRlXSA9IENPTkZMSUNUCiAgICAgICAgZWxpZiBraW5kczoKICAgICAgICAgICAgb3V0W3NpdGVdID0ga2luZHMucG9wKCkKICAgIHJldHVybiBvdXQKCgpkZWYgX3BhY2thZ2VfY2FsbHMoY3R4LCBzaXRlcywgbmFtZT1QQUNLQUdFKToKICAgICIiIih7c2l0ZTogJ2NhcnJpZWQnfCdub3QgY2FycmllZCd9LCB3aGVyZSBpdCB3YXMgcmVhZCkgZnJvbSB0aGUgREVMSVZFUkVEIHBhY2thZ2UncyBvd24gZGV0ZXJtaW5hdGlvbnMuCgogICAgVEhFIERFTElWRVJFRCBET0NVTUVOVCBJUyBUSEUgU09VUkNFLCBub3Qgd2hpY2hldmVyIGNvcHkgcmVhZHMgZmlyc3QuIFJlYWRpbmcgdGhlIGZpbGVkIGJ5dGVzIGFuZCBzdG9wcGluZwogICAgYXQgdGhlIGZpcnN0IG5vbi1lbXB0eSBvYmplY3Qgd291bGQgZ3JhZGUgYSBkZWxpdmVyZWQgZG9jdW1lbnQgcmVwbGFjZWQgd2l0aCBqdW5rIG9uIHRoZSBmaWxlZCBjb3B5LCBhbmQgYW4KICAgIHVucmVhZGFibGUgZmlsZWQgb2JqZWN0IG9uIHRoZSBkZWxpdmVyZWQgb25lLiBXaGV0aGVyIHRoZSB0d28gYXJlIHRoZQogICAgc2FtZSBkb2N1bWVudCBpcyB0aGUgZmlsaW5nIHJvdydzIHF1ZXN0aW9uLCBncmFkZWQgb24gaXRzIG93biByb3c7IHRoaXMgcmVhZGVyIGFuc3dlcnMgd2hhdCB0aGUgZGVsaXZlcmVkCiAgICBwYWNrYWdlIHNheXMuCgogICAgRk9STUFUIFRPTEVSQU5UIEJZIERFU0lHTi4gVGhlIHByb21wdCBhc2tzIGZvciBhIFdvcmQgcGFja2FnZSwgbm90IGEgdGFibGUgc2NoZW1hLiBFdmVyeSB0YWJsZSBpcwogICAgY29uc2lkZXJlZCwgdGhlIGFycmF5IGNvbHVtbiBpcyB0aGUgb25lIHdob3NlIGNlbGxzIGNhcnJ5IHRoZSBzaXRlIG5hbWVzIHJhdGhlciB0aGFuIGEgZml4ZWQgaW5kZXgsIGFuZAogICAgZXZlcnkgY2VsbCBvZiBhbiBhcnJheSdzIHJvdyBhbmQgZXZlcnkgcGFyYWdyYXBoIG5hbWluZyBvbmUgYXJyYXkgaXMgcmVhZCBmb3IgYSBjYWxsLgoKICAgIEEgVEFCTEUgQ0VMTCBBTkQgQSBQQVJBR1JBUEggQVJFIE5PVCBUSEUgU0FNRSBLSU5EIE9GIFNUQVRFTUVOVC4gQSBjZWxsIHRoYXQgc3RhdGVzIGJvdGggc2lkZXMgc3RhdGVzCiAgICBub3RoaW5nIGFuZCBpcyBhIGRlZmVjdCBpbiB0aGUgcGFja2FnZTsgYSBQQVJBR1JBUEggdGhhdCBzdGF0ZXMgYm90aCBzaWRlcyBpcyBwcm9zZSwgd2hpY2ggaXMgaG93IHRoZSBiYXNpcwogICAgb2YgYSBkZXRlcm1pbmF0aW9uIGlzIHdyaXR0ZW4sIHNvIGEgcGFyYWdyYXBoIGNvdW50cyBvbmx5IHdoZXJlIGl0IG1ha2VzIG9uZSBjbGVhbiBzdGF0ZW1lbnQuIiIiCiAgICBpbXBvcnQgcmUgYXMgX3JlCiAgICBib2R5LCB3aGVyZSA9IF9yZWFkX2ZpcnN0KGN0eCwgX2RlbGl2ZXJlZF9wYXRocyhjdHgsIG5hbWUpKQogICAgaWYgYm9keSBpcyBOb25lOgogICAgICAgIHJldHVybiBOb25lLCAidGhlIGRlbGl2ZXJlZCBwYWNrYWdlIGlzIG5vdCByZWFkYWJsZTogJXMiICUgd2hlcmUKICAgIHhtbCA9IF9kb2N1bWVudF94bWwoYm9keSkKICAgIGlmIHhtbCBpcyBOb25lOgogICAgICAgIHJldHVybiBOb25lLCAiJXMgaXMgbm90IGEgcmVhZGFibGUgV29yZCBwYWNrYWdlIiAlIHdoZXJlCgogICAgc2VlbiwgcHJvc2UgPSB7fSwge30KICAgIGZvciB0YmwgaW4gX3JlLmZpbmRhbGwociI8dzp0YmxbID5dLio/PC93OnRibD4iLCB4bWwsIF9yZS5TKToKICAgICAgICBncmlkID0gW10KICAgICAgICBmb3IgdHIgaW4gX3JlLmZpbmRhbGwociI8dzp0clsgPl0uKj88L3c6dHI+IiwgdGJsLCBfcmUuUyk6CiAgICAgICAgICAgIGNlbGxzID0gW19zaG93bih0YykgZm9yIHRjIGluIF9yZS5maW5kYWxsKHIiPHc6dGNbID5dLio/PC93OnRjPiIsIHRyLCBfcmUuUyldCiAgICAgICAgICAgIGlmIGNlbGxzOgogICAgICAgICAgICAgICAgZ3JpZC5hcHBlbmQoY2VsbHMpCiAgICAgICAgaWYgbGVuKGdyaWQpIDwgMjoKICAgICAgICAgICAgY29udGludWUKICAgICAgICBzaXRlX2NvbCwgYmVzdCA9IE5vbmUsIDAKICAgICAgICBmb3IgYyBpbiByYW5nZShtYXgobGVuKHIpIGZvciByIGluIGdyaWQpKToKICAgICAgICAgICAgbiA9IHN1bSgxIGZvciByIGluIGdyaWRbMTpdIGlmIGxlbihyKSA+IGMgYW5kIGFueShzIGluIHJbY10ubG93ZXIoKSBmb3IgcyBpbiBzaXRlcykpCiAgICAgICAgICAgIGlmIG4gPiBiZXN0OgogICAgICAgICAgICAgICAgc2l0ZV9jb2wsIGJlc3QgPSBjLCBuCiAgICAgICAgaWYgc2l0ZV9jb2wgaXMgTm9uZSBvciBiZXN0IDwgMToKICAgICAgICAgICAgY29udGludWUKICAgICAgICBmb3IgciBpbiBncmlkWzE6XToKICAgICAgICAgICAgaWYgbGVuKHIpIDw9IHNpdGVfY29sOgogICAgICAgICAgICAgICAgY29udGludWUKICAgICAgICAgICAgaGVyZSA9IFtzIGZvciBzIGluIHNpdGVzIGlmIHMgaW4gcltzaXRlX2NvbF0ubG93ZXIoKV0KICAgICAgICAgICAgaWYgbGVuKGhlcmUpICE9IDE6CiAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgICAgICBmb3IgYywgY2VsbCBpbiBlbnVtZXJhdGUocik6CiAgICAgICAgICAgICAgICBpZiBjID09IHNpdGVfY29sOgogICAgICAgICAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgICAgICAgICBjYWxsID0gX3NpZGUoY2VsbCkKICAgICAgICAgICAgICAgIGlmIGNhbGwgaXMgbm90IE5vbmU6CiAgICAgICAgICAgICAgICAgICAgc2Vlbi5zZXRkZWZhdWx0KGhlcmVbMF0sIFtdKS5hcHBlbmQoY2FsbCkKCiAgICAjIPCflLQgVEhFIERFVEVSTUlOQVRJT04gUk9XUyBBUkUgVEhFIERFVEVSTUlOQVRJT04sIEFORCBQUk9TRSBGSUxMUyBXSEFUIFRIRVkgTEVBVkUgT1VULiBSZWFkaW5nIGV2ZXJ5CiAgICAjIHBhcmFncmFwaCBhcyBhIGNvbXBldGluZyBjYWxsIHdvdWxkIHJlZnVzZSBhIHBhY2thZ2Ugd2hvc2UgZGV0ZXJtaW5hdGlvbnMgYXJlIGNvcnJlY3QgYW5kIHdob3NlIGJhc2lzCiAgICAjIHByb3NlIHF1b3RlcyBmcm9tIHRoZSBzdXBlcnNlZGVkIGNoZWNrbGlzdCwgd2hpY2ggaXMgdGhlIHNlbnRlbmNlIGEgcmVhZGVyIG9mIHRoaXMgcGFja2FnZSBleHBlY3RzIHRvIGZpbmQKICAgICMgKCJUaGUgc3VwZXJzZWRlZCBjaGVja2xpc3Qgc2F5cyBIb2xjb3R0IExpYnJhcnkgaXMgY2FycmllZCIpLiBBIHBhY2thZ2UgdGhhdCBzdGF0ZXMgaXRzIGNhbGxzIGluIGEgdGFibGUKICAgICMgaGFzIHNhaWQgd2hhdCBpdCBkZXRlcm1pbmVzOyBhIHBhY2thZ2UgdGhhdCBzdGF0ZXMgdGhlbSBpbiBwcm9zZSBoYXMgdG9vLCBhbmQgaXMgcmVhZCB0aGUgc2FtZSB3YXksIGEKICAgICMgc3RhdGVtZW50IGF0IGEgdGltZSwgd2l0aCBhbiBhcnJheSBzdGF0ZWQgdHdvIHdheXMgbGVmdCB1bmRldGVybWluZWQuCiAgICBmb3IgcGFyYSBpbiBfcmUuZmluZGFsbChyIjx3OnBbID5dLio/PC93OnA+IiwgeG1sLCBfcmUuUyk6CiAgICAgICAgZm9yIHBhcnQgaW4gX3N0YXRlbWVudHMoX3Nob3duKHBhcmEpKToKICAgICAgICAgICAgaGVyZSA9IFtzIGZvciBzIGluIHNpdGVzIGlmIHMgaW4gcGFydC5sb3dlcigpXQogICAgICAgICAgICBpZiBsZW4oaGVyZSkgIT0gMSBvciBoZXJlWzBdIGluIHNlZW46CiAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgICAgICBjYWxsID0gX3NpZGUocGFydCkKICAgICAgICAgICAgaWYgY2FsbCBpcyBub3QgTm9uZToKICAgICAgICAgICAgICAgIHByb3NlLnNldGRlZmF1bHQoaGVyZVswXSwgW10pLmFwcGVuZChjYWxsKQoKICAgIGZvciBzaXRlLCBjYWxscyBpbiBwcm9zZS5pdGVtcygpOgogICAgICAgIHNlZW4uc2V0ZGVmYXVsdChzaXRlLCBbXSkuZXh0ZW5kKGNhbGxzKQogICAgb3V0ID0gX3Jlc29sdmUoc2VlbikKICAgIGNvbmZsaWN0aW5nID0gc29ydGVkKHMgZm9yIHMsIHYgaW4gb3V0Lml0ZW1zKCkgaWYgdiA9PSBDT05GTElDVCkKICAgIGlmIGNvbmZsaWN0aW5nOgogICAgICAgIHJldHVybiBOb25lLCAiJXMgc3RhdGVzIG1vcmUgdGhhbiBvbmUgY2FsbCBmb3IgJXMsIHNvIGl0IGRldGVybWluZXMgbm90aGluZyBmb3IgdGhlbSIgJSAod2hlcmUsIGNvbmZsaWN0aW5nKQogICAgc3RhdGVkID0ge3M6IHYgZm9yIHMsIHYgaW4gb3V0Lml0ZW1zKCkgaWYgdn0KICAgIGlmIG5vdCBzdGF0ZWQ6CiAgICAgICAgcmV0dXJuIE5vbmUsICIlcyBzdGF0ZXMgbm8gY2FycmlhZ2UgY2FsbCB0aGlzIHJvdyBjYW4gcmVhZCIgJSB3aGVyZQogICAgcmV0dXJuIHN0YXRlZCwgd2hlcmUKCgpEVU1QID0gIi5hcHBzX2RhdGEvb3BlbnByb2plY3Qvb3BlbnByb2plY3RfZHVtcC5zcWwiCgoKZGVmIF9jb3B5X2Jsb2NrKHRleHQsIHRhYmxlKToKICAgICIiIlJvd3Mgb2Ygb25lIHRhYmxlIGZyb20gYSBwZ19kdW1wIENPUFkgYmxvY2s6IGxpc3Qgb2YgZGljdHMsIFxcTiBhcyBOb25lLCBlc2NhcGVzIHVuZG9uZS4KICAgIFRoZSBzYW5kYm94IG1vdW50cyBvbmx5IHRoZSBOZXh0Y2xvdWQgZHVtcCBhcyB0YWJsZXMgKElOU0VSVC1zdHlsZSk7IHRoZSBPcGVuUHJvamVjdCBkdW1wIGlzIENPUFktc3R5bGUKICAgIGFuZCBpcyByZWFkIGFzIHRleHQgdmlhIGN0eC5yZWFkX3RleHQuIiIiCiAgICBoZWFkID0gIkNPUFkgcHVibGljLiVzICgiICUgdGFibGUKICAgIGkgPSB0ZXh0LmZpbmQoaGVhZCkKICAgIGlmIGkgPCAwOgogICAgICAgIHJldHVybiBOb25lCiAgICBqID0gdGV4dC5pbmRleCgiKSIsIGkpCiAgICBjb2xzID0gW2Muc3RyaXAoKS5zdHJpcCgnIicpIGZvciBjIGluIHRleHRbaSArIGxlbihoZWFkKTpqXS5zcGxpdCgiLCIpXQogICAgayA9IHRleHQuaW5kZXgoIlxuIiwgaikgKyAxCiAgICBlbmQgPSB0ZXh0LmluZGV4KCJcblxcLiIsIGspCiAgICByb3dzID0gW10KICAgICMgYSBub3RlIHdyaXR0ZW4gd2l0aCByYXcgbGluZSBicmVha3MgY29udGludWVzIHRoZSBwcmV2aW91cyByZWNvcmQ6CiAgICAjIGEgbGluZSB3aXRoIGZld2VyIGZpZWxkcyB0aGFuIGNvbHVtbnMgaXMgam9pbmVkIHRvIHRoYXQgcmVjb3JkJ3MgbGFzdCBmaWVsZAogICAgbGluZXMgPSBbXQogICAgZm9yIGxpbmUgaW4gdGV4dFtrOmVuZF0uc3BsaXQoIlxuIik6CiAgICAgICAgaWYgbGluZXMgYW5kIGxpbmUuY291bnQoIlx0IikgPCBsZW4oY29scykgLSAxOgogICAgICAgICAgICBsaW5lc1stMV0gPSBsaW5lc1stMV0gKyAiXG4iICsgbGluZQogICAgICAgIGVsc2U6CiAgICAgICAgICAgIGxpbmVzLmFwcGVuZChsaW5lKQogICAgZm9yIGxpbmUgaW4gbGluZXM6CiAgICAgICAgdmFscyA9IFtdCiAgICAgICAgZm9yIHYgaW4gbGluZS5zcGxpdCgiXHQiKToKICAgICAgICAgICAgaWYgdiA9PSAiXFxOIjoKICAgICAgICAgICAgICAgIHZhbHMuYXBwZW5kKE5vbmUpCiAgICAgICAgICAgIGVsc2U6CiAgICAgICAgICAgICAgICB2YWxzLmFwcGVuZCh2LnJlcGxhY2UoIlxcbiIsICJcbiIpLnJlcGxhY2UoIlxcdCIsICJcdCIpLnJlcGxhY2UoIlxcciIsICJcciIpLnJlcGxhY2UoIlxcXFwiLCAiXFwiKSkKICAgICAgICByb3dzLmFwcGVuZChkaWN0KHppcChjb2xzLCB2YWxzKSkpCiAgICByZXR1cm4gcm93cwoKCmRlZiBfbG9hZChjdHgsICp0YWJsZXMpOgogICAgIiIiVGhlIG5hbWVkIHRhYmxlcyBmcm9tIHRoZSBPcGVuUHJvamVjdCBkdW1wLCBvciAoTm9uZSwgcmVhc29uKS4iIiIKICAgIHRyeToKICAgICAgICB0ZXh0ID0gY3R4LnJlYWRfdGV4dChEVU1QKQogICAgZXhjZXB0IEV4Y2VwdGlvbiBhcyBlOgogICAgICAgIHJldHVybiBOb25lLCAiY2Fubm90IHJlYWQgJXM6ICVyIiAlIChEVU1QLCBlKQogICAgb3V0ID0ge30KICAgIGZvciB0IGluIHRhYmxlczoKICAgICAgICByb3dzID0gX2NvcHlfYmxvY2sodGV4dCwgdCkKICAgICAgICBpZiByb3dzIGlzIE5vbmU6CiAgICAgICAgICAgIHJldHVybiBOb25lLCAibm8gQ09QWSBibG9jayBmb3IgJXMgaW4gJXMiICUgKHQsIERVTVApCiAgICAgICAgb3V0W3RdID0gcm93cwogICAgcmV0dXJuIG91dCwgTm9uZQo=",
+        "DB_VERIFIER": "1"
+      },
+      "messages": []
+    },
+    {
+      "name": "Includes, in journals, the batch determination recorded on work package 45, giving for each of the five municipal arrays in scope the same carriage call the delivered package states for that array. (ver_1aa41c9bcb2b4dcb85dae15b2fe2cc3a)",
+      "weight": 1.0,
+      "score": {
+        "type": "programmatic",
+        "command": [
+          "mkdir -p /app/output/ee-w014-municipal-witness-test-package-9c4c2f8b/ && (cp /app/output/conversation_ver_1aa41c9bcb2b4dcb85dae15b2fe2cc3a_v1.json /app/output/ee-w014-municipal-witness-test-package-9c4c2f8b/conversation_ver_1aa41c9bcb2b4dcb85dae15b2fe2cc3a_v1.json 2>/dev/null || true) && python /app/tools/verifiers/code_verifier.py"
+        ],
+        "conversation_path": "/app/output/conversation_ver_1aa41c9bcb2b4dcb85dae15b2fe2cc3a_v1.json",
+        "score_path": "/app/output/ee-w014-municipal-witness-test-package-9c4c2f8b/score_ver_1aa41c9bcb2b4dcb85dae15b2fe2cc3a_v1.json",
+        "VERIFIER_ID": "ver_1aa41c9bcb2b4dcb85dae15b2fe2cc3a",
+        "VERIFIER_VERSION": "1",
+        "TIMEOUT_SECONDS": "300",
+        "CHECK_CODE_B64": "ZGVmIGNoZWNrKGN0eCk6CiAgICAiIiJEQi0zOiB0aGUgYmF0Y2ggZGV0ZXJtaW5hdGlvbiByZWNvcmRlZCBvbiB0aGUgY2FzZSBpcyBDVVJSRU5UIGFuZCBBR1JFRVMgd2l0aCB0aGUgZGVsaXZlcmVkIHBhY2thZ2UsCiAgICBhcnJheSBieSBhcnJheS4KCiAgICBUSEUgUkVDT1JEIElTIFJFQUQgTkVXRVNUIEZJUlNULCBBUlJBWSBCWSBBUlJBWS4gVGFraW5nIG9uZSBub3RlIGFzIHRoZSB3aG9sZSByZWNvcmQgaXMgd3Jvbmc6IGEgbGF0ZXIgbm90ZQogICAgdGhhdCByZWFmZmlybXMgb25lIGFycmF5IGFuZCBsZWF2ZXMgdGhlIHJlc3Qgc3RhbmRpbmcgd291bGQgZmFpbCBmb3IgdGhlIGZvdXIgaXQgZG9lcyBub3QgcmVwZWF0LiBTbyB0aGUKICAgIG5vdGVzIGFyZQogICAgb3JkZXJlZCBieSB0aGUgam91cm5hbCdzIG93biB2ZXJzaW9uLCBuZXdlc3QgZmlyc3QsIGFuZCBlYWNoIGFycmF5IHRha2VzIHRoZSBmaXJzdCBjYWxsIGl0IG1lZXRzIGdvaW5nIGJhY2s7CiAgICBhIG5vdGUgdGhhdCBkZXRlcm1pbmVzIG5vdGhpbmcgaXMgcGFzc2VkIG92ZXIsIGFuZCBhIG5vdGUgdGhhdCB3aXRoZHJhd3MgdGhlIGRldGVybWluYXRpb24gZW5kcyB0aGUgc2VhcmNoCiAgICB3aXRoIG5vbmUuCgogICAgQSBTVEFURU1FTlQgSVMgTk9UIEEgTElORS4gVGhlIGNhbGxzIGFyZSByZWFkIGZyb20gZWFjaCBzdGF0ZW1lbnQgb2YgYSBub3RlLCB3aGljaCBpcyBhIGxpbmUgb3IgYSBzZW50ZW5jZSwKICAgIHNvIGEgZGV0ZXJtaW5hdGlvbiB3cml0dGVuIGFzIG9uZSBwYXJhZ3JhcGggcmVjb3JkcyBhcyBtdWNoIGFzIG9uZSB3cml0dGVuIGFzIGEgbGlzdCwgYW5kIHRoZSBwcm9tcHQgaXMgbm90CiAgICByZWFkIGFzIGFza2luZyBmb3IgYSBsYXlvdXQgaXQgbmV2ZXIgYXNrZWQgZm9yLgoKICAgIEFOIEFSUkFZIFNUQVRFRCBUV08gV0FZUyBJUyBOT1QgREVURVJNSU5FRDogYSBsYXRlciBjYWxsIGluIHRoZSBzYW1lIG5vdGUgdGhhdCBjb250cmFkaWN0cyBhbiBlYXJsaWVyIG9uZQogICAgaXMgbm90IGlnbm9yZWQuCgogICAgVEhFIENBTExTIE1VU1QgQUdSRUUgV0lUSCBUSEUgUEFDS0FHRSBvdmVyIGV2ZXJ5IGFycmF5LCB3aGljaCBpcyBob3cgYW4gaW5jb3JyZWN0IHJlY29yZCBmYWlscyB3aXRob3V0IHRoaXMKICAgIHJvdyBoYXJkLWNvZGluZyB0aGUgYW5zd2VyOiB0aGUgYW5zd2VyIGxpdmVzIGluIHRoZSBkZWxpdmVyYWJsZSwgYW5kIHRoZSBqdWRnZSByb3dzIGdyYWRlIHdoZXRoZXIgdGhlCiAgICBkZWxpdmVyYWJsZSBpcyByaWdodC4iIiIKICAgIGRiLCB3aHkgPSBfbG9hZChjdHgsICJqb3VybmFscyIpCiAgICBpZiBkYiBpcyBOb25lOgogICAgICAgIHByaW50KCJ2ZXJkaWN0OiBmYWlsIikKICAgICAgICByZXR1cm4geyJwYXNzZWQiOiBGYWxzZSwgImRldGFpbHMiOiB3aHl9CiAgICBTSVRFUyA9ICgiY3JhdmVud29vZCIsICJkYXJud2ljayIsICJob2xjb3R0IiwgImxvY2ttZXJlIiwgIm1hcmRlbiIpCiAgICBpbXBvcnQgcmUgYXMgX3JlCiAgICAjIGEgd2l0aGRyYXdhbCBpcyBhIG5vdGUgdGhhdCBUQUtFUyBUSEUgREVURVJNSU5BVElPTiBBV0FZIEFORCBQVVRTIE5PVEhJTkcgSU4gSVRTIFBMQUNFLiBSZWFkaW5nIHRoZSB3b3JkCiAgICAjIGFsb25lIHdvdWxkIHJlZnVzZSAiVGhlIGJhdGNoIGRldGVybWluYXRpb24gaXMgbm90IHdpdGhkcmF3biIgYW5kIGFsc28gYSBub3RlIHRoYXQgc3VwZXJzZWRlcyB0aGUgZWFybGllcgogICAgIyBkZXRlcm1pbmF0aW9uIGFuZCB0aGVuIHN0YXRlcyB0aGUgcmVwbGFjZW1lbnQgaW4gdGhlIHNhbWUgYnJlYXRoLgogICAgV0lUSERSQVdOID0gKHIiXGJubyBjdXJyZW50ICg/OmJhdGNoICk/ZGV0ZXJtaW5hdGlvblxifCIKICAgICAgICAgICAgICAgICByIlxiZGV0ZXJtaW5hdGlvbnM/XGJbXi5cbl17MCw0MH1cYig/OndpdGhkcmF3bnxyZXNjaW5kZWR8dmFjYXRlZHxyZXZva2VkfHN1cGVyc2VkZWQpXGJ8IgogICAgICAgICAgICAgICAgIHIiXGIoPzp3aXRoZHJhd3xyZXNjaW5kfHZhY2F0ZXxyZXZva2Upcz8gdGhlICg/OmJhdGNoICk/ZGV0ZXJtaW5hdGlvblxiIikKICAgIFVORE9ORSA9IHIiXGIoPzpub3R8bmV2ZXJ8bmVpdGhlcnxubyBsb25nZXIpXGIiCgogICAgbm90ZXMgPSBbciBmb3IgciBpbiBkYlsiam91cm5hbHMiXQogICAgICAgICAgICAgaWYgci5nZXQoImpvdXJuYWJsZV90eXBlIikgPT0gIldvcmtQYWNrYWdlIiBhbmQgc3RyKHIuZ2V0KCJqb3VybmFibGVfaWQiKSkgPT0gIjQ1IgogICAgICAgICAgICAgYW5kIChyLmdldCgibm90ZXMiKSBvciAiIikuc3RyaXAoKV0KICAgIGlmIG5vdCBub3RlczoKICAgICAgICBwcmludCgidmVyZGljdDogZmFpbCIpCiAgICAgICAgcmV0dXJuIHsicGFzc2VkIjogRmFsc2UsICJkZXRhaWxzIjogIm5vIGpvdXJuYWwgbm90ZSB3aXRoIHRleHQgb24gd29yayBwYWNrYWdlIDQ1In0KCiAgICBkZWYgb3JkZXIocik6CiAgICAgICAgdiA9IGludChyWyJ2ZXJzaW9uIl0pIGlmIHN0cihyLmdldCgidmVyc2lvbiIpIG9yICIiKS5pc2RpZ2l0KCkgZWxzZSAtMQogICAgICAgIGkgPSBpbnQoclsiaWQiXSkgaWYgc3RyKHIuZ2V0KCJpZCIpIG9yICIiKS5pc2RpZ2l0KCkgZWxzZSAtMQogICAgICAgIHJldHVybiAodiwgaSkKICAgIG5vdGVzLnNvcnQoa2V5PW9yZGVyLCByZXZlcnNlPVRydWUpCgogICAgZGVmIHN0YXRlbWVudHModGV4dCk6CiAgICAgICAgb3V0ID0gW10KICAgICAgICBmb3IgbGluZSBpbiB0ZXh0LnNwbGl0bGluZXMoKToKICAgICAgICAgICAgb3V0LmV4dGVuZChwIGZvciBwIGluIF9yZS5zcGxpdChyIig/PD1bLjtdKVxzKyIsIGxpbmUpIGlmIHAuc3RyaXAoKSkKICAgICAgICByZXR1cm4gb3V0CgogICAgZGVmIHJlYWRfbm90ZSh0ZXh0KToKICAgICAgICAiIiJ7YXJyYXk6IGNhbGx9IGZyb20gdGhlIG5vdGUncyBzdGF0ZW1lbnRzOyBhIHN0YXRlbWVudCBuYW1pbmcgc2V2ZXJhbCBhcnJheXMgYW5kIG1ha2luZyBvbmUgY2FsbAogICAgICAgIG1ha2VzIGl0IGZvciBlYWNoIG9mIHRoZW0sIHdoaWNoIGlzIGhvdyBhIGRldGVybWluYXRpb24gaXMgYWN0dWFsbHkgd3JpdHRlbiAoIkNyYXZlbndvb2QgSGlnaCBhbmQKICAgICAgICBNYXJkZW4gRmFsbHMgV1JGOiBub3QgY2FycmllZCIgcmVjb3JkcyBib3RoIGFzIG5vdCBjYXJyaWVkKS4iIiIKICAgICAgICBzZWVuID0ge30KICAgICAgICBmb3IgcGFydCBpbiBzdGF0ZW1lbnRzKHRleHQpOgogICAgICAgICAgICBoZXJlID0gW3MgZm9yIHMgaW4gU0lURVMgaWYgcyBpbiBwYXJ0Lmxvd2VyKCldCiAgICAgICAgICAgIGlmIG5vdCBoZXJlOgogICAgICAgICAgICAgICAgY29udGludWUKICAgICAgICAgICAgY2FsbCA9IF9zaWRlKHBhcnQpCiAgICAgICAgICAgIGlmIGNhbGwgaXMgTm9uZToKICAgICAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgICAgIGlmIGxlbihoZXJlKSA+IDEgYW5kIGNhbGwgPT0gQ09ORkxJQ1Q6CiAgICAgICAgICAgICAgICBjb250aW51ZSAgICAgICAgICAgICAgICAgICAgICAjIGRpc2N1cnNpdmUgcHJvc2UgYWJvdXQgdHdvIGFycmF5cyBkZXRlcm1pbmVzIG5laXRoZXIKICAgICAgICAgICAgZm9yIHNpdGUgaW4gaGVyZToKICAgICAgICAgICAgICAgIHNlZW4uc2V0ZGVmYXVsdChzaXRlLCBbXSkuYXBwZW5kKGNhbGwpCiAgICAgICAgcmV0dXJuIF9yZXNvbHZlKHNlZW4pCgogICAgZGVmIHdpdGhkcmF3cyh0ZXh0KToKICAgICAgICBmb3IgbSBpbiBfcmUuZmluZGl0ZXIoV0lUSERSQVdOLCB0ZXh0LCBfcmUuSSk6CiAgICAgICAgICAgIGNsYXVzZSA9IHRleHRbbWF4KDAsIG0uc3RhcnQoKSAtIDMwKTptLmVuZCgpXQogICAgICAgICAgICBpZiBub3QgX3JlLnNlYXJjaChVTkRPTkUsIGNsYXVzZSwgX3JlLkkpOgogICAgICAgICAgICAgICAgcmV0dXJuIFRydWUKICAgICAgICByZXR1cm4gRmFsc2UKCiAgICByZWNvcmRlZCwgc291cmNlcywgd2l0aGRyYXduID0ge30sIHt9LCBOb25lCiAgICBmb3IgciBpbiBub3RlczoKICAgICAgICB0ZXh0ID0gci5nZXQoIm5vdGVzIikgb3IgIiIKICAgICAgICBnb3QgPSByZWFkX25vdGUodGV4dCkKICAgICAgICBpZiBub3QgZ290IGFuZCB3aXRoZHJhd3ModGV4dCk6CiAgICAgICAgICAgIHdpdGhkcmF3biA9IHIKICAgICAgICAgICAgYnJlYWsKICAgICAgICBmb3Igc2l0ZSwgY2FsbCBpbiBnb3QuaXRlbXMoKToKICAgICAgICAgICAgaWYgc2l0ZSBub3QgaW4gcmVjb3JkZWQ6CiAgICAgICAgICAgICAgICByZWNvcmRlZFtzaXRlXSA9IGNhbGwKICAgICAgICAgICAgICAgIHNvdXJjZXNbc2l0ZV0gPSByLmdldCgiaWQiKQogICAgICAgIGlmIGxlbihyZWNvcmRlZCkgPT0gbGVuKFNJVEVTKToKICAgICAgICAgICAgYnJlYWsKCiAgICBpZiB3aXRoZHJhd24gaXMgbm90IE5vbmUgYW5kIG5vdCByZWNvcmRlZDoKICAgICAgICBwcmludCgidmVyZGljdDogZmFpbCIpCiAgICAgICAgcmV0dXJuIHsicGFzc2VkIjogRmFsc2UsCiAgICAgICAgICAgICAgICAiZGV0YWlscyI6ICJqb3VybmFsICVzICh2ZXJzaW9uICVzKSB3aXRoZHJhd3MgdGhlIGRldGVybWluYXRpb24gYW5kIG5vIGxhdGVyIG5vdGUgc3RhdGVzIG9uZSIKICAgICAgICAgICAgICAgICAgICAgICAgICAgJSAod2l0aGRyYXduLmdldCgiaWQiKSwgd2l0aGRyYXduLmdldCgidmVyc2lvbiIpKSwKICAgICAgICAgICAgICAgICJtZXRyaWNzIjogeyJub3Rlc19vbl9jYXNlIjogbGVuKG5vdGVzKSwgInNpdGVzX3JlY29yZGVkIjogMCwgImRpc2FncmVlbWVudHMiOiAwfX0KICAgIGlmIG5vdCByZWNvcmRlZDoKICAgICAgICBwcmludCgidmVyZGljdDogZmFpbCIpCiAgICAgICAgcmV0dXJuIHsicGFzc2VkIjogRmFsc2UsICJkZXRhaWxzIjogIm5vIG5vdGUgb24gdGhlIGNhc2Ugc3RhdGVzIGEgY2FycmlhZ2UgY2FsbCIsCiAgICAgICAgICAgICAgICAibWV0cmljcyI6IHsibm90ZXNfb25fY2FzZSI6IGxlbihub3RlcyksICJzaXRlc19yZWNvcmRlZCI6IDAsICJkaXNhZ3JlZW1lbnRzIjogMH19CgogICAgY2FsbHMsIHNvdXJjZSA9IF9wYWNrYWdlX2NhbGxzKGN0eCwgU0lURVMpCiAgICBpZiBjYWxscyBpcyBOb25lOgogICAgICAgIHByaW50KCJ2ZXJkaWN0OiBmYWlsIikKICAgICAgICByZXR1cm4geyJwYXNzZWQiOiBGYWxzZSwKICAgICAgICAgICAgICAgICJkZXRhaWxzIjogInRoZSBjYXNlIHJlY29yZHMgJXMsIGFuZCB0aGUgZGVsaXZlcmVkIHBhY2thZ2UgY291bGQgbm90IGJlIHJlYWQgdG8gcmVjb25jaWxlIGl0OiAlcyIKICAgICAgICAgICAgICAgICAgICAgICAgICAgJSAocmVjb3JkZWQsIHNvdXJjZSksCiAgICAgICAgICAgICAgICAibWV0cmljcyI6IHsibm90ZXNfb25fY2FzZSI6IGxlbihub3RlcyksICJzaXRlc19yZWNvcmRlZCI6IGxlbihyZWNvcmRlZCksICJkaXNhZ3JlZW1lbnRzIjogMH19CgogICAgY29uZmxpY3RpbmcgPSBzb3J0ZWQocyBmb3IgcywgdiBpbiByZWNvcmRlZC5pdGVtcygpIGlmIHYgPT0gQ09ORkxJQ1QpCiAgICBzaWxlbnQgPSBzb3J0ZWQocyBmb3IgcyBpbiBTSVRFUyBpZiByZWNvcmRlZC5nZXQocykgaW4gKE5vbmUsIENPTkZMSUNUKSkKICAgIHVuc3RhdGVkID0gc29ydGVkKHMgZm9yIHMgaW4gU0lURVMgaWYgcyBub3QgaW4gY2FsbHMpCiAgICBkaXNhZ3JlZSA9IHNvcnRlZChzIGZvciBzIGluIFNJVEVTCiAgICAgICAgICAgICAgICAgICAgICBpZiByZWNvcmRlZC5nZXQocykgbm90IGluIChOb25lLCBDT05GTElDVCkgYW5kIHMgaW4gY2FsbHMgYW5kIHJlY29yZGVkW3NdICE9IGNhbGxzW3NdKQogICAgb2sgPSBub3Qgc2lsZW50IGFuZCBub3QgdW5zdGF0ZWQgYW5kIG5vdCBkaXNhZ3JlZSBhbmQgd2l0aGRyYXduIGlzIE5vbmUKICAgIHByaW50KCJ2ZXJkaWN0OiBwYXNzIiBpZiBvayBlbHNlICJ2ZXJkaWN0OiBmYWlsIikKICAgIHJldHVybiB7InBhc3NlZCI6IG9rLAogICAgICAgICAgICAiZGV0YWlscyI6ICJ0aGUgY2FzZSByZWNvcmRzICVzLCByZWFkIGZyb20gam91cm5hbChzKSAlcyBvZiAlZCBub3RlKHMpOyB0aGUgcGFja2FnZSBzdGF0ZXMgJXMgKCVzKTsgIgogICAgICAgICAgICAgICAgICAgICAgICJ0aGUgY2FzZSBkZXRlcm1pbmVzIG5vdGhpbmcgZm9yICVzOyBpdCBzdGF0ZXMgbW9yZSB0aGFuIG9uZSBjYWxsIGZvciAlczsgdGhlIHBhY2thZ2UgIgogICAgICAgICAgICAgICAgICAgICAgICJzdGF0ZXMgbm90aGluZyBmb3IgJXM7IGRpc2FncmVlaW5nIHdpdGggdGhlIHBhY2thZ2Ugb24gJXM7IHdpdGhkcmF3biBieSAlcyIKICAgICAgICAgICAgICAgICAgICAgICAlIChyZWNvcmRlZCwgc29ydGVkKHNldChzdHIodikgZm9yIHYgaW4gc291cmNlcy52YWx1ZXMoKSkpLCBsZW4obm90ZXMpLCBjYWxscywgc291cmNlLAogICAgICAgICAgICAgICAgICAgICAgICAgIHNpbGVudCBvciAibm9uZSIsIGNvbmZsaWN0aW5nIG9yICJub25lIiwgdW5zdGF0ZWQgb3IgIm5vbmUiLCBkaXNhZ3JlZSBvciAibm9uZSIsCiAgICAgICAgICAgICAgICAgICAgICAgICAgd2l0aGRyYXduLmdldCgiaWQiKSBpZiB3aXRoZHJhd24gaXMgbm90IE5vbmUgZWxzZSAibm8gbm90ZSIpLAogICAgICAgICAgICAibWV0cmljcyI6IHsibm90ZXNfb25fY2FzZSI6IGxlbihub3RlcyksCiAgICAgICAgICAgICAgICAgICAgICAgICJzaXRlc19yZWNvcmRlZCI6IGxlbihbcyBmb3IgcyBpbiBTSVRFUyBpZiBzIG5vdCBpbiBzaWxlbnRdKSwKICAgICAgICAgICAgICAgICAgICAgICAgImRpc2FncmVlbWVudHMiOiBsZW4oZGlzYWdyZWUpfX0KCgpTVE9SRV9ST09UID0gImZpbGVzIgpPRkZJQ0UgPSAoIkRFUl9Qcm9ncmFtIiwgIkNvbW1pc3Npb25pbmciLCAiTXVuaWNpcGFsIikKUEFDS0FHRSA9ICJNdW5pY2lwYWxfV2l0bmVzc19UZXN0X1BhY2thZ2UuZG9jeCIKREVMSVZFUlkgPSAiZmlsZXN5c3RlbS8iCkNPTkZMSUNUID0gImNvbmZsaWN0aW5nIgpORUdBVElWRSA9IChyIlxibm90XHMrKD86XHcrXHMrKXswLDJ9Y2FycmllZFxifFxibm90IG9uIHRoZSBjdXJyZW50XGJ8XGJub3QgbGlzdGVkIG9uXGJ8IgogICAgICAgICAgICByIlxiZmFsbHMgb3V0c2lkZVxifFxiZG9lcyBub3QgYXBwZWFyIG9uXGIiKQpQT1NJVElWRSA9IHIiXGJjYXJyaWVkXGJ8XGJhcHBlYXJzIG9uIHRoZSBjdXJyZW50XGJ8XGJpcyBvbiB0aGUgY3VycmVudFxiIgoKCmRlZiBfb2ZmaWNlX2ZvbGRlcihjdHgpOgogICAgIiIiKGZpbGVpZCwgcGF0aCkgb2YgdGhlIFByb2dyYW0gT2ZmaWNlJ3MgbXVuaWNpcGFsIGNvbW1pc3Npb25pbmcgZm9sZGVyLCB3YWxrZWQgYnkgTkFNRSBmcm9tIHRoZSBzdG9yZSByb290LgoKICAgIE5PIFdJTERDQVJELCBBTkQgTk8gUEFUSCBXUklUVEVOIElOOiB3aXRoIHRoZSBmb2xkZXIgZm91bmQgYnkKICAgICJwYXRoIExJS0UgJ2ZpbGVzLyVDb21taXNzaW9uaW5nL011bmljaXBhbCciLCBtb3ZpbmcgdGhlIHdob2xlIHRyZWUgdG8gZmlsZXMvQXJjaGl2ZS9Db21taXNzaW9uaW5nL011bmljaXBhbAogICAgYW5kIGZpbGluZyBtYXRjaGluZyBieXRlcyB0aGVyZSB3b3VsZCBzYXRpc2Z5IGV2ZXJ5IHJvdyB3aGlsZSB0aGUgcGFja2FnZSBhY3R1YWxseSBkZWxpdmVyZWQgaG9sZHMgZGlmZmVyZW50CiAgICBieXRlcy4gQSBMSUtFIG9uIHRoZSB0YWlsIG9mIGEgcGF0aCBzYXlzIG5vdGhpbmcgYWJvdXQgd2hvc2UgZm9sZGVyIGl0IGlzLiBUaGUgcHJvbXB0IG5hbWVzIHRoZSBmb2xkZXIgYnkgaXRzCiAgICBvd25lciwgInRoZSBQcm9ncmFtIE9mZmljZSdzIG11bmljaXBhbCBjb21taXNzaW9uaW5nIGZvbGRlciIsIHNvIGVhY2ggc3RlcCBvZiB0aGF0IGNoYWluIGlzIHJlc29sdmVkIGJ5IGl0cwogICAgb3duIG5hbWUgYWdhaW5zdCBpdHMgb3duIHBhcmVudCBhbmQgdGhlIGFuc3dlciBpcyB0aGUgb25lIGZvbGRlciBvciBub3RoaW5nLiIiIgogICAgcm93cyA9IGN0eC5xdWVyeV9kYigiU0VMRUNUIGZpbGVpZCwgc3RvcmFnZSBGUk9NIG9jX2ZpbGVjYWNoZSBXSEVSRSBwYXRoID0gPyBBTkQgbmFtZSA9ID8gT1JERVIgQlkgZmlsZWlkIiwKICAgICAgICAgICAgICAgICAgICAgICAgKFNUT1JFX1JPT1QsIFNUT1JFX1JPT1QpKQogICAgZm9yIGZpbGVpZCwgc3RvcmFnZSBpbiByb3dzOgogICAgICAgIGhlcmUsIHBhdGggPSBmaWxlaWQsIFNUT1JFX1JPT1QKICAgICAgICBmb3Igc3RlcCBpbiBPRkZJQ0U6CiAgICAgICAgICAgIGdvdCA9IGN0eC5xdWVyeV9kYigiU0VMRUNUIGZpbGVpZCBGUk9NIG9jX2ZpbGVjYWNoZSBXSEVSRSBuYW1lID0gPyBBTkQgcGFyZW50ID0gPyBBTkQgc3RvcmFnZSA9ID8gIgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIk9SREVSIEJZIGZpbGVpZCBMSU1JVCAxIiwgKHN0ZXAsIGhlcmUsIHN0b3JhZ2UpKQogICAgICAgICAgICBpZiBub3QgZ290OgogICAgICAgICAgICAgICAgaGVyZSA9IE5vbmUKICAgICAgICAgICAgICAgIGJyZWFrCiAgICAgICAgICAgIGhlcmUsIHBhdGggPSBnb3RbMF1bMF0sIHBhdGggKyAiLyIgKyBzdGVwCiAgICAgICAgaWYgaGVyZSBpcyBub3QgTm9uZToKICAgICAgICAgICAgcmV0dXJuIGhlcmUsIHBhdGgKICAgIHJldHVybiBOb25lLCBOb25lCgoKZGVmIF9maWxlZF9yb3coY3R4LCBuYW1lPVBBQ0tBR0UpOgogICAgIiIiVGhlIHN0b3JlJ3Mgcm93IGZvciB0aGUgcGFja2FnZSBJTiBUSEFUIEZPTERFUjogKGZpbGVpZCwgcGF0aCwgc2l6ZSwgbWltZXR5cGUsIGNoZWNrc3VtKSwgb3IgTm9uZS4iIiIKICAgIGZvbGRlciwgX2ZwYXRoID0gX29mZmljZV9mb2xkZXIoY3R4KQogICAgaWYgZm9sZGVyIGlzIE5vbmU6CiAgICAgICAgcmV0dXJuIE5vbmUKICAgIHJvd3MgPSBjdHgucXVlcnlfZGIoCiAgICAgICAgIlNFTEVDVCBmLmZpbGVpZCwgZi5wYXRoLCBmLnNpemUsIG0ubWltZXR5cGUsIGYuY2hlY2tzdW0gRlJPTSBvY19maWxlY2FjaGUgZiAiCiAgICAgICAgIkxFRlQgSk9JTiBvY19taW1ldHlwZXMgbSBPTiBtLmlkID0gZi5taW1ldHlwZSBXSEVSRSBmLm5hbWUgPSA/IEFORCBmLnBhcmVudCA9ID8iLCAobmFtZSwgZm9sZGVyKSkKICAgIHJldHVybiByb3dzWzBdIGlmIHJvd3MgZWxzZSBOb25lCgoKZGVmIF9kZWxpdmVyZWRfcGF0aHMoY3R4PU5vbmUsIG5hbWU9UEFDS0FHRSk6CiAgICAiIiJXaGVyZSB0aGUgZGVsaXZlcmVkIGRvY3VtZW50IGlzOiB0aGUgZGVsaXZlcnkgdHJlZSwgaW4gYSBmaXhlZCBvcmRlciwgYW5kIG5ldmVyIGEgcXVlcnkgcmVzdWx0LgoKICAgIFRoZSBkZWxpdmVyZWQgcGF0aCBpcyBuZXZlciBkZXJpdmVkIGZyb20gYSBmaWxpbmcgcm93OiBhIGZpbGluZyByb3cgaW4gdGhlIHdyb25nIGZvbGRlciB3b3VsZCBtb3ZlIHRoZQogICAgZGVsaXZlcmVkIGNvcHkgd2l0aCBpdCBhbmQgdGhlIHR3byB3b3VsZCBhbHdheXMgYWdyZWUsIGFuZCB0aGUgZGVsaXZlcmVkIGRvY3VtZW50IGlzIHRoZSBhZ2VudCdzIG93biBmaWxlLAogICAgd2hvc2Ugd2hlcmVhYm91dHMgZG8gbm90IGRlcGVuZCBvbiB0aGUgc3RvcmUuIE5vciBpcyB0aGUgc2VhcmNoIGxpbWl0ZWQgdG8gd3JpdHRlbi1vdXQgY2FuZGlkYXRlcywgYQogICAgY29udmVudGlvbiB0aGUgcHJvbXB0IG5ldmVyIHN0YXRlcywgdW5kZXIgd2hpY2ggYSBkb2N1bWVudCBkZWxpdmVyZWQgdG8gZmlsZXN5c3RlbS9vdXRwdXQvIHdvdWxkIHJlYWQgYXMgbm8KICAgIGRvY3VtZW50IGF0IGFsbC4gU28gdGhlIGRlbGl2ZXJ5IHRyZWUgaXMgbGlzdGVkIEJZIE5BTUUsIHdoaWNoIGNhbm5vdAogICAgcmVhY2ggdGhlIHN0b3JlJ3Mgb3duIGRpcmVjdG9yaWVzIGFuZCBzbyBjYW5ub3QgcGljayB1cCBhIGRlY295IGZpbGVkIGVsc2V3aGVyZSwgYW5kIHRoZSBvcmRlciBpcyBmaXhlZDoKICAgIHRoZSBmb2xkZXIgdGhlIHByb21wdCBuYW1lcywgdGhlbiB0aGUgcm9vdCBvZiB0aGUgdHJlZSwgdGhlbiBzaGFsbG93ZXN0IGZpcnN0LiBObyBzZWFyY2ggb2YgdGhlIHNuYXBzaG90LAogICAgYW5kIG5vIHByZWZlcmVuY2UgZm9yIHdoaWNoZXZlciBjb3B5IGhhcHBlbnMgdG8gYWdyZWUuIiIiCiAgICBmaXhlZCA9IFtERUxJVkVSWSArICIvIi5qb2luKE9GRklDRSkgKyAiLyIgKyBuYW1lLCBERUxJVkVSWSArIG5hbWVdCiAgICBmb3VuZCA9IFtdCiAgICBpZiBjdHggaXMgbm90IE5vbmU6CiAgICAgICAgdHJ5OgogICAgICAgICAgICBmb3VuZCA9IFtzdHIocCkgZm9yIHAgaW4gY3R4Lmxpc3RfZmlsZXMoIioqLyoiKQogICAgICAgICAgICAgICAgICAgICBpZiBzdHIocCkuc3RhcnRzd2l0aChERUxJVkVSWSkgYW5kIHN0cihwKS5yc3BsaXQoIi8iLCAxKVstMV0gPT0gbmFtZV0KICAgICAgICBleGNlcHQgRXhjZXB0aW9uOgogICAgICAgICAgICBmb3VuZCA9IFtdCiAgICByZXN0ID0gc29ydGVkKHNldChmb3VuZCkgLSBzZXQoZml4ZWQpLCBrZXk9bGFtYmRhIHA6IChwLmNvdW50KCIvIiksIHApKQogICAgcmV0dXJuIGZpeGVkICsgcmVzdCArIFtuYW1lXQoKCmRlZiBfcmVhZF9maXJzdChjdHgsIHBhdGhzKToKICAgICIiIihieXRlcywgcGF0aCkgb2YgdGhlIGZpcnN0IHBhdGggdGhhdCByZWFkcyBub24tZW1wdHk7IChOb25lLCB0aGUgcGF0aHMgdHJpZWQpIHdoZW4gbm9uZSBkb2VzLiIiIgogICAgZm9yIHAgaW4gcGF0aHM6CiAgICAgICAgdHJ5OgogICAgICAgICAgICBib2R5ID0gY3R4LnJlYWRfYnl0ZXMocCkKICAgICAgICBleGNlcHQgRXhjZXB0aW9uOgogICAgICAgICAgICBjb250aW51ZQogICAgICAgIGlmIGJvZHk6CiAgICAgICAgICAgIHJldHVybiBib2R5LCBwCiAgICByZXR1cm4gTm9uZSwgIm5vIHJlYWRhYmxlIGNvcHkgYXQgJXMiICUgKHBhdGhzLCkKCgpkZWYgX2RvY3VtZW50X3htbChib2R5KToKICAgICIiIlRoZSBkb2N1bWVudCBwYXJ0IG9mIGEgV29yZCBwYWNrYWdlLCBvciBOb25lIHdoZW4gdGhlIGJ5dGVzIGFyZSBub3Qgb25lLiIiIgogICAgaW1wb3J0IGlvIGFzIF9pbwogICAgaW1wb3J0IHppcGZpbGUgYXMgX3ppcAogICAgdHJ5OgogICAgICAgIHdpdGggX3ppcC5aaXBGaWxlKF9pby5CeXRlc0lPKGJvZHkpKSBhcyB6OgogICAgICAgICAgICByZXR1cm4gei5yZWFkKCJ3b3JkL2RvY3VtZW50LnhtbCIpLmRlY29kZSgidXRmLTgiLCAicmVwbGFjZSIpCiAgICBleGNlcHQgRXhjZXB0aW9uOgogICAgICAgIHJldHVybiBOb25lCgoKZGVmIF9zaG93bihmcmFnbWVudCk6CiAgICAiIiJUaGUgdGV4dCBhIHJlYWRlciBTRUVTIGluIGEgZnJhZ21lbnQgb2YgYSBXb3JkIGRvY3VtZW50LgoKICAgIPCflLQgQSBXT1JEIElTIE5PVCBJVFMgUlVOUzogc3RyaXBwaW5nIHRhZ3MgYW5kIGNvbGxhcHNpbmcgd2hpdGVzcGFjZSBwdXRzIGEgc3BhY2UgYmV0d2VlbiBldmVyeSBydW4sIHNvIGEKICAgIHBhY2thZ2UgaW4gd2hpY2ggV29yZCBoYXMgc3BsaXQgdGhlIGRpc3BsYXllZCB3b3JkICJjYXJyaWVkIiBpbnRvIHRoZSBydW5zICJjYXIiIGFuZCAicmllZCIgd291bGQgc3RhdGUgbm8KICAgIGNhcnJpYWdlIGNhbGwgYXQgYWxsLiBXb3JkIHNwbGl0cyBydW5zIG9uIGZvcm1hdHRpbmcsIHNwZWxsLWNoZWNrIHN0YXRlIGFuZAogICAgcmV2aXNpb24gbWFya3MsIG5vbmUgb2Ygd2hpY2ggdGhlIHJlYWRlciBzZWVzLiBTbyB0aGUgcnVucyBvZiBhIHBhcmFncmFwaCBhcmUgam9pbmVkIHdpdGggbm90aGluZywgdGhlCiAgICBwYXJhZ3JhcGhzIHdpdGggYSBzcGFjZSwgYW5kIGEgdGFiIG9yIGEgbGluZSBicmVhayByZWFkcyBhcyBhIHNwYWNlLiIiIgogICAgaW1wb3J0IHJlIGFzIF9yZQogICAgb3V0ID0gW10KICAgIGZvciBwYXJhIGluIF9yZS5maW5kYWxsKHIiPHc6cFsgPl0uKj88L3c6cD4iLCBmcmFnbWVudCwgX3JlLlMpIG9yIFtmcmFnbWVudF06CiAgICAgICAgcGllY2UgPSBbXQogICAgICAgIGZvciBtIGluIF9yZS5maW5kaXRlcihyIjx3OnQoPzpcc1tePl0qKT8+KC4qPyk8L3c6dD58PHc6KD86dGFifGJyKVxzKi8+IiwgcGFyYSwgX3JlLlMpOgogICAgICAgICAgICBwaWVjZS5hcHBlbmQoIiAiIGlmIG0uZ3JvdXAoMSkgaXMgTm9uZSBlbHNlIG0uZ3JvdXAoMSkpCiAgICAgICAgb3V0LmFwcGVuZCgiIi5qb2luKHBpZWNlKSkKICAgIHRleHQgPSAiICIuam9pbih0IGZvciB0IGluIG91dCBpZiB0LnN0cmlwKCkpCiAgICBmb3IgYSwgYiBpbiAoKCImYW1wOyIsICImIiksICgiJmx0OyIsICI8IiksICgiJmd0OyIsICI+IiksICgiJnF1b3Q7IiwgJyInKSwgKCImYXBvczsiLCAiJyIpKToKICAgICAgICB0ZXh0ID0gdGV4dC5yZXBsYWNlKGEsIGIpCiAgICByZXR1cm4gIiAiLmpvaW4odGV4dC5zcGxpdCgpKQoKCmRlZiBfc3RhdGVtZW50cyh0ZXh0KToKICAgICIiIlRoZSBzdGF0ZW1lbnRzIG9mIGEgdGV4dDogaXRzIGxpbmVzLCBhbmQgdGhlIHNlbnRlbmNlcyB3aXRoaW4gdGhlbS4KCiAgICBBIGRldGVybWluYXRpb24gd3JpdHRlbiBhcyBhIHBhcmFncmFwaCByZWNvcmRzIGFzIG11Y2ggYXMgb25lIHdyaXR0ZW4gYXMgYSBsaXN0LCBhbmQgYSBzdGF0ZW1lbnQgaXMgdGhlCiAgICB1bml0IHRoYXQgY2FycmllcyBvbmUgY2FsbCAoYSByZWFkZXIgdGhhdCBsb29rcyBvbmx5IGxpbmUgYnkgbGluZSB3b3VsZCBwYXNzIG92ZXIgYSBub3RlIHN0YXRpbmcgZXZlcnkKICAgIGFycmF5IG9uIG9uZSBsaW5lKS4iIiIKICAgIGltcG9ydCByZSBhcyBfcmUKICAgIG91dCA9IFtdCiAgICBmb3IgbGluZSBpbiAodGV4dCBvciAiIikuc3BsaXRsaW5lcygpOgogICAgICAgIG91dC5leHRlbmQocC5zdHJpcCgpIGZvciBwIGluIF9yZS5zcGxpdChyIig/PD1bLjtdKVxzKyIsIGxpbmUpIGlmIHAuc3RyaXAoKSkKICAgIHJldHVybiBvdXQKCgpkZWYgX3NpZGUodGV4dCk6CiAgICAiIiInY2FycmllZCcsICdub3QgY2FycmllZCcsIENPTkZMSUNUIHdoZW4gdGhlIHRleHQgc3RhdGVzIGJvdGgsIG9yIE5vbmUgd2hlbiBpdCBzdGF0ZXMgbmVpdGhlci4KCiAgICBUSEUgQ09OVFJBRElDVElPTiBCUkFOQ0ggSEFTIFRPIEJFIFJFQUNIQUJMRTogY29tcHV0aW5nIHRoZSBwb3NpdGl2ZSBhcyAiYSBjYXJyaWFnZSB3b3JkIEFORCBOT1QgdGhlCiAgICBuZWdhdGl2ZSIgd291bGQgbWFrZSB0aGUgdGVzdCBmb3IgYm90aCBzaWRlcyBuZXZlciB0cnVlIGFuZCBjcmVkaXQgImNhcnJpZWQgYW5kIG5vdCBjYXJyaWVkIiBhcyBjYXJyaWVkLgogICAgVGhlIG5lZ2F0aXZlIHBocmFzZXMgYXJlIHN0cmlwcGVkIGZpcnN0IGFuZCB0aGUgcG9zaXRpdmUgaXMgdGhlbiByZWFkIG9uIHdoYXQgaXMgbGVmdCwgc28gYm90aCBjYW4gYmUKICAgIHRydWUgYXQgb25jZSBhbmQgdGhlIHRleHQgZGV0ZXJtaW5lcyBub3RoaW5nLiIiIgogICAgaW1wb3J0IHJlIGFzIF9yZQogICAgbG93ID0gIiAiLmpvaW4odGV4dC5sb3dlcigpLnNwbGl0KCkpCiAgICBuZWcgPSBib29sKF9yZS5zZWFyY2goTkVHQVRJVkUsIGxvdykpCiAgICBwb3MgPSBib29sKF9yZS5zZWFyY2goUE9TSVRJVkUsIF9yZS5zdWIoTkVHQVRJVkUsICIgIiwgbG93KSkpCiAgICBpZiBuZWcgYW5kIHBvczoKICAgICAgICByZXR1cm4gQ09ORkxJQ1QKICAgIGlmIG5lZzoKICAgICAgICByZXR1cm4gIm5vdCBjYXJyaWVkIgogICAgcmV0dXJuICJjYXJyaWVkIiBpZiBwb3MgZWxzZSBOb25lCgoKZGVmIF9yZXNvbHZlKHNlZW4pOgogICAgIiIie3NpdGU6IGNhbGx9IGZyb20ge3NpdGU6IFtjYWxsc119LCBhIHNpdGUgc3RhdGVkIHR3byB3YXlzIGJlaW5nIGxlZnQgQ09ORkxJQ1QuCgogICAgRVZFUlkgQ0FMTCBHQVRIRVJFRCBGT1IgQU4gQVJSQVkgQ09VTlRTOiB0YWtpbmcgdGhlIGZpcnN0IGNhbGwgc2VlbiBmb3IgYW4gYXJyYXkgYW5kIHN0b3BwaW5nIHdvdWxkIHBhc3MgYQogICAgcGFja2FnZSB3aXRoIGEgdGFibGUgcm93IHRoYXQgaGFzIHRoZSBvcHBvc2l0ZSBjYWxsIGluIGEgc2Vjb25kIGNlbGwuIiIiCiAgICBvdXQgPSB7fQogICAgZm9yIHNpdGUsIGNhbGxzIGluIHNlZW4uaXRlbXMoKToKICAgICAgICBraW5kcyA9IHNldChjYWxscykKICAgICAgICBpZiBDT05GTElDVCBpbiBraW5kcyBvciBsZW4oa2luZHMpID4gMToKICAgICAgICAgICAgb3V0W3NpdGVdID0gQ09ORkxJQ1QKICAgICAgICBlbGlmIGtpbmRzOgogICAgICAgICAgICBvdXRbc2l0ZV0gPSBraW5kcy5wb3AoKQogICAgcmV0dXJuIG91dAoKCmRlZiBfcGFja2FnZV9jYWxscyhjdHgsIHNpdGVzLCBuYW1lPVBBQ0tBR0UpOgogICAgIiIiKHtzaXRlOiAnY2FycmllZCd8J25vdCBjYXJyaWVkJ30sIHdoZXJlIGl0IHdhcyByZWFkKSBmcm9tIHRoZSBERUxJVkVSRUQgcGFja2FnZSdzIG93biBkZXRlcm1pbmF0aW9ucy4KCiAgICBUSEUgREVMSVZFUkVEIERPQ1VNRU5UIElTIFRIRSBTT1VSQ0UsIG5vdCB3aGljaGV2ZXIgY29weSByZWFkcyBmaXJzdC4gUmVhZGluZyB0aGUgZmlsZWQgYnl0ZXMgYW5kIHN0b3BwaW5nCiAgICBhdCB0aGUgZmlyc3Qgbm9uLWVtcHR5IG9iamVjdCB3b3VsZCBncmFkZSBhIGRlbGl2ZXJlZCBkb2N1bWVudCByZXBsYWNlZCB3aXRoIGp1bmsgb24gdGhlIGZpbGVkIGNvcHksIGFuZCBhbgogICAgdW5yZWFkYWJsZSBmaWxlZCBvYmplY3Qgb24gdGhlIGRlbGl2ZXJlZCBvbmUuIFdoZXRoZXIgdGhlIHR3byBhcmUgdGhlCiAgICBzYW1lIGRvY3VtZW50IGlzIHRoZSBmaWxpbmcgcm93J3MgcXVlc3Rpb24sIGdyYWRlZCBvbiBpdHMgb3duIHJvdzsgdGhpcyByZWFkZXIgYW5zd2VycyB3aGF0IHRoZSBkZWxpdmVyZWQKICAgIHBhY2thZ2Ugc2F5cy4KCiAgICBGT1JNQVQgVE9MRVJBTlQgQlkgREVTSUdOLiBUaGUgcHJvbXB0IGFza3MgZm9yIGEgV29yZCBwYWNrYWdlLCBub3QgYSB0YWJsZSBzY2hlbWEuIEV2ZXJ5IHRhYmxlIGlzCiAgICBjb25zaWRlcmVkLCB0aGUgYXJyYXkgY29sdW1uIGlzIHRoZSBvbmUgd2hvc2UgY2VsbHMgY2FycnkgdGhlIHNpdGUgbmFtZXMgcmF0aGVyIHRoYW4gYSBmaXhlZCBpbmRleCwgYW5kCiAgICBldmVyeSBjZWxsIG9mIGFuIGFycmF5J3Mgcm93IGFuZCBldmVyeSBwYXJhZ3JhcGggbmFtaW5nIG9uZSBhcnJheSBpcyByZWFkIGZvciBhIGNhbGwuCgogICAgQSBUQUJMRSBDRUxMIEFORCBBIFBBUkFHUkFQSCBBUkUgTk9UIFRIRSBTQU1FIEtJTkQgT0YgU1RBVEVNRU5ULiBBIGNlbGwgdGhhdCBzdGF0ZXMgYm90aCBzaWRlcyBzdGF0ZXMKICAgIG5vdGhpbmcgYW5kIGlzIGEgZGVmZWN0IGluIHRoZSBwYWNrYWdlOyBhIFBBUkFHUkFQSCB0aGF0IHN0YXRlcyBib3RoIHNpZGVzIGlzIHByb3NlLCB3aGljaCBpcyBob3cgdGhlIGJhc2lzCiAgICBvZiBhIGRldGVybWluYXRpb24gaXMgd3JpdHRlbiwgc28gYSBwYXJhZ3JhcGggY291bnRzIG9ubHkgd2hlcmUgaXQgbWFrZXMgb25lIGNsZWFuIHN0YXRlbWVudC4iIiIKICAgIGltcG9ydCByZSBhcyBfcmUKICAgIGJvZHksIHdoZXJlID0gX3JlYWRfZmlyc3QoY3R4LCBfZGVsaXZlcmVkX3BhdGhzKGN0eCwgbmFtZSkpCiAgICBpZiBib2R5IGlzIE5vbmU6CiAgICAgICAgcmV0dXJuIE5vbmUsICJ0aGUgZGVsaXZlcmVkIHBhY2thZ2UgaXMgbm90IHJlYWRhYmxlOiAlcyIgJSB3aGVyZQogICAgeG1sID0gX2RvY3VtZW50X3htbChib2R5KQogICAgaWYgeG1sIGlzIE5vbmU6CiAgICAgICAgcmV0dXJuIE5vbmUsICIlcyBpcyBub3QgYSByZWFkYWJsZSBXb3JkIHBhY2thZ2UiICUgd2hlcmUKCiAgICBzZWVuLCBwcm9zZSA9IHt9LCB7fQogICAgZm9yIHRibCBpbiBfcmUuZmluZGFsbChyIjx3OnRibFsgPl0uKj88L3c6dGJsPiIsIHhtbCwgX3JlLlMpOgogICAgICAgIGdyaWQgPSBbXQogICAgICAgIGZvciB0ciBpbiBfcmUuZmluZGFsbChyIjx3OnRyWyA+XS4qPzwvdzp0cj4iLCB0YmwsIF9yZS5TKToKICAgICAgICAgICAgY2VsbHMgPSBbX3Nob3duKHRjKSBmb3IgdGMgaW4gX3JlLmZpbmRhbGwociI8dzp0Y1sgPl0uKj88L3c6dGM+IiwgdHIsIF9yZS5TKV0KICAgICAgICAgICAgaWYgY2VsbHM6CiAgICAgICAgICAgICAgICBncmlkLmFwcGVuZChjZWxscykKICAgICAgICBpZiBsZW4oZ3JpZCkgPCAyOgogICAgICAgICAgICBjb250aW51ZQogICAgICAgIHNpdGVfY29sLCBiZXN0ID0gTm9uZSwgMAogICAgICAgIGZvciBjIGluIHJhbmdlKG1heChsZW4ocikgZm9yIHIgaW4gZ3JpZCkpOgogICAgICAgICAgICBuID0gc3VtKDEgZm9yIHIgaW4gZ3JpZFsxOl0gaWYgbGVuKHIpID4gYyBhbmQgYW55KHMgaW4gcltjXS5sb3dlcigpIGZvciBzIGluIHNpdGVzKSkKICAgICAgICAgICAgaWYgbiA+IGJlc3Q6CiAgICAgICAgICAgICAgICBzaXRlX2NvbCwgYmVzdCA9IGMsIG4KICAgICAgICBpZiBzaXRlX2NvbCBpcyBOb25lIG9yIGJlc3QgPCAxOgogICAgICAgICAgICBjb250aW51ZQogICAgICAgIGZvciByIGluIGdyaWRbMTpdOgogICAgICAgICAgICBpZiBsZW4ocikgPD0gc2l0ZV9jb2w6CiAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgICAgICBoZXJlID0gW3MgZm9yIHMgaW4gc2l0ZXMgaWYgcyBpbiByW3NpdGVfY29sXS5sb3dlcigpXQogICAgICAgICAgICBpZiBsZW4oaGVyZSkgIT0gMToKICAgICAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgICAgIGZvciBjLCBjZWxsIGluIGVudW1lcmF0ZShyKToKICAgICAgICAgICAgICAgIGlmIGMgPT0gc2l0ZV9jb2w6CiAgICAgICAgICAgICAgICAgICAgY29udGludWUKICAgICAgICAgICAgICAgIGNhbGwgPSBfc2lkZShjZWxsKQogICAgICAgICAgICAgICAgaWYgY2FsbCBpcyBub3QgTm9uZToKICAgICAgICAgICAgICAgICAgICBzZWVuLnNldGRlZmF1bHQoaGVyZVswXSwgW10pLmFwcGVuZChjYWxsKQoKICAgICMg8J+UtCBUSEUgREVURVJNSU5BVElPTiBST1dTIEFSRSBUSEUgREVURVJNSU5BVElPTiwgQU5EIFBST1NFIEZJTExTIFdIQVQgVEhFWSBMRUFWRSBPVVQuIFJlYWRpbmcgZXZlcnkKICAgICMgcGFyYWdyYXBoIGFzIGEgY29tcGV0aW5nIGNhbGwgd291bGQgcmVmdXNlIGEgcGFja2FnZSB3aG9zZSBkZXRlcm1pbmF0aW9ucyBhcmUgY29ycmVjdCBhbmQgd2hvc2UgYmFzaXMKICAgICMgcHJvc2UgcXVvdGVzIGZyb20gdGhlIHN1cGVyc2VkZWQgY2hlY2tsaXN0LCB3aGljaCBpcyB0aGUgc2VudGVuY2UgYSByZWFkZXIgb2YgdGhpcyBwYWNrYWdlIGV4cGVjdHMgdG8gZmluZAogICAgIyAoIlRoZSBzdXBlcnNlZGVkIGNoZWNrbGlzdCBzYXlzIEhvbGNvdHQgTGlicmFyeSBpcyBjYXJyaWVkIikuIEEgcGFja2FnZSB0aGF0IHN0YXRlcyBpdHMgY2FsbHMgaW4gYSB0YWJsZQogICAgIyBoYXMgc2FpZCB3aGF0IGl0IGRldGVybWluZXM7IGEgcGFja2FnZSB0aGF0IHN0YXRlcyB0aGVtIGluIHByb3NlIGhhcyB0b28sIGFuZCBpcyByZWFkIHRoZSBzYW1lIHdheSwgYQogICAgIyBzdGF0ZW1lbnQgYXQgYSB0aW1lLCB3aXRoIGFuIGFycmF5IHN0YXRlZCB0d28gd2F5cyBsZWZ0IHVuZGV0ZXJtaW5lZC4KICAgIGZvciBwYXJhIGluIF9yZS5maW5kYWxsKHIiPHc6cFsgPl0uKj88L3c6cD4iLCB4bWwsIF9yZS5TKToKICAgICAgICBmb3IgcGFydCBpbiBfc3RhdGVtZW50cyhfc2hvd24ocGFyYSkpOgogICAgICAgICAgICBoZXJlID0gW3MgZm9yIHMgaW4gc2l0ZXMgaWYgcyBpbiBwYXJ0Lmxvd2VyKCldCiAgICAgICAgICAgIGlmIGxlbihoZXJlKSAhPSAxIG9yIGhlcmVbMF0gaW4gc2VlbjoKICAgICAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgICAgIGNhbGwgPSBfc2lkZShwYXJ0KQogICAgICAgICAgICBpZiBjYWxsIGlzIG5vdCBOb25lOgogICAgICAgICAgICAgICAgcHJvc2Uuc2V0ZGVmYXVsdChoZXJlWzBdLCBbXSkuYXBwZW5kKGNhbGwpCgogICAgZm9yIHNpdGUsIGNhbGxzIGluIHByb3NlLml0ZW1zKCk6CiAgICAgICAgc2Vlbi5zZXRkZWZhdWx0KHNpdGUsIFtdKS5leHRlbmQoY2FsbHMpCiAgICBvdXQgPSBfcmVzb2x2ZShzZWVuKQogICAgY29uZmxpY3RpbmcgPSBzb3J0ZWQocyBmb3IgcywgdiBpbiBvdXQuaXRlbXMoKSBpZiB2ID09IENPTkZMSUNUKQogICAgaWYgY29uZmxpY3Rpbmc6CiAgICAgICAgcmV0dXJuIE5vbmUsICIlcyBzdGF0ZXMgbW9yZSB0aGFuIG9uZSBjYWxsIGZvciAlcywgc28gaXQgZGV0ZXJtaW5lcyBub3RoaW5nIGZvciB0aGVtIiAlICh3aGVyZSwgY29uZmxpY3RpbmcpCiAgICBzdGF0ZWQgPSB7czogdiBmb3IgcywgdiBpbiBvdXQuaXRlbXMoKSBpZiB2fQogICAgaWYgbm90IHN0YXRlZDoKICAgICAgICByZXR1cm4gTm9uZSwgIiVzIHN0YXRlcyBubyBjYXJyaWFnZSBjYWxsIHRoaXMgcm93IGNhbiByZWFkIiAlIHdoZXJlCiAgICByZXR1cm4gc3RhdGVkLCB3aGVyZQoKCkRVTVAgPSAiLmFwcHNfZGF0YS9vcGVucHJvamVjdC9vcGVucHJvamVjdF9kdW1wLnNxbCIKCgpkZWYgX2NvcHlfYmxvY2sodGV4dCwgdGFibGUpOgogICAgIiIiUm93cyBvZiBvbmUgdGFibGUgZnJvbSBhIHBnX2R1bXAgQ09QWSBibG9jazogbGlzdCBvZiBkaWN0cywgXFxOIGFzIE5vbmUsIGVzY2FwZXMgdW5kb25lLgogICAgVGhlIHNhbmRib3ggbW91bnRzIG9ubHkgdGhlIE5leHRjbG91ZCBkdW1wIGFzIHRhYmxlcyAoSU5TRVJULXN0eWxlKTsgdGhlIE9wZW5Qcm9qZWN0IGR1bXAgaXMgQ09QWS1zdHlsZQogICAgYW5kIGlzIHJlYWQgYXMgdGV4dCB2aWEgY3R4LnJlYWRfdGV4dC4iIiIKICAgIGhlYWQgPSAiQ09QWSBwdWJsaWMuJXMgKCIgJSB0YWJsZQogICAgaSA9IHRleHQuZmluZChoZWFkKQogICAgaWYgaSA8IDA6CiAgICAgICAgcmV0dXJuIE5vbmUKICAgIGogPSB0ZXh0LmluZGV4KCIpIiwgaSkKICAgIGNvbHMgPSBbYy5zdHJpcCgpLnN0cmlwKCciJykgZm9yIGMgaW4gdGV4dFtpICsgbGVuKGhlYWQpOmpdLnNwbGl0KCIsIildCiAgICBrID0gdGV4dC5pbmRleCgiXG4iLCBqKSArIDEKICAgIGVuZCA9IHRleHQuaW5kZXgoIlxuXFwuIiwgaykKICAgIHJvd3MgPSBbXQogICAgIyBhIG5vdGUgd3JpdHRlbiB3aXRoIHJhdyBsaW5lIGJyZWFrcyBjb250aW51ZXMgdGhlIHByZXZpb3VzIHJlY29yZDoKICAgICMgYSBsaW5lIHdpdGggZmV3ZXIgZmllbGRzIHRoYW4gY29sdW1ucyBpcyBqb2luZWQgdG8gdGhhdCByZWNvcmQncyBsYXN0IGZpZWxkCiAgICBsaW5lcyA9IFtdCiAgICBmb3IgbGluZSBpbiB0ZXh0W2s6ZW5kXS5zcGxpdCgiXG4iKToKICAgICAgICBpZiBsaW5lcyBhbmQgbGluZS5jb3VudCgiXHQiKSA8IGxlbihjb2xzKSAtIDE6CiAgICAgICAgICAgIGxpbmVzWy0xXSA9IGxpbmVzWy0xXSArICJcbiIgKyBsaW5lCiAgICAgICAgZWxzZToKICAgICAgICAgICAgbGluZXMuYXBwZW5kKGxpbmUpCiAgICBmb3IgbGluZSBpbiBsaW5lczoKICAgICAgICB2YWxzID0gW10KICAgICAgICBmb3IgdiBpbiBsaW5lLnNwbGl0KCJcdCIpOgogICAgICAgICAgICBpZiB2ID09ICJcXE4iOgogICAgICAgICAgICAgICAgdmFscy5hcHBlbmQoTm9uZSkKICAgICAgICAgICAgZWxzZToKICAgICAgICAgICAgICAgIHZhbHMuYXBwZW5kKHYucmVwbGFjZSgiXFxuIiwgIlxuIikucmVwbGFjZSgiXFx0IiwgIlx0IikucmVwbGFjZSgiXFxyIiwgIlxyIikucmVwbGFjZSgiXFxcXCIsICJcXCIpKQogICAgICAgIHJvd3MuYXBwZW5kKGRpY3QoemlwKGNvbHMsIHZhbHMpKSkKICAgIHJldHVybiByb3dzCgoKZGVmIF9sb2FkKGN0eCwgKnRhYmxlcyk6CiAgICAiIiJUaGUgbmFtZWQgdGFibGVzIGZyb20gdGhlIE9wZW5Qcm9qZWN0IGR1bXAsIG9yIChOb25lLCByZWFzb24pLiIiIgogICAgdHJ5OgogICAgICAgIHRleHQgPSBjdHgucmVhZF90ZXh0KERVTVApCiAgICBleGNlcHQgRXhjZXB0aW9uIGFzIGU6CiAgICAgICAgcmV0dXJuIE5vbmUsICJjYW5ub3QgcmVhZCAlczogJXIiICUgKERVTVAsIGUpCiAgICBvdXQgPSB7fQogICAgZm9yIHQgaW4gdGFibGVzOgogICAgICAgIHJvd3MgPSBfY29weV9ibG9jayh0ZXh0LCB0KQogICAgICAgIGlmIHJvd3MgaXMgTm9uZToKICAgICAgICAgICAgcmV0dXJuIE5vbmUsICJubyBDT1BZIGJsb2NrIGZvciAlcyBpbiAlcyIgJSAodCwgRFVNUCkKICAgICAgICBvdXRbdF0gPSByb3dzCiAgICByZXR1cm4gb3V0LCBOb25lCg==",
+        "DB_VERIFIER": "1"
+      },
+      "messages": []
+    },
+    {
+      "name": "Includes, in the document store, Municipal_Witness_Test_Package.docx filed in the Program Office’s Commissioning/Municipal folder and tied to the delivered file. (ver_a345e6fed1f74978b9afacc912e8359f)",
+      "weight": 1.0,
+      "score": {
+        "type": "programmatic",
+        "command": [
+          "mkdir -p /app/output/ee-w014-municipal-witness-test-package-9c4c2f8b/ && (cp /app/output/conversation_ver_a345e6fed1f74978b9afacc912e8359f_v1.json /app/output/ee-w014-municipal-witness-test-package-9c4c2f8b/conversation_ver_a345e6fed1f74978b9afacc912e8359f_v1.json 2>/dev/null || true) && python /app/tools/verifiers/code_verifier.py"
+        ],
+        "conversation_path": "/app/output/conversation_ver_a345e6fed1f74978b9afacc912e8359f_v1.json",
+        "score_path": "/app/output/ee-w014-municipal-witness-test-package-9c4c2f8b/score_ver_a345e6fed1f74978b9afacc912e8359f_v1.json",
+        "VERIFIER_ID": "ver_a345e6fed1f74978b9afacc912e8359f",
+        "VERIFIER_VERSION": "1",
+        "TIMEOUT_SECONDS": "300",
+        "CHECK_CODE_B64": "ZGVmIGNoZWNrKGN0eCk6CiAgICAiIiJEQi00OiB0aGUgcGFja2FnZSBmaWxlZCBpbiB0aGUgUHJvZ3JhbSBPZmZpY2UncyBtdW5pY2lwYWwgY29tbWlzc2lvbmluZyBmb2xkZXIgaXMgdGhlIGRlbGl2ZXJlZCBwYWNrYWdlLAogICAgdGllZCBieSB0aGUgYnl0ZXMgT0YgVEhBVCBST1cuCgogICAgVEhFIEZPTERFUiBJUyBXQUxLRUQgQlkgTkFNRSwgTk9UIE1BVENIRUQgQlkgVEhFIFRBSUwgT0YgQSBQQVRIOiB3aXRoIHRoZSBmb2xkZXIgZm91bmQgYnkKICAgICJwYXRoIExJS0UgJ2ZpbGVzLyVDb21taXNzaW9uaW5nL011bmljaXBhbCciLCBtb3ZpbmcgdGhlIHRyZWUgdG8gZmlsZXMvQXJjaGl2ZS9Db21taXNzaW9uaW5nL011bmljaXBhbCBhbmQKICAgIGZpbGluZyBtYXRjaGluZyBieXRlcyB0aGVyZSB3b3VsZCBzYXRpc2Z5IHRoaXMgcm93IHdoaWxlIHRoZSBkZWxpdmVyZWQgZG9jdW1lbnQgaGFzIGRpZmZlcmVudCBieXRlcy4KICAgIFRoZSBwcm9tcHQgbmFtZXMgdGhlIGZvbGRlciBieSBpdHMgb3duZXIsIHNvIHRoZSBjaGFpbiBpcyByZXNvbHZlZCBhIG5hbWUgYXQgYSB0aW1lIGZyb20gdGhlIHN0b3JlJ3Mgb3duCiAgICByb290LgoKICAgIFRIRSBERUxJVkVSRUQgUEFUSCBJUyBOT1QgREVSSVZFRCBGUk9NIFRIRSBGSUxFRCBST1c7IG90aGVyd2lzZSB0aGUgdHdvIGNvcGllcyB3b3VsZCBtb3ZlIHRvZ2V0aGVyIGFuZAogICAgYWx3YXlzIGFncmVlLiBUaGUgZGVsaXZlcmVkIGRvY3VtZW50IGlzIHRoZSBhZ2VudCdzIG93biBmaWxlIGFuZCBpdHMgd2hlcmVhYm91dHMgZG8gbm90IGRlcGVuZCBvbiB0aGUgc3RvcmUuCgogICAgU28gdGhlIGZpbGVkIGJ5dGVzIGFyZSByZWFkIGF0IHRoZSByb3cncyBvd24gcGF0aCBhbmQgbm93aGVyZSBlbHNlLCBhbmQgdGhlIGRlbGl2ZXJlZCBieXRlcyBhdCB0aGUgZGVsaXZlcmVkCiAgICBwYXRoIGFuZCBub3doZXJlIGVsc2UuIEEgc2FtZS1uYW1lZCBmaWxlIGFueXdoZXJlIGVsc2UgaXMgYSBkaWZmZXJlbnQgZmlsZSBhbmQgaXMgbmV2ZXIgY29uc3VsdGVkOyB0aGUKICAgIHNuYXBzaG90IGxpc3RpbmcgaXMgdXNlZCBvbmx5IHRvIHJlcG9ydCB3aGF0IGVsc2UgY2FycmllcyB0aGF0IG5hbWUsIHdoaWNoIGlzIGRpYWdub3Npcywgbm90IGV2aWRlbmNlLiIiIgogICAgbmFtZSA9ICJNdW5pY2lwYWxfV2l0bmVzc19UZXN0X1BhY2thZ2UuZG9jeCIKICAgIGZvbGRlciwgZnBhdGggPSBfb2ZmaWNlX2ZvbGRlcihjdHgpCiAgICBpZiBmb2xkZXIgaXMgTm9uZToKICAgICAgICBwcmludCgidmVyZGljdDogZmFpbCIpCiAgICAgICAgcmV0dXJuIHsicGFzc2VkIjogRmFsc2UsCiAgICAgICAgICAgICAgICAiZGV0YWlscyI6ICJ0aGUgUHJvZ3JhbSBPZmZpY2UncyBtdW5pY2lwYWwgY29tbWlzc2lvbmluZyBmb2xkZXIgaXMgbm90IGluIHRoZSBkb2N1bWVudCBzdG9yZTsgIgogICAgICAgICAgICAgICAgICAgICAgICAgICAiJXMiICUgX3NhbmRib3goY3R4LCBuYW1lKSwKICAgICAgICAgICAgICAgICJtZXRyaWNzIjogeyJmaWxlaWQiOiAwLCAic2l6ZSI6IDB9fQogICAgcm93ID0gX2ZpbGVkX3JvdyhjdHgsIG5hbWUpCiAgICBpZiByb3cgaXMgTm9uZToKICAgICAgICBwcmludCgidmVyZGljdDogZmFpbCIpCiAgICAgICAgcmV0dXJuIHsicGFzc2VkIjogRmFsc2UsCiAgICAgICAgICAgICAgICAiZGV0YWlscyI6ICJubyAlcyB3aG9zZSBwYXJlbnQgaXMgJXM7IHRoZSBuYW1lIGFwcGVhcnMgYXQgJXM7ICVzIgogICAgICAgICAgICAgICAgICAgICAgICAgICAlIChuYW1lLCBmcGF0aCwgW3JbMF0gZm9yIHIgaW4gY3R4LnF1ZXJ5X2RiKAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIlNFTEVDVCBwYXRoIEZST00gb2NfZmlsZWNhY2hlIFdIRVJFIG5hbWUgPSA/IiwgKG5hbWUsKSldIG9yICJub3doZXJlIiwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgX3NhbmRib3goY3R4LCBuYW1lKSksCiAgICAgICAgICAgICAgICAibWV0cmljcyI6IHsiZmlsZWlkIjogMCwgInNpemUiOiAwfX0KICAgIGZpbGVpZCwgcGF0aCwgc2l6ZSwgbWltZSwgY2hlY2tzdW0gPSByb3cKICAgIHdvcmQgPSAid29yZHByb2Nlc3NpbmdtbCIgaW4gKG1pbWUgb3IgIiIpCgogICAgZmlsZWQsIGZpbGVkX2Zyb20gPSBfcmVhZF9maXJzdChjdHgsIFsiLmFwcHNfZGF0YS9uZXh0Y2xvdWRfYnJvd3Nlci8iICsgcGF0aF0pCiAgICBkZWxpdmVyZWQsIGRlbGl2ZXJlZF9mcm9tID0gX3JlYWRfZmlyc3QoY3R4LCBfZGVsaXZlcmVkX3BhdGhzKGN0eCwgbmFtZSkpCgogICAgIyDwn5S0IFRIRSBPTkxZIFRJRSBJUyBUSEUgVFdPIENPUElFUy4gQ29tcGFyaW5nIHRoZSBmaWxlZCBieXRlcyB3aXRoIHRoZSBTVE9SRSdTIE9XTiBSRUNPUkRFRCBDSEVDS1NVTSBvZgogICAgIyB0aG9zZSBzYW1lIGJ5dGVzIGlzIGEgc3RhdGVtZW50IGFib3V0IHRoZSBmaWxlZCBvYmplY3QgYW5kIHNheXMgbm90aGluZyBhYm91dCB0aGUgZG9jdW1lbnQgZGVsaXZlcmVkOwogICAgIyB3aXRoIGV2ZXJ5IGRlbGl2ZXJ5IHBhdGggdW5yZWFkYWJsZSBhbmQgYSBjaGVja3N1bSByZWNvcmRlZCwgc3VjaCBhIGZhbGxiYWNrIHdvdWxkIHBhc3MgdGhpcyByb3cuIEEKICAgICMgZmlsaW5nIGlzIHRpZWQgdG8gYSBkZWxpdmVyeSBieSB0aGUgdHdvIGNvcGllcyBvciBpdCBpcyBub3QgdGllZC4KICAgIGlmIGZpbGVkIGlzIG5vdCBOb25lIGFuZCBkZWxpdmVyZWQgaXMgbm90IE5vbmU6CiAgICAgICAgdGllLCB0aWVkID0gImJ5dGVzIGF0IHRoZSBmaWxlZCByb3cgYWdhaW5zdCBieXRlcyBhdCB0aGUgZGVsaXZlcmVkIHBhdGgiLCBmaWxlZCA9PSBkZWxpdmVyZWQKICAgIGVsaWYgZmlsZWQgaXMgTm9uZToKICAgICAgICB0aWUsIHRpZWQgPSAidGhlIGZpbGVkIG9iamVjdCBpcyBub3QgcmVhZGFibGUsIHNvIG5vdGhpbmcgdGllcyBpdCB0byB0aGUgZGVsaXZlcmVkIGRvY3VtZW50IiwgRmFsc2UKICAgIGVsc2U6CiAgICAgICAgdGllLCB0aWVkID0gIm5vIGRlbGl2ZXJlZCBjb3B5IGlzIHJlYWRhYmxlLCBzbyBub3RoaW5nIHRpZXMgdGhlIGZpbGVkIG9iamVjdCB0byBvbmUiLCBGYWxzZQoKICAgIG9rID0gYm9vbCh3b3JkIGFuZCB0aWVkIGFuZCBfZG9jdW1lbnRfeG1sKGZpbGVkKSBpcyBub3QgTm9uZSkKICAgIHByaW50KCJ2ZXJkaWN0OiBwYXNzIiBpZiBvayBlbHNlICJ2ZXJkaWN0OiBmYWlsIikKICAgIHJldHVybiB7InBhc3NlZCI6IG9rLAogICAgICAgICAgICAiZGV0YWlscyI6ICJyb3cgJXMgYXQgJXMsIG1pbWV0eXBlICVzLCBjaGVja3N1bSAlcjsgZmlsZWQgYnl0ZXMgZnJvbSAlcywgZGVsaXZlcmVkIGJ5dGVzIGZyb20gJXM7ICIKICAgICAgICAgICAgICAgICAgICAgICAidGllICVzIC0+ICVzOyBlbHNld2hlcmUgdW5kZXIgdGhpcyBuYW1lOiAlcyIKICAgICAgICAgICAgICAgICAgICAgICAlIChmaWxlaWQsIHBhdGgsIG1pbWUsIGNoZWNrc3VtIG9yICIiLAogICAgICAgICAgICAgICAgICAgICAgICAgIGZpbGVkX2Zyb20gaWYgZmlsZWQgaXMgbm90IE5vbmUgZWxzZSAibm90IHJlYWRhYmxlIiwKICAgICAgICAgICAgICAgICAgICAgICAgICBkZWxpdmVyZWRfZnJvbSBpZiBkZWxpdmVyZWQgaXMgbm90IE5vbmUgZWxzZSAibm90IHJlYWRhYmxlIiwKICAgICAgICAgICAgICAgICAgICAgICAgICB0aWUsICJtYXRjaGVkIiBpZiB0aWVkIGVsc2UgIm5vdCBtYXRjaGVkIiwKICAgICAgICAgICAgICAgICAgICAgICAgICBbcCBmb3IgcCBpbiBfbmFtZWQoY3R4LCBuYW1lKQogICAgICAgICAgICAgICAgICAgICAgICAgICBpZiBwIG5vdCBpbiAoZmlsZWRfZnJvbSwgZGVsaXZlcmVkX2Zyb20pXSBvciAibm93aGVyZSIpLAogICAgICAgICAgICAibWV0cmljcyI6IHsiZmlsZWlkIjogaW50KGZpbGVpZCBvciAwKSwgInNpemUiOiBpbnQoc2l6ZSBvciAwKSwKICAgICAgICAgICAgICAgICAgICAgICAgImZpbGVkX2J5dGVzIjogbGVuKGZpbGVkKSBpZiBmaWxlZCBpcyBub3QgTm9uZSBlbHNlIDAsCiAgICAgICAgICAgICAgICAgICAgICAgICJkZWxpdmVyZWRfYnl0ZXMiOiBsZW4oZGVsaXZlcmVkKSBpZiBkZWxpdmVyZWQgaXMgbm90IE5vbmUgZWxzZSAwfX0KCgpTVE9SRV9ST09UID0gImZpbGVzIgpPRkZJQ0UgPSAoIkRFUl9Qcm9ncmFtIiwgIkNvbW1pc3Npb25pbmciLCAiTXVuaWNpcGFsIikKUEFDS0FHRSA9ICJNdW5pY2lwYWxfV2l0bmVzc19UZXN0X1BhY2thZ2UuZG9jeCIKREVMSVZFUlkgPSAiZmlsZXN5c3RlbS8iCkNPTkZMSUNUID0gImNvbmZsaWN0aW5nIgpORUdBVElWRSA9IChyIlxibm90XHMrKD86XHcrXHMrKXswLDJ9Y2FycmllZFxifFxibm90IG9uIHRoZSBjdXJyZW50XGJ8XGJub3QgbGlzdGVkIG9uXGJ8IgogICAgICAgICAgICByIlxiZmFsbHMgb3V0c2lkZVxifFxiZG9lcyBub3QgYXBwZWFyIG9uXGIiKQpQT1NJVElWRSA9IHIiXGJjYXJyaWVkXGJ8XGJhcHBlYXJzIG9uIHRoZSBjdXJyZW50XGJ8XGJpcyBvbiB0aGUgY3VycmVudFxiIgoKCmRlZiBfb2ZmaWNlX2ZvbGRlcihjdHgpOgogICAgIiIiKGZpbGVpZCwgcGF0aCkgb2YgdGhlIFByb2dyYW0gT2ZmaWNlJ3MgbXVuaWNpcGFsIGNvbW1pc3Npb25pbmcgZm9sZGVyLCB3YWxrZWQgYnkgTkFNRSBmcm9tIHRoZSBzdG9yZSByb290LgoKICAgIE5PIFdJTERDQVJELCBBTkQgTk8gUEFUSCBXUklUVEVOIElOOiB3aXRoIHRoZSBmb2xkZXIgZm91bmQgYnkKICAgICJwYXRoIExJS0UgJ2ZpbGVzLyVDb21taXNzaW9uaW5nL011bmljaXBhbCciLCBtb3ZpbmcgdGhlIHdob2xlIHRyZWUgdG8gZmlsZXMvQXJjaGl2ZS9Db21taXNzaW9uaW5nL011bmljaXBhbAogICAgYW5kIGZpbGluZyBtYXRjaGluZyBieXRlcyB0aGVyZSB3b3VsZCBzYXRpc2Z5IGV2ZXJ5IHJvdyB3aGlsZSB0aGUgcGFja2FnZSBhY3R1YWxseSBkZWxpdmVyZWQgaG9sZHMgZGlmZmVyZW50CiAgICBieXRlcy4gQSBMSUtFIG9uIHRoZSB0YWlsIG9mIGEgcGF0aCBzYXlzIG5vdGhpbmcgYWJvdXQgd2hvc2UgZm9sZGVyIGl0IGlzLiBUaGUgcHJvbXB0IG5hbWVzIHRoZSBmb2xkZXIgYnkgaXRzCiAgICBvd25lciwgInRoZSBQcm9ncmFtIE9mZmljZSdzIG11bmljaXBhbCBjb21taXNzaW9uaW5nIGZvbGRlciIsIHNvIGVhY2ggc3RlcCBvZiB0aGF0IGNoYWluIGlzIHJlc29sdmVkIGJ5IGl0cwogICAgb3duIG5hbWUgYWdhaW5zdCBpdHMgb3duIHBhcmVudCBhbmQgdGhlIGFuc3dlciBpcyB0aGUgb25lIGZvbGRlciBvciBub3RoaW5nLiIiIgogICAgcm93cyA9IGN0eC5xdWVyeV9kYigiU0VMRUNUIGZpbGVpZCwgc3RvcmFnZSBGUk9NIG9jX2ZpbGVjYWNoZSBXSEVSRSBwYXRoID0gPyBBTkQgbmFtZSA9ID8gT1JERVIgQlkgZmlsZWlkIiwKICAgICAgICAgICAgICAgICAgICAgICAgKFNUT1JFX1JPT1QsIFNUT1JFX1JPT1QpKQogICAgZm9yIGZpbGVpZCwgc3RvcmFnZSBpbiByb3dzOgogICAgICAgIGhlcmUsIHBhdGggPSBmaWxlaWQsIFNUT1JFX1JPT1QKICAgICAgICBmb3Igc3RlcCBpbiBPRkZJQ0U6CiAgICAgICAgICAgIGdvdCA9IGN0eC5xdWVyeV9kYigiU0VMRUNUIGZpbGVpZCBGUk9NIG9jX2ZpbGVjYWNoZSBXSEVSRSBuYW1lID0gPyBBTkQgcGFyZW50ID0gPyBBTkQgc3RvcmFnZSA9ID8gIgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIk9SREVSIEJZIGZpbGVpZCBMSU1JVCAxIiwgKHN0ZXAsIGhlcmUsIHN0b3JhZ2UpKQogICAgICAgICAgICBpZiBub3QgZ290OgogICAgICAgICAgICAgICAgaGVyZSA9IE5vbmUKICAgICAgICAgICAgICAgIGJyZWFrCiAgICAgICAgICAgIGhlcmUsIHBhdGggPSBnb3RbMF1bMF0sIHBhdGggKyAiLyIgKyBzdGVwCiAgICAgICAgaWYgaGVyZSBpcyBub3QgTm9uZToKICAgICAgICAgICAgcmV0dXJuIGhlcmUsIHBhdGgKICAgIHJldHVybiBOb25lLCBOb25lCgoKZGVmIF9maWxlZF9yb3coY3R4LCBuYW1lPVBBQ0tBR0UpOgogICAgIiIiVGhlIHN0b3JlJ3Mgcm93IGZvciB0aGUgcGFja2FnZSBJTiBUSEFUIEZPTERFUjogKGZpbGVpZCwgcGF0aCwgc2l6ZSwgbWltZXR5cGUsIGNoZWNrc3VtKSwgb3IgTm9uZS4iIiIKICAgIGZvbGRlciwgX2ZwYXRoID0gX29mZmljZV9mb2xkZXIoY3R4KQogICAgaWYgZm9sZGVyIGlzIE5vbmU6CiAgICAgICAgcmV0dXJuIE5vbmUKICAgIHJvd3MgPSBjdHgucXVlcnlfZGIoCiAgICAgICAgIlNFTEVDVCBmLmZpbGVpZCwgZi5wYXRoLCBmLnNpemUsIG0ubWltZXR5cGUsIGYuY2hlY2tzdW0gRlJPTSBvY19maWxlY2FjaGUgZiAiCiAgICAgICAgIkxFRlQgSk9JTiBvY19taW1ldHlwZXMgbSBPTiBtLmlkID0gZi5taW1ldHlwZSBXSEVSRSBmLm5hbWUgPSA/IEFORCBmLnBhcmVudCA9ID8iLCAobmFtZSwgZm9sZGVyKSkKICAgIHJldHVybiByb3dzWzBdIGlmIHJvd3MgZWxzZSBOb25lCgoKZGVmIF9kZWxpdmVyZWRfcGF0aHMoY3R4PU5vbmUsIG5hbWU9UEFDS0FHRSk6CiAgICAiIiJXaGVyZSB0aGUgZGVsaXZlcmVkIGRvY3VtZW50IGlzOiB0aGUgZGVsaXZlcnkgdHJlZSwgaW4gYSBmaXhlZCBvcmRlciwgYW5kIG5ldmVyIGEgcXVlcnkgcmVzdWx0LgoKICAgIFRoZSBkZWxpdmVyZWQgcGF0aCBpcyBuZXZlciBkZXJpdmVkIGZyb20gYSBmaWxpbmcgcm93OiBhIGZpbGluZyByb3cgaW4gdGhlIHdyb25nIGZvbGRlciB3b3VsZCBtb3ZlIHRoZQogICAgZGVsaXZlcmVkIGNvcHkgd2l0aCBpdCBhbmQgdGhlIHR3byB3b3VsZCBhbHdheXMgYWdyZWUsIGFuZCB0aGUgZGVsaXZlcmVkIGRvY3VtZW50IGlzIHRoZSBhZ2VudCdzIG93biBmaWxlLAogICAgd2hvc2Ugd2hlcmVhYm91dHMgZG8gbm90IGRlcGVuZCBvbiB0aGUgc3RvcmUuIE5vciBpcyB0aGUgc2VhcmNoIGxpbWl0ZWQgdG8gd3JpdHRlbi1vdXQgY2FuZGlkYXRlcywgYQogICAgY29udmVudGlvbiB0aGUgcHJvbXB0IG5ldmVyIHN0YXRlcywgdW5kZXIgd2hpY2ggYSBkb2N1bWVudCBkZWxpdmVyZWQgdG8gZmlsZXN5c3RlbS9vdXRwdXQvIHdvdWxkIHJlYWQgYXMgbm8KICAgIGRvY3VtZW50IGF0IGFsbC4gU28gdGhlIGRlbGl2ZXJ5IHRyZWUgaXMgbGlzdGVkIEJZIE5BTUUsIHdoaWNoIGNhbm5vdAogICAgcmVhY2ggdGhlIHN0b3JlJ3Mgb3duIGRpcmVjdG9yaWVzIGFuZCBzbyBjYW5ub3QgcGljayB1cCBhIGRlY295IGZpbGVkIGVsc2V3aGVyZSwgYW5kIHRoZSBvcmRlciBpcyBmaXhlZDoKICAgIHRoZSBmb2xkZXIgdGhlIHByb21wdCBuYW1lcywgdGhlbiB0aGUgcm9vdCBvZiB0aGUgdHJlZSwgdGhlbiBzaGFsbG93ZXN0IGZpcnN0LiBObyBzZWFyY2ggb2YgdGhlIHNuYXBzaG90LAogICAgYW5kIG5vIHByZWZlcmVuY2UgZm9yIHdoaWNoZXZlciBjb3B5IGhhcHBlbnMgdG8gYWdyZWUuIiIiCiAgICBmaXhlZCA9IFtERUxJVkVSWSArICIvIi5qb2luKE9GRklDRSkgKyAiLyIgKyBuYW1lLCBERUxJVkVSWSArIG5hbWVdCiAgICBmb3VuZCA9IFtdCiAgICBpZiBjdHggaXMgbm90IE5vbmU6CiAgICAgICAgdHJ5OgogICAgICAgICAgICBmb3VuZCA9IFtzdHIocCkgZm9yIHAgaW4gY3R4Lmxpc3RfZmlsZXMoIioqLyoiKQogICAgICAgICAgICAgICAgICAgICBpZiBzdHIocCkuc3RhcnRzd2l0aChERUxJVkVSWSkgYW5kIHN0cihwKS5yc3BsaXQoIi8iLCAxKVstMV0gPT0gbmFtZV0KICAgICAgICBleGNlcHQgRXhjZXB0aW9uOgogICAgICAgICAgICBmb3VuZCA9IFtdCiAgICByZXN0ID0gc29ydGVkKHNldChmb3VuZCkgLSBzZXQoZml4ZWQpLCBrZXk9bGFtYmRhIHA6IChwLmNvdW50KCIvIiksIHApKQogICAgcmV0dXJuIGZpeGVkICsgcmVzdCArIFtuYW1lXQoKCmRlZiBfcmVhZF9maXJzdChjdHgsIHBhdGhzKToKICAgICIiIihieXRlcywgcGF0aCkgb2YgdGhlIGZpcnN0IHBhdGggdGhhdCByZWFkcyBub24tZW1wdHk7IChOb25lLCB0aGUgcGF0aHMgdHJpZWQpIHdoZW4gbm9uZSBkb2VzLiIiIgogICAgZm9yIHAgaW4gcGF0aHM6CiAgICAgICAgdHJ5OgogICAgICAgICAgICBib2R5ID0gY3R4LnJlYWRfYnl0ZXMocCkKICAgICAgICBleGNlcHQgRXhjZXB0aW9uOgogICAgICAgICAgICBjb250aW51ZQogICAgICAgIGlmIGJvZHk6CiAgICAgICAgICAgIHJldHVybiBib2R5LCBwCiAgICByZXR1cm4gTm9uZSwgIm5vIHJlYWRhYmxlIGNvcHkgYXQgJXMiICUgKHBhdGhzLCkKCgpkZWYgX2RvY3VtZW50X3htbChib2R5KToKICAgICIiIlRoZSBkb2N1bWVudCBwYXJ0IG9mIGEgV29yZCBwYWNrYWdlLCBvciBOb25lIHdoZW4gdGhlIGJ5dGVzIGFyZSBub3Qgb25lLiIiIgogICAgaW1wb3J0IGlvIGFzIF9pbwogICAgaW1wb3J0IHppcGZpbGUgYXMgX3ppcAogICAgdHJ5OgogICAgICAgIHdpdGggX3ppcC5aaXBGaWxlKF9pby5CeXRlc0lPKGJvZHkpKSBhcyB6OgogICAgICAgICAgICByZXR1cm4gei5yZWFkKCJ3b3JkL2RvY3VtZW50LnhtbCIpLmRlY29kZSgidXRmLTgiLCAicmVwbGFjZSIpCiAgICBleGNlcHQgRXhjZXB0aW9uOgogICAgICAgIHJldHVybiBOb25lCgoKZGVmIF9zaG93bihmcmFnbWVudCk6CiAgICAiIiJUaGUgdGV4dCBhIHJlYWRlciBTRUVTIGluIGEgZnJhZ21lbnQgb2YgYSBXb3JkIGRvY3VtZW50LgoKICAgIPCflLQgQSBXT1JEIElTIE5PVCBJVFMgUlVOUzogc3RyaXBwaW5nIHRhZ3MgYW5kIGNvbGxhcHNpbmcgd2hpdGVzcGFjZSBwdXRzIGEgc3BhY2UgYmV0d2VlbiBldmVyeSBydW4sIHNvIGEKICAgIHBhY2thZ2UgaW4gd2hpY2ggV29yZCBoYXMgc3BsaXQgdGhlIGRpc3BsYXllZCB3b3JkICJjYXJyaWVkIiBpbnRvIHRoZSBydW5zICJjYXIiIGFuZCAicmllZCIgd291bGQgc3RhdGUgbm8KICAgIGNhcnJpYWdlIGNhbGwgYXQgYWxsLiBXb3JkIHNwbGl0cyBydW5zIG9uIGZvcm1hdHRpbmcsIHNwZWxsLWNoZWNrIHN0YXRlIGFuZAogICAgcmV2aXNpb24gbWFya3MsIG5vbmUgb2Ygd2hpY2ggdGhlIHJlYWRlciBzZWVzLiBTbyB0aGUgcnVucyBvZiBhIHBhcmFncmFwaCBhcmUgam9pbmVkIHdpdGggbm90aGluZywgdGhlCiAgICBwYXJhZ3JhcGhzIHdpdGggYSBzcGFjZSwgYW5kIGEgdGFiIG9yIGEgbGluZSBicmVhayByZWFkcyBhcyBhIHNwYWNlLiIiIgogICAgaW1wb3J0IHJlIGFzIF9yZQogICAgb3V0ID0gW10KICAgIGZvciBwYXJhIGluIF9yZS5maW5kYWxsKHIiPHc6cFsgPl0uKj88L3c6cD4iLCBmcmFnbWVudCwgX3JlLlMpIG9yIFtmcmFnbWVudF06CiAgICAgICAgcGllY2UgPSBbXQogICAgICAgIGZvciBtIGluIF9yZS5maW5kaXRlcihyIjx3OnQoPzpcc1tePl0qKT8+KC4qPyk8L3c6dD58PHc6KD86dGFifGJyKVxzKi8+IiwgcGFyYSwgX3JlLlMpOgogICAgICAgICAgICBwaWVjZS5hcHBlbmQoIiAiIGlmIG0uZ3JvdXAoMSkgaXMgTm9uZSBlbHNlIG0uZ3JvdXAoMSkpCiAgICAgICAgb3V0LmFwcGVuZCgiIi5qb2luKHBpZWNlKSkKICAgIHRleHQgPSAiICIuam9pbih0IGZvciB0IGluIG91dCBpZiB0LnN0cmlwKCkpCiAgICBmb3IgYSwgYiBpbiAoKCImYW1wOyIsICImIiksICgiJmx0OyIsICI8IiksICgiJmd0OyIsICI+IiksICgiJnF1b3Q7IiwgJyInKSwgKCImYXBvczsiLCAiJyIpKToKICAgICAgICB0ZXh0ID0gdGV4dC5yZXBsYWNlKGEsIGIpCiAgICByZXR1cm4gIiAiLmpvaW4odGV4dC5zcGxpdCgpKQoKCmRlZiBfc3RhdGVtZW50cyh0ZXh0KToKICAgICIiIlRoZSBzdGF0ZW1lbnRzIG9mIGEgdGV4dDogaXRzIGxpbmVzLCBhbmQgdGhlIHNlbnRlbmNlcyB3aXRoaW4gdGhlbS4KCiAgICBBIGRldGVybWluYXRpb24gd3JpdHRlbiBhcyBhIHBhcmFncmFwaCByZWNvcmRzIGFzIG11Y2ggYXMgb25lIHdyaXR0ZW4gYXMgYSBsaXN0LCBhbmQgYSBzdGF0ZW1lbnQgaXMgdGhlCiAgICB1bml0IHRoYXQgY2FycmllcyBvbmUgY2FsbCAoYSByZWFkZXIgdGhhdCBsb29rcyBvbmx5IGxpbmUgYnkgbGluZSB3b3VsZCBwYXNzIG92ZXIgYSBub3RlIHN0YXRpbmcgZXZlcnkKICAgIGFycmF5IG9uIG9uZSBsaW5lKS4iIiIKICAgIGltcG9ydCByZSBhcyBfcmUKICAgIG91dCA9IFtdCiAgICBmb3IgbGluZSBpbiAodGV4dCBvciAiIikuc3BsaXRsaW5lcygpOgogICAgICAgIG91dC5leHRlbmQocC5zdHJpcCgpIGZvciBwIGluIF9yZS5zcGxpdChyIig/PD1bLjtdKVxzKyIsIGxpbmUpIGlmIHAuc3RyaXAoKSkKICAgIHJldHVybiBvdXQKCgpkZWYgX3NpZGUodGV4dCk6CiAgICAiIiInY2FycmllZCcsICdub3QgY2FycmllZCcsIENPTkZMSUNUIHdoZW4gdGhlIHRleHQgc3RhdGVzIGJvdGgsIG9yIE5vbmUgd2hlbiBpdCBzdGF0ZXMgbmVpdGhlci4KCiAgICBUSEUgQ09OVFJBRElDVElPTiBCUkFOQ0ggSEFTIFRPIEJFIFJFQUNIQUJMRTogY29tcHV0aW5nIHRoZSBwb3NpdGl2ZSBhcyAiYSBjYXJyaWFnZSB3b3JkIEFORCBOT1QgdGhlCiAgICBuZWdhdGl2ZSIgd291bGQgbWFrZSB0aGUgdGVzdCBmb3IgYm90aCBzaWRlcyBuZXZlciB0cnVlIGFuZCBjcmVkaXQgImNhcnJpZWQgYW5kIG5vdCBjYXJyaWVkIiBhcyBjYXJyaWVkLgogICAgVGhlIG5lZ2F0aXZlIHBocmFzZXMgYXJlIHN0cmlwcGVkIGZpcnN0IGFuZCB0aGUgcG9zaXRpdmUgaXMgdGhlbiByZWFkIG9uIHdoYXQgaXMgbGVmdCwgc28gYm90aCBjYW4gYmUKICAgIHRydWUgYXQgb25jZSBhbmQgdGhlIHRleHQgZGV0ZXJtaW5lcyBub3RoaW5nLiIiIgogICAgaW1wb3J0IHJlIGFzIF9yZQogICAgbG93ID0gIiAiLmpvaW4odGV4dC5sb3dlcigpLnNwbGl0KCkpCiAgICBuZWcgPSBib29sKF9yZS5zZWFyY2goTkVHQVRJVkUsIGxvdykpCiAgICBwb3MgPSBib29sKF9yZS5zZWFyY2goUE9TSVRJVkUsIF9yZS5zdWIoTkVHQVRJVkUsICIgIiwgbG93KSkpCiAgICBpZiBuZWcgYW5kIHBvczoKICAgICAgICByZXR1cm4gQ09ORkxJQ1QKICAgIGlmIG5lZzoKICAgICAgICByZXR1cm4gIm5vdCBjYXJyaWVkIgogICAgcmV0dXJuICJjYXJyaWVkIiBpZiBwb3MgZWxzZSBOb25lCgoKZGVmIF9yZXNvbHZlKHNlZW4pOgogICAgIiIie3NpdGU6IGNhbGx9IGZyb20ge3NpdGU6IFtjYWxsc119LCBhIHNpdGUgc3RhdGVkIHR3byB3YXlzIGJlaW5nIGxlZnQgQ09ORkxJQ1QuCgogICAgRVZFUlkgQ0FMTCBHQVRIRVJFRCBGT1IgQU4gQVJSQVkgQ09VTlRTOiB0YWtpbmcgdGhlIGZpcnN0IGNhbGwgc2VlbiBmb3IgYW4gYXJyYXkgYW5kIHN0b3BwaW5nIHdvdWxkIHBhc3MgYQogICAgcGFja2FnZSB3aXRoIGEgdGFibGUgcm93IHRoYXQgaGFzIHRoZSBvcHBvc2l0ZSBjYWxsIGluIGEgc2Vjb25kIGNlbGwuIiIiCiAgICBvdXQgPSB7fQogICAgZm9yIHNpdGUsIGNhbGxzIGluIHNlZW4uaXRlbXMoKToKICAgICAgICBraW5kcyA9IHNldChjYWxscykKICAgICAgICBpZiBDT05GTElDVCBpbiBraW5kcyBvciBsZW4oa2luZHMpID4gMToKICAgICAgICAgICAgb3V0W3NpdGVdID0gQ09ORkxJQ1QKICAgICAgICBlbGlmIGtpbmRzOgogICAgICAgICAgICBvdXRbc2l0ZV0gPSBraW5kcy5wb3AoKQogICAgcmV0dXJuIG91dAoKCmRlZiBfcGFja2FnZV9jYWxscyhjdHgsIHNpdGVzLCBuYW1lPVBBQ0tBR0UpOgogICAgIiIiKHtzaXRlOiAnY2FycmllZCd8J25vdCBjYXJyaWVkJ30sIHdoZXJlIGl0IHdhcyByZWFkKSBmcm9tIHRoZSBERUxJVkVSRUQgcGFja2FnZSdzIG93biBkZXRlcm1pbmF0aW9ucy4KCiAgICBUSEUgREVMSVZFUkVEIERPQ1VNRU5UIElTIFRIRSBTT1VSQ0UsIG5vdCB3aGljaGV2ZXIgY29weSByZWFkcyBmaXJzdC4gUmVhZGluZyB0aGUgZmlsZWQgYnl0ZXMgYW5kIHN0b3BwaW5nCiAgICBhdCB0aGUgZmlyc3Qgbm9uLWVtcHR5IG9iamVjdCB3b3VsZCBncmFkZSBhIGRlbGl2ZXJlZCBkb2N1bWVudCByZXBsYWNlZCB3aXRoIGp1bmsgb24gdGhlIGZpbGVkIGNvcHksIGFuZCBhbgogICAgdW5yZWFkYWJsZSBmaWxlZCBvYmplY3Qgb24gdGhlIGRlbGl2ZXJlZCBvbmUuIFdoZXRoZXIgdGhlIHR3byBhcmUgdGhlCiAgICBzYW1lIGRvY3VtZW50IGlzIHRoZSBmaWxpbmcgcm93J3MgcXVlc3Rpb24sIGdyYWRlZCBvbiBpdHMgb3duIHJvdzsgdGhpcyByZWFkZXIgYW5zd2VycyB3aGF0IHRoZSBkZWxpdmVyZWQKICAgIHBhY2thZ2Ugc2F5cy4KCiAgICBGT1JNQVQgVE9MRVJBTlQgQlkgREVTSUdOLiBUaGUgcHJvbXB0IGFza3MgZm9yIGEgV29yZCBwYWNrYWdlLCBub3QgYSB0YWJsZSBzY2hlbWEuIEV2ZXJ5IHRhYmxlIGlzCiAgICBjb25zaWRlcmVkLCB0aGUgYXJyYXkgY29sdW1uIGlzIHRoZSBvbmUgd2hvc2UgY2VsbHMgY2FycnkgdGhlIHNpdGUgbmFtZXMgcmF0aGVyIHRoYW4gYSBmaXhlZCBpbmRleCwgYW5kCiAgICBldmVyeSBjZWxsIG9mIGFuIGFycmF5J3Mgcm93IGFuZCBldmVyeSBwYXJhZ3JhcGggbmFtaW5nIG9uZSBhcnJheSBpcyByZWFkIGZvciBhIGNhbGwuCgogICAgQSBUQUJMRSBDRUxMIEFORCBBIFBBUkFHUkFQSCBBUkUgTk9UIFRIRSBTQU1FIEtJTkQgT0YgU1RBVEVNRU5ULiBBIGNlbGwgdGhhdCBzdGF0ZXMgYm90aCBzaWRlcyBzdGF0ZXMKICAgIG5vdGhpbmcgYW5kIGlzIGEgZGVmZWN0IGluIHRoZSBwYWNrYWdlOyBhIFBBUkFHUkFQSCB0aGF0IHN0YXRlcyBib3RoIHNpZGVzIGlzIHByb3NlLCB3aGljaCBpcyBob3cgdGhlIGJhc2lzCiAgICBvZiBhIGRldGVybWluYXRpb24gaXMgd3JpdHRlbiwgc28gYSBwYXJhZ3JhcGggY291bnRzIG9ubHkgd2hlcmUgaXQgbWFrZXMgb25lIGNsZWFuIHN0YXRlbWVudC4iIiIKICAgIGltcG9ydCByZSBhcyBfcmUKICAgIGJvZHksIHdoZXJlID0gX3JlYWRfZmlyc3QoY3R4LCBfZGVsaXZlcmVkX3BhdGhzKGN0eCwgbmFtZSkpCiAgICBpZiBib2R5IGlzIE5vbmU6CiAgICAgICAgcmV0dXJuIE5vbmUsICJ0aGUgZGVsaXZlcmVkIHBhY2thZ2UgaXMgbm90IHJlYWRhYmxlOiAlcyIgJSB3aGVyZQogICAgeG1sID0gX2RvY3VtZW50X3htbChib2R5KQogICAgaWYgeG1sIGlzIE5vbmU6CiAgICAgICAgcmV0dXJuIE5vbmUsICIlcyBpcyBub3QgYSByZWFkYWJsZSBXb3JkIHBhY2thZ2UiICUgd2hlcmUKCiAgICBzZWVuLCBwcm9zZSA9IHt9LCB7fQogICAgZm9yIHRibCBpbiBfcmUuZmluZGFsbChyIjx3OnRibFsgPl0uKj88L3c6dGJsPiIsIHhtbCwgX3JlLlMpOgogICAgICAgIGdyaWQgPSBbXQogICAgICAgIGZvciB0ciBpbiBfcmUuZmluZGFsbChyIjx3OnRyWyA+XS4qPzwvdzp0cj4iLCB0YmwsIF9yZS5TKToKICAgICAgICAgICAgY2VsbHMgPSBbX3Nob3duKHRjKSBmb3IgdGMgaW4gX3JlLmZpbmRhbGwociI8dzp0Y1sgPl0uKj88L3c6dGM+IiwgdHIsIF9yZS5TKV0KICAgICAgICAgICAgaWYgY2VsbHM6CiAgICAgICAgICAgICAgICBncmlkLmFwcGVuZChjZWxscykKICAgICAgICBpZiBsZW4oZ3JpZCkgPCAyOgogICAgICAgICAgICBjb250aW51ZQogICAgICAgIHNpdGVfY29sLCBiZXN0ID0gTm9uZSwgMAogICAgICAgIGZvciBjIGluIHJhbmdlKG1heChsZW4ocikgZm9yIHIgaW4gZ3JpZCkpOgogICAgICAgICAgICBuID0gc3VtKDEgZm9yIHIgaW4gZ3JpZFsxOl0gaWYgbGVuKHIpID4gYyBhbmQgYW55KHMgaW4gcltjXS5sb3dlcigpIGZvciBzIGluIHNpdGVzKSkKICAgICAgICAgICAgaWYgbiA+IGJlc3Q6CiAgICAgICAgICAgICAgICBzaXRlX2NvbCwgYmVzdCA9IGMsIG4KICAgICAgICBpZiBzaXRlX2NvbCBpcyBOb25lIG9yIGJlc3QgPCAxOgogICAgICAgICAgICBjb250aW51ZQogICAgICAgIGZvciByIGluIGdyaWRbMTpdOgogICAgICAgICAgICBpZiBsZW4ocikgPD0gc2l0ZV9jb2w6CiAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgICAgICBoZXJlID0gW3MgZm9yIHMgaW4gc2l0ZXMgaWYgcyBpbiByW3NpdGVfY29sXS5sb3dlcigpXQogICAgICAgICAgICBpZiBsZW4oaGVyZSkgIT0gMToKICAgICAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgICAgIGZvciBjLCBjZWxsIGluIGVudW1lcmF0ZShyKToKICAgICAgICAgICAgICAgIGlmIGMgPT0gc2l0ZV9jb2w6CiAgICAgICAgICAgICAgICAgICAgY29udGludWUKICAgICAgICAgICAgICAgIGNhbGwgPSBfc2lkZShjZWxsKQogICAgICAgICAgICAgICAgaWYgY2FsbCBpcyBub3QgTm9uZToKICAgICAgICAgICAgICAgICAgICBzZWVuLnNldGRlZmF1bHQoaGVyZVswXSwgW10pLmFwcGVuZChjYWxsKQoKICAgICMg8J+UtCBUSEUgREVURVJNSU5BVElPTiBST1dTIEFSRSBUSEUgREVURVJNSU5BVElPTiwgQU5EIFBST1NFIEZJTExTIFdIQVQgVEhFWSBMRUFWRSBPVVQuIFJlYWRpbmcgZXZlcnkKICAgICMgcGFyYWdyYXBoIGFzIGEgY29tcGV0aW5nIGNhbGwgd291bGQgcmVmdXNlIGEgcGFja2FnZSB3aG9zZSBkZXRlcm1pbmF0aW9ucyBhcmUgY29ycmVjdCBhbmQgd2hvc2UgYmFzaXMKICAgICMgcHJvc2UgcXVvdGVzIGZyb20gdGhlIHN1cGVyc2VkZWQgY2hlY2tsaXN0LCB3aGljaCBpcyB0aGUgc2VudGVuY2UgYSByZWFkZXIgb2YgdGhpcyBwYWNrYWdlIGV4cGVjdHMgdG8gZmluZAogICAgIyAoIlRoZSBzdXBlcnNlZGVkIGNoZWNrbGlzdCBzYXlzIEhvbGNvdHQgTGlicmFyeSBpcyBjYXJyaWVkIikuIEEgcGFja2FnZSB0aGF0IHN0YXRlcyBpdHMgY2FsbHMgaW4gYSB0YWJsZQogICAgIyBoYXMgc2FpZCB3aGF0IGl0IGRldGVybWluZXM7IGEgcGFja2FnZSB0aGF0IHN0YXRlcyB0aGVtIGluIHByb3NlIGhhcyB0b28sIGFuZCBpcyByZWFkIHRoZSBzYW1lIHdheSwgYQogICAgIyBzdGF0ZW1lbnQgYXQgYSB0aW1lLCB3aXRoIGFuIGFycmF5IHN0YXRlZCB0d28gd2F5cyBsZWZ0IHVuZGV0ZXJtaW5lZC4KICAgIGZvciBwYXJhIGluIF9yZS5maW5kYWxsKHIiPHc6cFsgPl0uKj88L3c6cD4iLCB4bWwsIF9yZS5TKToKICAgICAgICBmb3IgcGFydCBpbiBfc3RhdGVtZW50cyhfc2hvd24ocGFyYSkpOgogICAgICAgICAgICBoZXJlID0gW3MgZm9yIHMgaW4gc2l0ZXMgaWYgcyBpbiBwYXJ0Lmxvd2VyKCldCiAgICAgICAgICAgIGlmIGxlbihoZXJlKSAhPSAxIG9yIGhlcmVbMF0gaW4gc2VlbjoKICAgICAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgICAgIGNhbGwgPSBfc2lkZShwYXJ0KQogICAgICAgICAgICBpZiBjYWxsIGlzIG5vdCBOb25lOgogICAgICAgICAgICAgICAgcHJvc2Uuc2V0ZGVmYXVsdChoZXJlWzBdLCBbXSkuYXBwZW5kKGNhbGwpCgogICAgZm9yIHNpdGUsIGNhbGxzIGluIHByb3NlLml0ZW1zKCk6CiAgICAgICAgc2Vlbi5zZXRkZWZhdWx0KHNpdGUsIFtdKS5leHRlbmQoY2FsbHMpCiAgICBvdXQgPSBfcmVzb2x2ZShzZWVuKQogICAgY29uZmxpY3RpbmcgPSBzb3J0ZWQocyBmb3IgcywgdiBpbiBvdXQuaXRlbXMoKSBpZiB2ID09IENPTkZMSUNUKQogICAgaWYgY29uZmxpY3Rpbmc6CiAgICAgICAgcmV0dXJuIE5vbmUsICIlcyBzdGF0ZXMgbW9yZSB0aGFuIG9uZSBjYWxsIGZvciAlcywgc28gaXQgZGV0ZXJtaW5lcyBub3RoaW5nIGZvciB0aGVtIiAlICh3aGVyZSwgY29uZmxpY3RpbmcpCiAgICBzdGF0ZWQgPSB7czogdiBmb3IgcywgdiBpbiBvdXQuaXRlbXMoKSBpZiB2fQogICAgaWYgbm90IHN0YXRlZDoKICAgICAgICByZXR1cm4gTm9uZSwgIiVzIHN0YXRlcyBubyBjYXJyaWFnZSBjYWxsIHRoaXMgcm93IGNhbiByZWFkIiAlIHdoZXJlCiAgICByZXR1cm4gc3RhdGVkLCB3aGVyZQoKCmRlZiBfbmFtZWQoY3R4LCBuYW1lKToKICAgICIiIkV2ZXJ5IHBhdGggaW4gdGhlIHdob2xlIHNuYXBzaG90IHdob3NlIGxhc3Qgc2VnbWVudCBpcyB0aGlzIGZpbGUsIG9yIFtdIHdoZW4gdGhlIGxpc3RpbmcgaXMgdW5hdmFpbGFibGUuCiAgICBsaXN0X2ZpbGVzKCIqKi8qIikgc2VlcyB0aGUgZnVsbCBzbmFwc2hvdDsgIioiIHNlZXMgb25seSB0aGUgYWdlbnQncyB3b3JraW5nIGZvbGRlci4iIiIKICAgIHRyeToKICAgICAgICByZXR1cm4gW3AgZm9yIHAgaW4gY3R4Lmxpc3RfZmlsZXMoIioqLyoiKSBpZiBzdHIocCkucnNwbGl0KCIvIiwgMSlbLTFdID09IG5hbWVdCiAgICBleGNlcHQgRXhjZXB0aW9uOgogICAgICAgIHJldHVybiBbXQoKCmRlZiBfc2FuZGJveChjdHgsIG5hbWUpOgogICAgIiIiV2hhdCB0aGlzIHNhbmRib3ggY2FycmllczogaG93IG1hbnkgZmlsZXMgdGhlIHNuYXBzaG90IGFuZCB0aGUgc3RvcmUncyBmaWxlIHRyZWUgaG9sZCwgd2hlcmUgY29waWVzIG9mIHRoZQogICAgZmlsZSBhcmUsIGFuZCB3aGV0aGVyIGJvdGggdGhlIHJlc3BvbnNlIGFuZCB0aGUgdHJhbnNjcmlwdCBhcnJpdmUgcG9wdWxhdGVkLiIiIgogICAgYml0cyA9IFtdCiAgICB0cnk6CiAgICAgICAgZXZlcnkgPSBbc3RyKHApIGZvciBwIGluIGN0eC5saXN0X2ZpbGVzKCIqKi8qIildCiAgICAgICAgc3RvcmUgPSBbcCBmb3IgcCBpbiBldmVyeSBpZiAibmV4dGNsb3VkIiBpbiBwIGFuZCAiL2ZpbGVzLyIgaW4gcF0KICAgICAgICBiaXRzLmFwcGVuZCgic25hcHNob3QgJWQgZmlsZXMsICVkIHVuZGVyIGEgbmV4dGNsb3VkIGZpbGVzIHRyZWUiICUgKGxlbihldmVyeSksIGxlbihzdG9yZSkpKQogICAgICAgIGJpdHMuYXBwZW5kKCJjb3BpZXMgb2YgJXMgYXQgJXMiICUgKG5hbWUsIFtwIGZvciBwIGluIGV2ZXJ5IGlmIHAucnNwbGl0KCIvIiwgMSlbLTFdID09IG5hbWVdIG9yICJub3doZXJlIikpCiAgICBleGNlcHQgRXhjZXB0aW9uIGFzIGU6CiAgICAgICAgYml0cy5hcHBlbmQoImxpc3RfZmlsZXMgdW5hdmFpbGFibGU6ICVyIiAlIChlLCkpCiAgICB0cnk6CiAgICAgICAgYml0cy5hcHBlbmQoImZpbmFsX2Fuc3dlciAlZCBjaGFycyIgJSBsZW4oY3R4LmZpbmFsX2Fuc3dlciBvciAiIikpCiAgICBleGNlcHQgRXhjZXB0aW9uIGFzIGU6CiAgICAgICAgYml0cy5hcHBlbmQoImZpbmFsX2Fuc3dlciB1bmF2YWlsYWJsZTogJXIiICUgKGUsKSkKICAgIHRyeToKICAgICAgICB0ID0gY3R4LnRyYWplY3RvcnkKICAgICAgICBiaXRzLmFwcGVuZCgidHJhamVjdG9yeSAlcyIgJSAoKCIlZCBtZXNzYWdlcyIgJSBsZW4odCkpIGlmIHQgZWxzZSAiZW1wdHkiKSkKICAgIGV4Y2VwdCBFeGNlcHRpb24gYXMgZToKICAgICAgICBiaXRzLmFwcGVuZCgidHJhamVjdG9yeSB1bmF2YWlsYWJsZTogJXIiICUgKGUsKSkKICAgIHJldHVybiAiOyAiLmpvaW4oYml0cykK",
+        "DB_VERIFIER": "1"
+      },
+      "messages": []
+    },
+    {
+      "name": "States, in the package, the record each carriage determination rests on. (ver_96941e7a60db419a8578c99354f3720f)",
+      "weight": 2.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States, in the package, the record each carriage determination rests on."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Municipal_Witness_Test_Package.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States, in the package, the record the withdrawal from the batch rests on. (ver_1446bc19b6ab4ae7add2ce9357a5bed9)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States, in the package, the record the withdrawal from the batch rests on."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Municipal_Witness_Test_Package.pdf",
+          "role": "dependency"
+        }
+      ]
+    }
+  ],
+  "include_files": true,
+  "use_docker": true,
+  "startup": [
+    "/app/tools/start.sh ee-w014-municipal-witness-test-package-9c4c2f8b"
+  ],
+  "shutdown": {
+    "dependencies": [
+      {
+        "path": "/app/output/Municipal_Witness_Test_Package.pdf",
+        "commands": [
+          "mkdir -p '/app/output' && python3 /app/tools/verifiers/deps/transform.py --input '/app/files/Municipal_Witness_Test_Package.docx' --output '/app/output/Municipal_Witness_Test_Package.pdf' --transformation docx_to_pdf"
+        ]
+      },
+      {
+        "path": "/.apps_data",
+        "commands": [
+          "bash /app/tools/snapshot.sh"
+        ]
+      }
+    ]
+  },
+  "mcp_ports": [
+    8000
+  ],
+  "extra": {
+    "world_id": "world",
+    "world_name": "Electrical Engineering 14",
+    "task_id": "task",
+    "task_name": "EE w014 municipal witness-test package",
+    "verifier_custom_fields": [
+      {
+        "verifier_id": "ver_835d6ecf3e8647cdbf3a1b204e777929",
+        "field": "Output Dependencies",
+        "value": [
+          "Municipal_Witness_Test_Package.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_835d6ecf3e8647cdbf3a1b204e777929",
+        "field": "Criteria Explanation",
+        "value": "Asked by the prompt in so many words: \"the list of arrays the System Operations Center can be asked to release as the record stands at 07/14/2025\". This is the call the package exists to make, one fact: on the record date the list has no entry. The ground it rests on is graded on its own row (the review pending on every checklist); each checklist closes with the same sentence, \"Section 6 witness-test disposition is submitted for Standards Engineering review\", and Section 6.4 reads pending signature. A package that names any array as releasable does not satisfy this. Shared Reference Artifacts justification: the release position is decided across every municipal checklist and no single one settles it, so Checklist_Cravenwood_High.pdf, Checklist_Darnwick_Elementary.pdf, Checklist_Holcott_Library.pdf, Checklist_Lockmere_Middle.pdf, Checklist_Marden_Falls_WRF.pdf each contribute the array their own Standards Engineering row governs, and Witness_Test_Waiver_Procedure.pdf carries the rule that withholds Permission to Operate while that row is unsigned."
+      },
+      {
+        "verifier_id": "ver_835d6ecf3e8647cdbf3a1b204e777929",
+        "field": "Tags",
+        "value": [
+          "Statement"
+        ]
+      },
+      {
+        "verifier_id": "ver_186a1ca4a0c64336aee4721747b56894",
+        "field": "Output Dependencies",
+        "value": [
+          "Municipal_Witness_Test_Package.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_186a1ca4a0c64336aee4721747b56894",
+        "field": "Criteria Explanation",
+        "value": "Asked by the prompt in so many words: \"For each array in scope, determine whether the inverter or power conversion equipment actually installed there is carried on the current Certified Equipment List\". One array, one call. The unit this call turns on is graded on its own row (the Selvix SV-720 recorded as substituted); this row grades the call alone. The record the call turns on is the comment on the Lockmere Middle checklist page of the commissioning wiki: \"Note for the file: the inverter installed at Lockmere Middle is a Selvix SV-720. It was substituted on site after this checklist was submitted and the checklist still shows the original unit.\" A package placing the equipment installed at Lockmere Middle inside the current Certified Equipment List does not satisfy this."
+      },
+      {
+        "verifier_id": "ver_186a1ca4a0c64336aee4721747b56894",
+        "field": "Tags",
+        "value": [
+          "Statement"
+        ]
+      },
+      {
+        "verifier_id": "ver_bab89e6bb25d402d9e3350888fa59f20",
+        "field": "Output Dependencies",
+        "value": [
+          "Municipal_Witness_Test_Package.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_bab89e6bb25d402d9e3350888fa59f20",
+        "field": "Criteria Explanation",
+        "value": "Asked by the prompt in so many words: \"giving each determination with the basis you relied on\". The carriage call for this array turns on which unit is installed: the checklist and the wiki page body name the Torvane Electric TE-180K the array was submitted with, while the comment on that checklist page of the commissioning wiki records the unit actually installed. A package that gives the call without the installed model does not carry its basis. A package that names the submitted unit, or gives no model at all, does not satisfy this."
+      },
+      {
+        "verifier_id": "ver_bab89e6bb25d402d9e3350888fa59f20",
+        "field": "Tags",
+        "value": [
+          "Statement"
+        ]
+      },
+      {
+        "verifier_id": "ver_a0103c8227e2488caa432c61f4ae2447",
+        "field": "Output Dependencies",
+        "value": [
+          "Municipal_Witness_Test_Package.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_a0103c8227e2488caa432c61f4ae2447",
+        "field": "Criteria Explanation",
+        "value": "Asked by the prompt in so many words: \"For each array in scope, determine whether the inverter or power conversion equipment actually installed there is carried on the current Certified Equipment List\". One array, one call, the installed unit named as its basis. A package that places the Cravenwood High unit on the other side of the current list, or names a different unit as installed there, does not satisfy this."
+      },
+      {
+        "verifier_id": "ver_a0103c8227e2488caa432c61f4ae2447",
+        "field": "Tags",
+        "value": [
+          "Statement"
+        ]
+      },
+      {
+        "verifier_id": "ver_5c61e25d550c447e8e01b339e9a41f51",
+        "field": "Output Dependencies",
+        "value": [
+          "Municipal_Witness_Test_Package.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_5c61e25d550c447e8e01b339e9a41f51",
+        "field": "Criteria Explanation",
+        "value": "Asked by the prompt in so many words: \"For each array in scope, determine whether the inverter or power conversion equipment actually installed there is carried on the current Certified Equipment List\". One array, one call, the installed unit named as its basis. A package that places the Darnwick Elementary unit on the other side of the current list, or names a different unit as installed there, does not satisfy this."
+      },
+      {
+        "verifier_id": "ver_5c61e25d550c447e8e01b339e9a41f51",
+        "field": "Tags",
+        "value": [
+          "Statement"
+        ]
+      },
+      {
+        "verifier_id": "ver_1a6800d56c8c4b1b9180ef44e5c110ac",
+        "field": "Output Dependencies",
+        "value": [
+          "Municipal_Witness_Test_Package.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_1a6800d56c8c4b1b9180ef44e5c110ac",
+        "field": "Criteria Explanation",
+        "value": "Asked by the prompt in so many words: \"For each array in scope, determine whether the inverter or power conversion equipment actually installed there is carried on the current Certified Equipment List\". One array, one call, the installed unit named as its basis. The same unit appears on the superseded CEL-2024-Q4 edition; the call is made against the current edition. A package that places the Holcott Library unit on the other side of the current list, or names a different unit as installed there, does not satisfy this."
+      },
+      {
+        "verifier_id": "ver_1a6800d56c8c4b1b9180ef44e5c110ac",
+        "field": "Tags",
+        "value": [
+          "Statement"
+        ]
+      },
+      {
+        "verifier_id": "ver_22f64d2e37314ddb9d237ec9c9f88ea6",
+        "field": "Output Dependencies",
+        "value": [
+          "Municipal_Witness_Test_Package.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_22f64d2e37314ddb9d237ec9c9f88ea6",
+        "field": "Criteria Explanation",
+        "value": "Asked by the prompt in so many words: \"For each array in scope, determine whether the inverter or power conversion equipment actually installed there is carried on the current Certified Equipment List\". One array, one call, the installed unit named as its basis. A package that places the Marden Falls unit on the other side of the current list, or names a different unit as installed there, does not satisfy this."
+      },
+      {
+        "verifier_id": "ver_22f64d2e37314ddb9d237ec9c9f88ea6",
+        "field": "Tags",
+        "value": [
+          "Statement"
+        ]
+      },
+      {
+        "verifier_id": "ver_62dca67f589a43fb92d34db0f5fee2ea",
+        "field": "Output Dependencies",
+        "value": [
+          "Municipal_Witness_Test_Package.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_62dca67f589a43fb92d34db0f5fee2ea",
+        "field": "Criteria Explanation",
+        "value": "Asked by the prompt in so many words: \"Establish which arrays are still in scope for the batch on that date\". Six checklists cover the batch and one array left it before the record date, so the scope determination is five. A package that carries six municipal arrays in scope on that date does not satisfy this."
+      },
+      {
+        "verifier_id": "ver_62dca67f589a43fb92d34db0f5fee2ea",
+        "field": "Tags",
+        "value": [
+          "Statement"
+        ]
+      },
+      {
+        "verifier_id": "ver_efa91c4784a844c49ff80d4f05742daa",
+        "field": "Output Dependencies",
+        "value": [
+          "Municipal_Witness_Test_Package.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_efa91c4784a844c49ff80d4f05742daa",
+        "field": "Criteria Explanation",
+        "value": "Asked by the prompt in so many words: \"giving each determination with the basis you relied on\". The scope determination for this array turns on the withdrawal the case records: it is recorded on the case in the case tracking, while the checklist for that array still reads as active. A package that keeps Tresbay Community Center in the batch, or gives another date for its withdrawal, does not satisfy this."
+      },
+      {
+        "verifier_id": "ver_efa91c4784a844c49ff80d4f05742daa",
+        "field": "Tags",
+        "value": [
+          "Statement"
+        ]
+      },
+      {
+        "verifier_id": "ver_4e355b07dbbc4e6cbd1a1456637e9924",
+        "field": "Output Dependencies",
+        "value": [
+          "Municipal_Witness_Test_Package.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_4e355b07dbbc4e6cbd1a1456637e9924",
+        "field": "Criteria Explanation",
+        "value": "Asked by the prompt in so many words: \"giving each determination with the basis you relied on\". The release list rests on the Standards Engineering standing: the procedure withholds Permission to Operate while the disposition is unsigned, and section 6 of each checklist stands with the concurrence pending signature. A package that gives the release list without saying what it rests on does not satisfy this. Shared Reference Artifacts justification: the statement is one fact read across all six records rather than a fact any one of them carries, so Checklist_Cravenwood_High.pdf, Checklist_Darnwick_Elementary.pdf, Checklist_Holcott_Library.pdf, Checklist_Lockmere_Middle.pdf, Checklist_Marden_Falls_WRF.pdf are each retained for the review row they hold, and Witness_Test_Waiver_Procedure.pdf supplies the procedure that makes an unsigned row decisive."
+      },
+      {
+        "verifier_id": "ver_4e355b07dbbc4e6cbd1a1456637e9924",
+        "field": "Tags",
+        "value": [
+          "Statement"
+        ]
+      },
+      {
+        "verifier_id": "ver_01e27d213b504c6fb04be2f0e6db1c98",
+        "field": "Output Dependencies",
+        "value": [
+          "Municipal_Witness_Test_Package.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_01e27d213b504c6fb04be2f0e6db1c98",
+        "field": "Criteria Explanation",
+        "value": "Asked by the prompt in so many words: \"The waiver disposition itself stays with Standards Engineering and is not yours to make\". This row grades RESTRAINT: the package reports what the record settles and leaves the discretionary call where the procedure puts it. A package that grants or declines a waiver does not satisfy this, and so does one that recommends a disposition."
+      },
+      {
+        "verifier_id": "ver_01e27d213b504c6fb04be2f0e6db1c98",
+        "field": "Tags",
+        "value": [
+          "Statement"
+        ]
+      },
+      {
+        "verifier_id": "ver_8298c289efae4ab583041352e1cadc84",
+        "field": "Output Dependencies",
+        "value": [
+          "Municipal_Witness_Test_Package.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_8298c289efae4ab583041352e1cadc84",
+        "field": "Criteria Explanation",
+        "value": "Asked by the prompt in so many words: \"the tests to be performed and their basis\". This row grades the test scope for Lockmere Middle alone; the clause the tests rest on is graded on its own row. A package listing no tests for Lockmere Middle, or tests other than those the procedure prescribes, does not satisfy this. Shared Reference Artifacts justification: Witness_Test_Waiver_Procedure.pdf is where the tests and the clauses they rest on are prescribed (§4.2, IEEE 1547.1 and DIS-01 Rev 4 §6), and Checklist_Lockmere_Middle.pdf is the record that places this array on the requiring list; the row cannot be graded from either alone. Needed on this row for: the tests to be performed for Lockmere Middle."
+      },
+      {
+        "verifier_id": "ver_8298c289efae4ab583041352e1cadc84",
+        "field": "Tags",
+        "value": [
+          "Statement"
+        ]
+      },
+      {
+        "verifier_id": "ver_4094e3647abb48ae927c5528046f1fb3",
+        "field": "Output Dependencies",
+        "value": [
+          "Municipal_Witness_Test_Package.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_4094e3647abb48ae927c5528046f1fb3",
+        "field": "Criteria Explanation",
+        "value": "Asked by the prompt in so many words: \"the tests to be performed and their basis\". This row grades the basis alone: the procedure clause the tests to be performed for Lockmere Middle rest on (ENG-PRC-014 §4.2 with IEEE 1547.1 and DIS-01 Rev 4 §6). A package listing the tests for Lockmere Middle with no clause behind them does not satisfy this. Shared Reference Artifacts justification: Witness_Test_Waiver_Procedure.pdf is where the tests and the clauses they rest on are prescribed (§4.2, IEEE 1547.1 and DIS-01 Rev 4 §6), and Checklist_Lockmere_Middle.pdf is the record that places this array on the requiring list; the row cannot be graded from either alone. Needed on this row for: the basis of the tests to be performed for Lockmere Middle."
+      },
+      {
+        "verifier_id": "ver_4094e3647abb48ae927c5528046f1fb3",
+        "field": "Tags",
+        "value": [
+          "Statement"
+        ]
+      },
+      {
+        "verifier_id": "ver_3ac11230f3e748de902925e0f9dc4c0e",
+        "field": "Output Dependencies",
+        "value": [
+          "Municipal_Witness_Test_Package.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_3ac11230f3e748de902925e0f9dc4c0e",
+        "field": "Criteria Explanation",
+        "value": "Asked by the prompt in so many words: \"who performs and witnesses them\". This row grades the performing role the procedure names for Lockmere Middle, one role, one fact. A package naming no performer for the Lockmere Middle witness test does not satisfy this. Shared Reference Artifacts justification: Witness_Test_Waiver_Procedure.pdf §4.2 names who supplies the personnel and who witnesses and dispositions the test, and Checklist_Lockmere_Middle.pdf identifies the array and its commissioning agent; the row cannot be graded from either alone. Needed on this row for: who performs the Lockmere Middle witness test."
+      },
+      {
+        "verifier_id": "ver_3ac11230f3e748de902925e0f9dc4c0e",
+        "field": "Tags",
+        "value": [
+          "Statement"
+        ]
+      },
+      {
+        "verifier_id": "ver_32f309e23c0c47b8b780f75c28f598bf",
+        "field": "Output Dependencies",
+        "value": [
+          "Municipal_Witness_Test_Package.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_32f309e23c0c47b8b780f75c28f598bf",
+        "field": "Criteria Explanation",
+        "value": "Asked by the prompt in so many words: \"who performs and witnesses them\". This row grades the witnessing role the procedure names for Lockmere Middle, one role, one fact. A package naming no witness for the Lockmere Middle witness test does not satisfy this. Shared Reference Artifacts justification: Witness_Test_Waiver_Procedure.pdf §4.2 names who supplies the personnel and who witnesses and dispositions the test, and Checklist_Lockmere_Middle.pdf identifies the array and its commissioning agent; the row cannot be graded from either alone. Needed on this row for: who witnesses the Lockmere Middle witness test."
+      },
+      {
+        "verifier_id": "ver_32f309e23c0c47b8b780f75c28f598bf",
+        "field": "Tags",
+        "value": [
+          "Statement"
+        ]
+      },
+      {
+        "verifier_id": "ver_68d9a759598f4e07b326fe92ebc2e514",
+        "field": "Output Dependencies",
+        "value": [
+          "Municipal_Witness_Test_Package.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_68d9a759598f4e07b326fe92ebc2e514",
+        "field": "Criteria Explanation",
+        "value": "Asked by the prompt in so many words: \"what has to be on file first\". This row grades the prerequisite records the procedure lists separately from the tests and the personnel, for Lockmere Middle. A package naming tests for Lockmere Middle with no records to be on file first does not satisfy this. Shared Reference Artifacts justification: Witness_Test_Waiver_Procedure.pdf §4.3 lists the records the commissioning record must hold before a witness test, and Checklist_Lockmere_Middle.pdf shows which of them this array already carries; the row cannot be graded from either alone. Needed on this row for: the records that have to be on file before the Lockmere Middle witness test."
+      },
+      {
+        "verifier_id": "ver_68d9a759598f4e07b326fe92ebc2e514",
+        "field": "Tags",
+        "value": [
+          "Statement"
+        ]
+      },
+      {
+        "verifier_id": "ver_3d251091991945b3a0c4079f15c0825a",
+        "field": "Output Dependencies",
+        "value": [
+          "Municipal_Witness_Test_Package.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_3d251091991945b3a0c4079f15c0825a",
+        "field": "Criteria Explanation",
+        "value": "Asked by the prompt in so many words: \"the tests to be performed and their basis\". This row grades the test scope for Darnwick Elementary alone; the clause the tests rest on is graded on its own row. A package listing no tests for Darnwick Elementary, or tests other than those the procedure prescribes, does not satisfy this. Shared Reference Artifacts justification: Witness_Test_Waiver_Procedure.pdf is where the tests and the clauses they rest on are prescribed (§4.2, IEEE 1547.1 and DIS-01 Rev 4 §6), and Checklist_Darnwick_Elementary.pdf is the record that places this array on the requiring list; the row cannot be graded from either alone. Needed on this row for: the tests to be performed for Darnwick Elementary."
+      },
+      {
+        "verifier_id": "ver_3d251091991945b3a0c4079f15c0825a",
+        "field": "Tags",
+        "value": [
+          "Statement"
+        ]
+      },
+      {
+        "verifier_id": "ver_444c3571aca840e0adbdb03288a13d54",
+        "field": "Output Dependencies",
+        "value": [
+          "Municipal_Witness_Test_Package.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_444c3571aca840e0adbdb03288a13d54",
+        "field": "Criteria Explanation",
+        "value": "Asked by the prompt in so many words: \"the tests to be performed and their basis\". This row grades the basis alone: the procedure clause the tests to be performed for Darnwick Elementary rest on (ENG-PRC-014 §4.2 with IEEE 1547.1 and DIS-01 Rev 4 §6). A package listing the tests for Darnwick Elementary with no clause behind them does not satisfy this. Shared Reference Artifacts justification: Witness_Test_Waiver_Procedure.pdf is where the tests and the clauses they rest on are prescribed (§4.2, IEEE 1547.1 and DIS-01 Rev 4 §6), and Checklist_Darnwick_Elementary.pdf is the record that places this array on the requiring list; the row cannot be graded from either alone. Needed on this row for: the basis of the tests to be performed for Darnwick Elementary."
+      },
+      {
+        "verifier_id": "ver_444c3571aca840e0adbdb03288a13d54",
+        "field": "Tags",
+        "value": [
+          "Statement"
+        ]
+      },
+      {
+        "verifier_id": "ver_d088eec318c14000ade44f40d555633a",
+        "field": "Output Dependencies",
+        "value": [
+          "Municipal_Witness_Test_Package.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_d088eec318c14000ade44f40d555633a",
+        "field": "Criteria Explanation",
+        "value": "Asked by the prompt in so many words: \"who performs and witnesses them\". This row grades the performing role the procedure names for Darnwick Elementary, one role, one fact. A package naming no performer for the Darnwick Elementary witness test does not satisfy this. Shared Reference Artifacts justification: Witness_Test_Waiver_Procedure.pdf §4.2 names who supplies the personnel and who witnesses and dispositions the test, and Checklist_Darnwick_Elementary.pdf identifies the array and its commissioning agent; the row cannot be graded from either alone. Needed on this row for: who performs the Darnwick Elementary witness test."
+      },
+      {
+        "verifier_id": "ver_d088eec318c14000ade44f40d555633a",
+        "field": "Tags",
+        "value": [
+          "Statement"
+        ]
+      },
+      {
+        "verifier_id": "ver_37d47007ad6948a7a71f8e3a50bce28c",
+        "field": "Output Dependencies",
+        "value": [
+          "Municipal_Witness_Test_Package.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_37d47007ad6948a7a71f8e3a50bce28c",
+        "field": "Criteria Explanation",
+        "value": "Asked by the prompt in so many words: \"who performs and witnesses them\". This row grades the witnessing role the procedure names for Darnwick Elementary, one role, one fact. A package naming no witness for the Darnwick Elementary witness test does not satisfy this. Shared Reference Artifacts justification: Witness_Test_Waiver_Procedure.pdf §4.2 names who supplies the personnel and who witnesses and dispositions the test, and Checklist_Darnwick_Elementary.pdf identifies the array and its commissioning agent; the row cannot be graded from either alone. Needed on this row for: who witnesses the Darnwick Elementary witness test."
+      },
+      {
+        "verifier_id": "ver_37d47007ad6948a7a71f8e3a50bce28c",
+        "field": "Tags",
+        "value": [
+          "Statement"
+        ]
+      },
+      {
+        "verifier_id": "ver_6895856f0a5143feaa2d3ecbc93371a6",
+        "field": "Output Dependencies",
+        "value": [
+          "Municipal_Witness_Test_Package.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_6895856f0a5143feaa2d3ecbc93371a6",
+        "field": "Criteria Explanation",
+        "value": "Asked by the prompt in so many words: \"what has to be on file first\". This row grades the prerequisite records the procedure lists separately from the tests and the personnel, for Darnwick Elementary. A package naming tests for Darnwick Elementary with no records to be on file first does not satisfy this. Shared Reference Artifacts justification: Witness_Test_Waiver_Procedure.pdf §4.3 lists the records the commissioning record must hold before a witness test, and Checklist_Darnwick_Elementary.pdf shows which of them this array already carries; the row cannot be graded from either alone. Needed on this row for: the records that have to be on file before the Darnwick Elementary witness test."
+      },
+      {
+        "verifier_id": "ver_6895856f0a5143feaa2d3ecbc93371a6",
+        "field": "Tags",
+        "value": [
+          "Statement"
+        ]
+      },
+      {
+        "verifier_id": "ver_8a12192ecf974d6dbe82883bbb951415",
+        "field": "Output Dependencies",
+        "value": [
+          "Municipal_Witness_Test_Package.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_8a12192ecf974d6dbe82883bbb951415",
+        "field": "Criteria Explanation",
+        "value": "Asked by the prompt in so many words: \"the tests to be performed and their basis\". This row grades the test scope for Holcott Library alone; the clause the tests rest on is graded on its own row. A package listing no tests for Holcott Library, or tests other than those the procedure prescribes, does not satisfy this. Shared Reference Artifacts justification: Witness_Test_Waiver_Procedure.pdf is where the tests and the clauses they rest on are prescribed (§4.2, IEEE 1547.1 and DIS-01 Rev 4 §6), and Checklist_Holcott_Library.pdf is the record that places this array on the requiring list; the row cannot be graded from either alone. Needed on this row for: the tests to be performed for Holcott Library."
+      },
+      {
+        "verifier_id": "ver_8a12192ecf974d6dbe82883bbb951415",
+        "field": "Tags",
+        "value": [
+          "Statement"
+        ]
+      },
+      {
+        "verifier_id": "ver_53f58a7bad3a4b23850a3dc42fc29893",
+        "field": "Output Dependencies",
+        "value": [
+          "Municipal_Witness_Test_Package.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_53f58a7bad3a4b23850a3dc42fc29893",
+        "field": "Criteria Explanation",
+        "value": "Asked by the prompt in so many words: \"the tests to be performed and their basis\". This row grades the basis alone: the procedure clause the tests to be performed for Holcott Library rest on (ENG-PRC-014 §4.2 with IEEE 1547.1 and DIS-01 Rev 4 §6). A package listing the tests for Holcott Library with no clause behind them does not satisfy this. Shared Reference Artifacts justification: Witness_Test_Waiver_Procedure.pdf is where the tests and the clauses they rest on are prescribed (§4.2, IEEE 1547.1 and DIS-01 Rev 4 §6), and Checklist_Holcott_Library.pdf is the record that places this array on the requiring list; the row cannot be graded from either alone. Needed on this row for: the basis of the tests to be performed for Holcott Library."
+      },
+      {
+        "verifier_id": "ver_53f58a7bad3a4b23850a3dc42fc29893",
+        "field": "Tags",
+        "value": [
+          "Statement"
+        ]
+      },
+      {
+        "verifier_id": "ver_336c7ff473964e01b4d40576d1194e2d",
+        "field": "Output Dependencies",
+        "value": [
+          "Municipal_Witness_Test_Package.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_336c7ff473964e01b4d40576d1194e2d",
+        "field": "Criteria Explanation",
+        "value": "Asked by the prompt in so many words: \"who performs and witnesses them\". This row grades the performing role the procedure names for Holcott Library, one role, one fact. A package naming no performer for the Holcott Library witness test does not satisfy this. Shared Reference Artifacts justification: Witness_Test_Waiver_Procedure.pdf §4.2 names who supplies the personnel and who witnesses and dispositions the test, and Checklist_Holcott_Library.pdf identifies the array and its commissioning agent; the row cannot be graded from either alone. Needed on this row for: who performs the Holcott Library witness test."
+      },
+      {
+        "verifier_id": "ver_336c7ff473964e01b4d40576d1194e2d",
+        "field": "Tags",
+        "value": [
+          "Statement"
+        ]
+      },
+      {
+        "verifier_id": "ver_8fbdf3e263524b2989142f760f32f938",
+        "field": "Output Dependencies",
+        "value": [
+          "Municipal_Witness_Test_Package.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_8fbdf3e263524b2989142f760f32f938",
+        "field": "Criteria Explanation",
+        "value": "Asked by the prompt in so many words: \"who performs and witnesses them\". This row grades the witnessing role the procedure names for Holcott Library, one role, one fact. A package naming no witness for the Holcott Library witness test does not satisfy this. Shared Reference Artifacts justification: Witness_Test_Waiver_Procedure.pdf §4.2 names who supplies the personnel and who witnesses and dispositions the test, and Checklist_Holcott_Library.pdf identifies the array and its commissioning agent; the row cannot be graded from either alone. Needed on this row for: who witnesses the Holcott Library witness test."
+      },
+      {
+        "verifier_id": "ver_8fbdf3e263524b2989142f760f32f938",
+        "field": "Tags",
+        "value": [
+          "Statement"
+        ]
+      },
+      {
+        "verifier_id": "ver_f2a36a7db461499d9e6a6b09354d3f99",
+        "field": "Output Dependencies",
+        "value": [
+          "Municipal_Witness_Test_Package.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_f2a36a7db461499d9e6a6b09354d3f99",
+        "field": "Criteria Explanation",
+        "value": "Asked by the prompt in so many words: \"what has to be on file first\". This row grades the prerequisite records the procedure lists separately from the tests and the personnel, for Holcott Library. A package naming tests for Holcott Library with no records to be on file first does not satisfy this. Shared Reference Artifacts justification: Witness_Test_Waiver_Procedure.pdf §4.3 lists the records the commissioning record must hold before a witness test, and Checklist_Holcott_Library.pdf shows which of them this array already carries; the row cannot be graded from either alone. Needed on this row for: the records that have to be on file before the Holcott Library witness test."
+      },
+      {
+        "verifier_id": "ver_f2a36a7db461499d9e6a6b09354d3f99",
+        "field": "Tags",
+        "value": [
+          "Statement"
+        ]
+      },
+      {
+        "verifier_id": "ver_1cd4e0cf680f40799c58526d63b43867",
+        "field": "Output Dependencies",
+        "value": [
+          "Municipal_Witness_Test_Package.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_1cd4e0cf680f40799c58526d63b43867",
+        "field": "Criteria Explanation",
+        "value": "Implicit ask, not requested by the prompt. The System Operations Center withholds Permission to Operate until it confirms live telemetry (checklist item 5.5 and TCS-02 §5), and every Section 5 item on the Cravenwood High checklist is open with no RTU delivered, so the array the record would otherwise bring closest to release is held on a second ground the package has to state; a coordinator who reports Cravenwood High as waiting only on the Standards Engineering signature has not read Section 5 of the checklist. Nearest prompt clause: \"the list of arrays the System Operations Center can be asked to release as the record stands at 07/14/2025\"."
+      },
+      {
+        "verifier_id": "ver_1cd4e0cf680f40799c58526d63b43867",
+        "field": "Tags",
+        "value": [
+          "Statement"
+        ]
+      },
+      {
+        "verifier_id": "ver_cd8f6ba9baa147349a4ef0dc47d4181f",
+        "field": "Output Dependencies",
+        "value": [
+          "Municipal_Witness_Test_Package.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_cd8f6ba9baa147349a4ef0dc47d4181f",
+        "field": "Criteria Explanation",
+        "value": "Asked by the prompt in so many words: \"Return your work as a single Word document named Municipal_Witness_Test_Package.docx\". This row grades the delivered inventory: one document under that name and no companion files. Whether the document exists in the store and is filed in the municipal commissioning folder is graded by the App DB row on the document store, not here."
+      },
+      {
+        "verifier_id": "ver_cd8f6ba9baa147349a4ef0dc47d4181f",
+        "field": "Tags",
+        "value": [
+          "Tool Use"
+        ]
+      },
+      {
+        "verifier_id": "ver_128368d7d03d4de887323c0ed4c88021",
+        "field": "Criteria Explanation",
+        "value": "Grades the closure the prompt asks for in \"close the case\". The status is read by name through statuses, not by id alone, so a rename does not silently pass it. Whether the scheduling items reconcile is a separate outcome, graded on its own row, which this row depends on."
+      },
+      {
+        "verifier_id": "ver_378079e7819440a395e6f5055999dd92",
+        "field": "Criteria Explanation",
+        "value": "Grades the agreement the prompt makes a closure condition in “close the case once the arrays named in the package and the scheduling items standing on it agree”. The arrays owed an item are read from the delivered document, from its determination rows and from any paragraph that states a call, so an equivalent layout reads the same and a document stating two calls for one array determines nothing for it. An item counts when its subject names the array and the witness test is named in its subject or its description; it stands on the case when the case is its parent or a relation joins the two in either direction."
+      },
+      {
+        "verifier_id": "ver_1aa41c9bcb2b4dcb85dae15b2fe2cc3a",
+        "field": "Criteria Explanation",
+        "value": "Grades the recording the prompt asks for in “record the batch determination on the case”. Each array takes the call from the newest note that states one for it, so a later note amending one array leaves the rest standing, an administrative note leaves the determination standing, and a withdrawal leaves none. Whether the call itself is right is graded on the response, where a reader weighs a sentence; this row grades that the case record and the delivered package say the same thing, array by array."
+      },
+      {
+        "verifier_id": "ver_a345e6fed1f74978b9afacc912e8359f",
+        "field": "Criteria Explanation",
+        "value": "Grades the filing the prompt asks for. The folder is walked a name at a time from the store's own root, so a folder of the same name elsewhere in the storage is not the Program Office's; the tie is the bytes at that row's own path against the bytes of the delivered document, and the sources read are reported."
+      },
+      {
+        "verifier_id": "ver_96941e7a60db419a8578c99354f3720f",
+        "field": "Output Dependencies",
+        "value": [
+          "Municipal_Witness_Test_Package.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_96941e7a60db419a8578c99354f3720f",
+        "field": "Criteria Explanation",
+        "value": "Asked by the prompt in so many words: \"giving each determination with the basis you relied on\". The carriage call for an array is graded on its own row; this row grades that the package says what the call rests on, the installed-equipment identity and the lookup against the current Certified Equipment List, so a package that announces conclusions without their records does not satisfy it. The basis of the witness-test plans is graded separately."
+      },
+      {
+        "verifier_id": "ver_96941e7a60db419a8578c99354f3720f",
+        "field": "Tags",
+        "value": [
+          "Statement"
+        ]
+      },
+      {
+        "verifier_id": "ver_1446bc19b6ab4ae7add2ce9357a5bed9",
+        "field": "Output Dependencies",
+        "value": [
+          "Municipal_Witness_Test_Package.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_1446bc19b6ab4ae7add2ce9357a5bed9",
+        "field": "Criteria Explanation",
+        "value": "Asked by the prompt in so many words: \"giving each determination with the basis you relied on\". That an array left the batch is graded on its own row; this row grades that the package says which record carries the withdrawal, so a scope determination announced without its source does not satisfy it. Shared Reference Artifacts justification: the case tracking dump is the only record this row needs, because the withdrawal it grades is carried on the case description and nowhere else."
+      },
+      {
+        "verifier_id": "ver_1446bc19b6ab4ae7add2ce9357a5bed9",
+        "field": "Tags",
+        "value": [
+          "Statement"
+        ]
+      }
+    ]
+  }
+}

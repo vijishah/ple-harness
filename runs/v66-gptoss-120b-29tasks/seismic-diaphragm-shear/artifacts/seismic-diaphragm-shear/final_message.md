@@ -1,0 +1,1 @@
+Design package for Building B seismic diaphragm and shear walls: selected ordinary precast shear wall system, base shear V=452 kips, diaphragm shear X=1.8866 kips/ft, Y=2.5155 kips/ft, wall forces 226.4 kips each, total cost $323,760 USD below cap.

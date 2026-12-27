@@ -1,0 +1,14 @@
+<STYLE_METADATA file="/tmp/tmp.j8kofp5dy9/Thelbridge_Verification_Memo_Item048_BlockB.docx">
+<style_metadata pages="1" paragraphs="2">
+  <page_background color="unset" displayed="false" />
+  <run_styles>
+    <style count="2" paragraph_style="Normal" bold="unset" color="inherited" size_pt="inherited" font_name="inherited" />
+  </run_styles>
+  <tables count="0" />
+  <links hyperlinks="0" cross_reference_fields="0" bookmarks="0">
+
+  </links>
+  <headers_footers count="0" />
+  <charts count="0" />
+</style_metadata>
+</STYLE_METADATA>

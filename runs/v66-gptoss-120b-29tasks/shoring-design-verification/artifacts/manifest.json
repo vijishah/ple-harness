@@ -1,0 +1,46 @@
+{
+  "format": 1,
+  "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+  "created": "2026-12-26T14:56:25Z",
+  "harness": {
+    "name": "ple-lean-staged-critic-v66",
+    "model_api": "openai-compatible/openai/gpt-oss-120b:floor",
+    "tree": "93443df4c9e1f436ba53c4ce47bcbfeee2f7e8ae599ac4ed998caf5d4a10196a",
+    "files": {
+      ".gitignore": "100644 fda3ba9bfb473fac576abce66431240652b74131",
+      "README.md": "100644 16c622341f5fc78a465dc8027803355fee4c27fd",
+      "requirements.txt": "100644 3c84b9c93fbbab84beeee39ffa9a1ae5c35dee54",
+      "serve.py": "100644 05973a9e923787b0320f7286a761d85207ec492a",
+      "serve.py.prev.bak": "100644 91a8bad58462d2cf9f073915e148ec99d3e6c6b5",
+      "serve.py.v66.bak": "100644 91a8bad58462d2cf9f073915e148ec99d3e6c6b5",
+      "submission.yaml": "100644 a29adab243b45886caa463273c183e719db74097",
+      "submission.yaml.bak_gemini": "100644 d31de380307aa391b73bdf7f785e179bd93844ad",
+      "taskbridge.py": "100644 26cc3d6cf8dbcaed859731ce9a6881f4ca8bfe40",
+      "worker.py": "100644 1d17b825c5e09eb1906db620f02c41f1bf5270f1",
+      "worker.py.bak_v4_pdf": "100644 1d17b825c5e09eb1906db620f02c41f1bf5270f1"
+    },
+    "commit": null,
+    "dirty": false
+  },
+  "tasks": {
+    "shoring-design-verification": {
+      "run": "shoring-design-verification",
+      "trial": "shoring-design-verification__TuryNAp",
+      "ended": "ok",
+      "reward": 0.0,
+      "tree": "93443df4c9e1f436ba53c4ce47bcbfeee2f7e8ae599ac4ed998caf5d4a10196a",
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "files": {
+        "filesystem/Thelbridge_Verification_Memo_Item048_BlockB.docx": "df1168b7a3bdf7cd7fd1d9cab073a905bffc0752",
+        "filesystem/Thelbridge_Verification_Memo_TEMPLATE_v2.docx": "ba1892f8e09f9bfc93146eb5e195b35b3d41ff83",
+        "filesystem/outputs/Thelbridge_Verification_Memo_Item048_BlockB.docx": "ba1892f8e09f9bfc93146eb5e195b35b3d41ff83",
+        "filesystem/stage/model_inputs.json": "a02e42cd62373ad8c3111203bc816a9b0bd17b5f",
+        "filesystem/submission.zip": "3496a5e3ca60afef6f649ab47bd5559de2d4d6cf",
+        "filesystem/test.txt": "30d74d258442c7c65512eafab474568dd706c430"
+      },
+      "final_message": "6074ac65efbfc62b38b1eb893ba12d782b5cca9e",
+      "deleted": [],
+      "skipped": []
+    }
+  }
+}

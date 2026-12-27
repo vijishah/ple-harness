@@ -1,0 +1,29 @@
+{
+ "files": {
+  "filesystem/constraint_register.csv": {
+   "bytes": 1532,
+   "mode": "644"
+  },
+  "filesystem/constraint_register.xlsx": {
+   "bytes": 5753,
+   "mode": "644"
+  },
+  "filesystem/outputs/Bramwick_Commons_Screen_Memo.docx": {
+   "bytes": 37772,
+   "mode": "644"
+  },
+  "filesystem/submission.zip": {
+   "bytes": 22,
+   "mode": "644"
+  },
+  "filesystem/tmp/ple_v65_tdsvz8wn/outputs/Bramwick_Commons_Screen_Memo.docx": {
+   "bytes": 37772,
+   "mode": "644"
+  }
+ },
+ "deleted": [],
+ "skipped": [],
+ "baseline": true,
+ "note": null,
+ "error": null
+}

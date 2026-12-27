@@ -1,0 +1,25 @@
+{
+ "files": {
+  "filesystem/constraint_register.csv": {
+   "bytes": 1159,
+   "mode": "644"
+  },
+  "filesystem/constraint_register.xlsx": {
+   "bytes": 5416,
+   "mode": "644"
+  },
+  "filesystem/outputs/Thelbridge_Verification_Memo_Item051_BlockC.docx": {
+   "bytes": 38029,
+   "mode": "644"
+  },
+  "filesystem/stage/solution.json": {
+   "bytes": 22,
+   "mode": "644"
+  }
+ },
+ "deleted": [],
+ "skipped": [],
+ "baseline": true,
+ "note": null,
+ "error": null
+}

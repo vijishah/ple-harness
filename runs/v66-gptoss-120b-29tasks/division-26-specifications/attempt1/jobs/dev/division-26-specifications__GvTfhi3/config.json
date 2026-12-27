@@ -1,0 +1,34 @@
+{
+    "task": {
+        "path": "/home/viji/ple/runs/v66-gptoss-120b-29tasks/division-26-specifications/tasks/division-26-specifications"
+    },
+    "trial_name": "division-26-specifications__GvTfhi3",
+    "trials_dir": "/home/viji/ple/runs/v66-gptoss-120b-29tasks/division-26-specifications/attempt1/jobs/dev",
+    "agent": {
+        "import_path": "kit.harbor_agent:ServeAgent",
+        "model_name": "openai-compatible/openai/gpt-oss-120b:floor",
+        "kwargs": {
+            "harness": "ple-lean-staged-critic-v66",
+            "image": "plebench-serve:61d1dbf0e7c152af",
+            "serve": "/opt/harness/venv/bin/python /opt/harness/src/serve.py",
+            "allow": [
+                "openrouter.ai:443"
+            ],
+            "exceptions": [],
+            "run": "c18fc2421253",
+            "deliverables": {
+                "division-26-specifications": [
+                    "/filesystem/final_batch4__electrical_task8_electrical_specs__blind/output/submission.zip"
+                ]
+            },
+            "env_file": "/home/viji/.cache/plebench/.kit/private_env/518467-3387e8570243/serve.env"
+        }
+    },
+    "environment": {
+        "import_path": "kit.harbor_docker:KitDockerEnvironment",
+        "extra_docker_compose": [
+            "/home/viji/ple/runs/v66-gptoss-120b-29tasks/division-26-specifications/attempt1/task-limits.yaml"
+        ]
+    },
+    "job_id": "eb4218c3-dbfb-4e1e-9288-56a51dd7c8e7"
+}

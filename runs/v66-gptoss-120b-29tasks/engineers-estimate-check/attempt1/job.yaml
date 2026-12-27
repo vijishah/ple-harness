@@ -1,0 +1,26 @@
+job_name: dev
+jobs_dir: /home/viji/ple/runs/v66-gptoss-120b-29tasks/engineers-estimate-check/attempt1/jobs
+n_concurrent_trials: 1
+environment:
+  import_path: kit.harbor_docker:KitDockerEnvironment
+  extra_docker_compose:
+  - /home/viji/ple/runs/v66-gptoss-120b-29tasks/engineers-estimate-check/attempt1/task-limits.yaml
+agents:
+- import_path: kit.harbor_agent:ServeAgent
+  model_name: openai-compatible/openai/gpt-oss-120b:floor
+  kwargs:
+    harness: ple-lean-staged-critic-v66
+    image: plebench-serve:29c98460d0d6917a
+    serve: /opt/harness/venv/bin/python /opt/harness/src/serve.py
+    allow:
+    - openrouter.ai:443
+    exceptions: []
+    run: 21a5559da645
+    deliverables:
+      engineers-estimate-check:
+      - /filesystem/
+      - /app/output/
+      - /app/tools/.apps_data/
+    env_file: /home/viji/.cache/plebench/.kit/private_env/224558-81dcf7c99bec/serve.env
+tasks:
+- path: /home/viji/ple/runs/v66-gptoss-120b-29tasks/engineers-estimate-check/tasks/engineers-estimate-check

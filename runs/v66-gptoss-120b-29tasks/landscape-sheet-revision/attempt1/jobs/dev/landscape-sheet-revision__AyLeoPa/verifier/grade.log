@@ -1,0 +1,20 @@
+{
+  "task_id": "task",
+  "judge_model": "openai/gpt-oss-120b",
+  "judge_backend": "openai",
+  "grading_method": "portable_weighted_rubric_equivalent",
+  "rubric_source": "verifiers[]",
+  "family": "weighted_rubric",
+  "score_key": "passed_score",
+  "score": 0.05194805194805195,
+  "passed_score": 0.05194805194805195,
+  "combined_score": 0.05194805194805195,
+  "weighted_points": 4.0,
+  "possible_weighted_points": 77.0,
+  "truncated": false,
+  "answer_truncated": false,
+  "candidate_chars": 3689,
+  "primary_score": 0.05194805194805195,
+  "reward": 0.05194805194805195,
+  "candidate": "output/ contract collection (3 file(s), world diffed in the container)"
+}

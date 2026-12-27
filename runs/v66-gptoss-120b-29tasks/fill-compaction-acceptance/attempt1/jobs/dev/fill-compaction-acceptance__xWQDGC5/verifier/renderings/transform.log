@@ -1,0 +1,10 @@
+== docx_to_pdf: /app/files/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.docx -> Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf
+== source VGhlbGJyaWRnZV9NYXRlcmlhbHNfQWNjZXB0YW5jZV9GaWxsX0NvbXBhY3Rpb25fMjAyNi0wNzA4LmRvY3g= for Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf
+OK: docx_to_pdf | /tmp/tmp.oU2Q6gcVWT/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.docx -> /logs/verifier/renderings/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf (58,526 bytes)
+== status 0 for Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf
+== docx_to_comments_and_changes: /app/files/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.docx -> Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708_comments.txt
+== source VGhlbGJyaWRnZV9NYXRlcmlhbHNfQWNjZXB0YW5jZV9GaWxsX0NvbXBhY3Rpb25fMjAyNi0wNzA4LmRvY3g= for Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708_comments.txt
+== status 0 for Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708_comments.txt
+/usr/local/lib/python3.13/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+  warnings.warn(
+OK: pdf_to_text | /logs/verifier/renderings/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf -> /logs/verifier/renderings/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf.txt (747 chars)

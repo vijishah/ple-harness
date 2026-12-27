@@ -1,0 +1,41 @@
+{
+  "format": 1,
+  "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+  "created": "2026-12-26T14:18:44Z",
+  "harness": {
+    "name": "ple-lean-staged-critic-v66",
+    "model_api": "openai-compatible/openai/gpt-oss-120b:floor",
+    "tree": "93443df4c9e1f436ba53c4ce47bcbfeee2f7e8ae599ac4ed998caf5d4a10196a",
+    "files": {
+      ".gitignore": "100644 fda3ba9bfb473fac576abce66431240652b74131",
+      "README.md": "100644 16c622341f5fc78a465dc8027803355fee4c27fd",
+      "requirements.txt": "100644 3c84b9c93fbbab84beeee39ffa9a1ae5c35dee54",
+      "serve.py": "100644 05973a9e923787b0320f7286a761d85207ec492a",
+      "serve.py.prev.bak": "100644 91a8bad58462d2cf9f073915e148ec99d3e6c6b5",
+      "serve.py.v66.bak": "100644 91a8bad58462d2cf9f073915e148ec99d3e6c6b5",
+      "submission.yaml": "100644 a29adab243b45886caa463273c183e719db74097",
+      "submission.yaml.bak_gemini": "100644 d31de380307aa391b73bdf7f785e179bd93844ad",
+      "taskbridge.py": "100644 26cc3d6cf8dbcaed859731ce9a6881f4ca8bfe40",
+      "worker.py": "100644 1d17b825c5e09eb1906db620f02c41f1bf5270f1",
+      "worker.py.bak_v4_pdf": "100644 1d17b825c5e09eb1906db620f02c41f1bf5270f1"
+    },
+    "commit": null,
+    "dirty": false
+  },
+  "tasks": {
+    "roof-deck-design": {
+      "run": "roof-deck-design",
+      "trial": "roof-deck-design__B4ZStqb",
+      "ended": "ok",
+      "reward": 0.042857,
+      "tree": "93443df4c9e1f436ba53c4ce47bcbfeee2f7e8ae599ac4ed998caf5d4a10196a",
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "files": {
+        "filesystem/final_batch4__structural_task7_roof_deck_design__blind/output/submission.zip": "5c3108d41492c4e103045f4318ff74e5192295bf"
+      },
+      "final_message": "5d49e55eb2f9bd19f38aa98d5fdd03991b3730aa",
+      "deleted": [],
+      "skipped": []
+    }
+  }
+}

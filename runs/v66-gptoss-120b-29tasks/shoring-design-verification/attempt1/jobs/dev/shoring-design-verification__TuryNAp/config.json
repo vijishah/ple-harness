@@ -1,0 +1,36 @@
+{
+    "task": {
+        "path": "/home/viji/ple/runs/v66-gptoss-120b-29tasks/shoring-design-verification/tasks/shoring-design-verification"
+    },
+    "trial_name": "shoring-design-verification__TuryNAp",
+    "trials_dir": "/home/viji/ple/runs/v66-gptoss-120b-29tasks/shoring-design-verification/attempt1/jobs/dev",
+    "agent": {
+        "import_path": "kit.harbor_agent:ServeAgent",
+        "model_name": "openai-compatible/openai/gpt-oss-120b:floor",
+        "kwargs": {
+            "harness": "ple-lean-staged-critic-v66",
+            "image": "plebench-serve:61d1dbf0e7c152af",
+            "serve": "/opt/harness/venv/bin/python /opt/harness/src/serve.py",
+            "allow": [
+                "openrouter.ai:443"
+            ],
+            "exceptions": [],
+            "run": "282992cae310",
+            "deliverables": {
+                "shoring-design-verification": [
+                    "/filesystem/",
+                    "/app/output/",
+                    "/app/tools/.apps_data/"
+                ]
+            },
+            "env_file": "/home/viji/.cache/plebench/.kit/private_env/637242-9cea03499d15/serve.env"
+        }
+    },
+    "environment": {
+        "import_path": "kit.harbor_docker:KitDockerEnvironment",
+        "extra_docker_compose": [
+            "/home/viji/ple/runs/v66-gptoss-120b-29tasks/shoring-design-verification/attempt1/task-limits.yaml"
+        ]
+    },
+    "job_id": "2b2b7510-7d64-48bf-ba7c-c351e0ef658e"
+}

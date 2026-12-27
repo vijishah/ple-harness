@@ -1,0 +1,34 @@
+{
+  "submission": "ple-lean-staged-critic-v66",
+  "model": "openai-compatible/openai/gpt-oss-120b:floor",
+  "score": 0.086538,
+  "complete": true,
+  "unmeasured": [],
+  "judge_model": "openai/gpt-oss-120b",
+  "date": "2026-12-26T07:39:42Z",
+  "submission_dir": "/home/viji/my-ple-harness",
+  "model_base_url": null,
+  "no_export": false,
+  "tasks_repo": "google/physical-engineerings-last-exam",
+  "tasks_revision": "a10b6d1b56534e2b029615b9df903e13d0a20ad7",
+  "tasks": [
+    {
+      "id": "fire-test-validation-memo",
+      "score": 0.086538,
+      "reward": 0.086538,
+      "measured": true,
+      "status": "ok",
+      "kind": "ok",
+      "seconds": 428,
+      "trial": "attempt1/jobs/dev/fire-test-validation-memo__8dLqJGa",
+      "tokens": {
+        "input": 2119918,
+        "cache": 1944096,
+        "output": 36913
+      },
+      "graded_by": "",
+      "artifact": "",
+      "claimed": null
+    }
+  ]
+}

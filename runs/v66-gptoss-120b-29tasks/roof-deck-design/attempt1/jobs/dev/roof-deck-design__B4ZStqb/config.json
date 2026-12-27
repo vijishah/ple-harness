@@ -1,0 +1,34 @@
+{
+    "task": {
+        "path": "/home/viji/ple/runs/v66-gptoss-120b-29tasks/roof-deck-design/tasks/roof-deck-design"
+    },
+    "trial_name": "roof-deck-design__B4ZStqb",
+    "trials_dir": "/home/viji/ple/runs/v66-gptoss-120b-29tasks/roof-deck-design/attempt1/jobs/dev",
+    "agent": {
+        "import_path": "kit.harbor_agent:ServeAgent",
+        "model_name": "openai-compatible/openai/gpt-oss-120b:floor",
+        "kwargs": {
+            "harness": "ple-lean-staged-critic-v66",
+            "image": "plebench-serve:61d1dbf0e7c152af",
+            "serve": "/opt/harness/venv/bin/python /opt/harness/src/serve.py",
+            "allow": [
+                "openrouter.ai:443"
+            ],
+            "exceptions": [],
+            "run": "38e5b43092e8",
+            "deliverables": {
+                "roof-deck-design": [
+                    "/filesystem/final_batch4__structural_task7_roof_deck_design__blind/output/submission.zip"
+                ]
+            },
+            "env_file": "/home/viji/.cache/plebench/.kit/private_env/624212-0512a49f279b/serve.env"
+        }
+    },
+    "environment": {
+        "import_path": "kit.harbor_docker:KitDockerEnvironment",
+        "extra_docker_compose": [
+            "/home/viji/ple/runs/v66-gptoss-120b-29tasks/roof-deck-design/attempt1/task-limits.yaml"
+        ]
+    },
+    "job_id": "513ca23a-954f-475b-9ec9-8b91c2c9c7dd"
+}

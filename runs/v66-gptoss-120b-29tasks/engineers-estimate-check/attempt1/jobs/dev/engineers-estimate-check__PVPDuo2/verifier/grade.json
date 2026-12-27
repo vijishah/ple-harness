@@ -1,0 +1,6 @@
+{
+  "task_id": "engineers-estimate-check",
+  "judge_model": "openai/gpt-oss-120b",
+  "reward": 0.0,
+  "candidate": "NOT DELIVERED -- no rendering of Memo_to_Callaway_2026-10-31.pdf.txt"
+}

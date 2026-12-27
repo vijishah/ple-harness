@@ -1,0 +1,188 @@
+{
+  "task_id": "task",
+  "judge_model": "openai/gpt-oss-120b",
+  "judge_backend": "openai",
+  "grading_method": "portable_weighted_rubric_equivalent",
+  "rubric_source": "rubrics[]",
+  "family": "rendered_rubric",
+  "score_key": "passed_score",
+  "score": 0.0,
+  "passed_score": 0.0,
+  "combined_score": 0.0,
+  "weighted_points": 0.0,
+  "possible_weighted_points": 39.0,
+  "grades": [
+    {
+      "index": 0,
+      "score": 0,
+      "passed": false,
+      "evidence": "No evidence of a statement withholding capacity confirmation pending feeder state was found in any provided artifact.",
+      "reason": "The required wording is absent; only a brief PDF text and comment file are present, neither containing the needed determination.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 1,
+      "score": 0,
+      "passed": false,
+      "evidence": "No evidence of a statement conditioning project‑sizing reliance on Distribution Planning confirmation was found.",
+      "reason": "The response content does not include the required referral language.",
+      "weight": 6.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 2,
+      "score": 0,
+      "passed": false,
+      "evidence": "No file named ALN-108_PreApplication_Response.docx was delivered; only a .pdf.txt and a comments file referencing a .docx were provided.",
+      "reason": "The criterion requires exactly one delivered Word document with that exact filename.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 3,
+      "score": 0.0,
+      "passed": false,
+      "evidence": "No additions or modifications are shown for a table named work_packages (or similar) in the db_diff.txt. The diff only lists changes to oc_appconfig, oc_calendars, oc_filecache, and oc_jobs tables, none of which contain a row with subject \"Respond to the Feeder ALN-108 pre-application request\" and a status named Closed.",
+      "reason": "The required work package row does not exist in the provided database changes.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 4,
+      "score": 0.0,
+      "passed": false,
+      "evidence": "The db_diff.txt does not include any changes to a journal or notes table for work package 44. No rows were added that record withholding confirmation of the available capacity figure.",
+      "reason": "No journal entry matching the criterion was added.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 5,
+      "score": 0.0,
+      "passed": false,
+      "evidence": "The db_diff.txt shows no new journal rows for work package 44 assigning a follow‑up action to Distribution Planning. No such entry is present in the diff.",
+      "reason": "The required follow‑up action journal entry is missing.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 6,
+      "score": 0.0,
+      "passed": false,
+      "evidence": "In oc_filecache only one row was modified (fileid 45, path \"appdata_ocrlstudio001/theming/global\") and one row deleted. No row was added for a file named \"ALN-108_PreApplication_Response.docx\" in a folder named Correspondence.",
+      "reason": "The response document was not recorded in the document store as required.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 7,
+      "score": 0,
+      "passed": false,
+      "evidence": "No statement identifying the DER Program Office as the issuer of the response was found.",
+      "reason": "The provided artifacts lack any attribution to the DER Program Office.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 8,
+      "score": 0,
+      "passed": false,
+      "evidence": "No statement requiring a full feeder‑level planning study was found.",
+      "reason": "The necessary condition and restriction language is missing from the delivered content.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 9,
+      "score": 0,
+      "passed": false,
+      "evidence": "No disposition to schedule a pre‑application dialogue meeting was found.",
+      "reason": "The response does not contain the required meeting scheduling statement.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 10,
+      "score": 0,
+      "passed": false,
+      "evidence": "No pending‑feasibility disposition was found in the artifacts.",
+      "reason": "The response does not consistently state that feasibility and reinforcement determinations remain pending.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 11,
+      "score": 0,
+      "passed": false,
+      "evidence": "No issuance date earlier than 08/15/2025 appears in any provided document.",
+      "reason": "The response does not include an issue date, so the timing requirement cannot be verified.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 12,
+      "score": 0,
+      "passed": false,
+      "evidence": "No supporting basis referencing DER Program records as of 07/14/2025 for each determination was found.",
+      "reason": "The artifacts lack citations or explanations linking determinations to the specified records.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 13,
+      "score": 0,
+      "passed": false,
+      "evidence": "No statement requesting a priority hosting‑capacity refresh citing RA‑2025‑07‑01 §3.7 was found.",
+      "reason": "The required request and citation are absent from the provided content.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    }
+  ],
+  "binding": [
+    {
+      "renderings": [
+        "ALN-108_PreApplication_Response.pdf",
+        "ALN-108_PreApplication_Response_comments.txt"
+      ],
+      "criteria": [
+        0,
+        1,
+        2,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "files": [
+        "FINAL_MESSAGE.md",
+        "ALN-108_PreApplication_Response.pdf.txt",
+        "ALN-108_PreApplication_Response_comments.txt"
+      ],
+      "chars": 445
+    },
+    {
+      "renderings": [
+        "db_diff.txt"
+      ],
+      "criteria": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "files": [
+        "FINAL_MESSAGE.md",
+        "db_diff.txt"
+      ],
+      "chars": 245900
+    }
+  ],
+  "candidate_chars": 246345,
+  "primary_score": 0.0,
+  "reward": 0.0,
+  "candidate": "3 vendor rendering text(s) + final message"
+}

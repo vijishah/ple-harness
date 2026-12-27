@@ -1,0 +1,11 @@
+{
+  "task_id": "foundation-strategy",
+  "judge_model": "openai/gpt-oss-120b",
+  "score_key": "combined_score",
+  "reward": 0.0015625,
+  "exec_status": "ok",
+  "valid": 1.0,
+  "judge_status": "ok",
+  "judge_calls": 1
+}
+paper score 0.025 -> /logs/verifier/grade.json

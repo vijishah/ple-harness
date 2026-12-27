@@ -1,0 +1,18 @@
+Skipping image OS validation for hb__46c6da8b0a1fe49a7fdcf6f7ba785b09: docker inspect returned 1
+Collecting main service artifacts
+Failed to download artifact '/filesystem/filesystem/field_eng__constructability_4d__blind/output/submission.zip' from service 'main' (best-effort)
+Traceback (most recent call last):
+  File "/home/viji/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/trial/artifact_handler.py", line 330, in _download_artifact
+    await source_env.service_download_file(
+  File "/home/viji/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/environments/docker/docker.py", line 1052, in service_download_file
+    await self.download_file(source_path, target_path)
+  File "/home/viji/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/environments/docker/docker.py", line 1037, in download_file
+    await self._platform.download_file(source_path, target_path)
+  File "/home/viji/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/environments/docker/docker_unix.py", line 185, in download_file
+    await self._env._run_docker_compose_command(
+  File "/home/viji/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/environments/docker/docker.py", line 656, in _run_docker_compose_command
+    raise RuntimeError(
+RuntimeError: Docker compose command failed for environment frame-extension-method. Command: docker compose --project-name frame-extension-method__l58d9oq__env --project-directory /home/viji/ple/runs/v66-gptoss-120b-29tasks/frame-extension-method/tasks/frame-extension-method/environment -f /tmp/tmpa0sgkgqa/frame-extension-method__L58d9oQ__env-docker-compose-resources.json -f /home/viji/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/environments/docker/docker-compose-build.yaml -f /home/viji/ple/runs/v66-gptoss-120b-29tasks/frame-extension-method/attempt1/task-limits.yaml -f /tmp/tmpad_9o1q4/docker-compose-environment.json -f /tmp/tmppplkmr8s/docker-compose-mounts.json -f /home/viji/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/environments/docker/docker-compose-egress-control.yaml -f /home/viji/ple/kit/compose/docker-compose-egress-gost.yaml -f /tmp/tmp1er3b1jk/docker-compose-egress-control-services.json cp main:/filesystem/filesystem/field_eng__constructability_4d__blind/output/submission.zip /home/viji/ple/runs/v66-gptoss-120b-29tasks/frame-extension-method/attempt1/jobs/dev/frame-extension-method__L58d9oQ/artifacts/filesystem/filesystem/field_eng__constructability_4d__blind/output/submission.zip. Return code: 1. Stdout:  frame-extension-method__l58d9oq__env-main-1 copy frame-extension-method__l58d9oq__env-main-1:/filesystem/filesystem/field_eng__constructability_4d__blind/output/submission.zip to /home/viji/ple/runs/v66-gptoss-120b-29tasks/frame-extension-method/attempt1/jobs/dev/frame-extension-method__L58d9oQ/artifacts/filesystem/filesystem/field_eng__constructability_4d__blind/output/submission.zip Copying
+Error response from daemon: Could not find the file /filesystem/filesystem/field_eng__constructability_4d__blind/output/submission.zip in container 747f99d049e40c3fbf8096b94cc5ed4a9e67bfc9d386f99afb3bbcb1c0298da7
+. Stderr: None. 
+Skipping image OS validation for hb__de6d6014b8b39f28a529c92d7cc9b0ec: docker inspect returned 1

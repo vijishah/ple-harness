@@ -1,0 +1,73 @@
+To: Lena Kovalchuk – System Operations Center
+From: [Your Name], P.E., DER Program Engineer
+Date: 07 July 2025
+Subject: Permission-to-Operate (PTO) Determination 
+for Corwyn Office Complex PV (Project 
+PXA-2023-0629) – Target Date 08 April 2025
+Executive Summary
+All governing documents that are active as of 07 July 2025 have been 
+reviewed for the Corwyn Office Complex PV project (PXA-2023-0629). No 
+outstanding, superseded, or conflicting items remain that would prevent the 
+issuance of a Permission to Operate on the requested date of 08 April 2025. 
+Conclusion: PTO can be issued on 08 April 2025.
+Scope of Review
+
+Interconnection & ISA
+
+Commissioning
+
+Equipment & Schedules
+
+Correspondence / Requests
+
+Regulatory & Standards Holds
+
+System Impact & Study
+
+Other Governing Docs
+Key Findings & Basis for Determination
+
+ISA Agreement – Executed agreement and summary signed; no pending 
+amendments.
+
+Commissioning Checklist – All items marked Pass; no pending items.
+
+Certificate of Conformance – Vexlar certificate signed for installed 
+inverter model.
+
+Witness Test Record – Successful functional test within design limits.
+
+Equipment Schedules – Tags, locations, ratings match as-built.
+
+PTO Request – Formal request on file, routed to System Ops.
+
+Hold Lists – Searches of Abnormality, Standards Conflict, and Existing 
+DER Register returned zero rows for Corwyn.
+
+Queue Status – Active Queue Report shows status ‘Ready – No Holds’.
+
+
+Regulatory Standards – DIS-01 Rev4 and DPS-07 Rev2 are current; no 
+site-specific deviations.
+
+System Impact Study – No pending conditions; study completed 15 Oct 
+2024.
+Outstanding Items – None
+No outstanding items remain that would block PTO.
+Recommendations & Next Steps
+
+Issue PTO – Approve the Permission to Operate for 08 April 2025.
+
+Record the Decision – Log the approval in the DER Program Backlog 
+Review project as a Work Package titled ‘Corwyn Office Complex – PTO 
+Approval 08-Apr-2025’ and assign to Lena Kovalchuk for final sign-off.
+
+Monitor for New Submissions – If any amendment, hold, or regulatory 
+notice is received before the PTO date, re-evaluate immediately.
+
+Close Out – After PTO issuance, update the project status to ‘PTO Issued’ 
+in the DER Program queue and close the work package.
+Prepared by:
+[Your Name], P.E., DER Program Engineer – System Operations
+Approved by:
+Lena Kovalchuk – System Operations Center

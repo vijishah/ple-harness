@@ -1,0 +1,41 @@
+{
+ "files": {
+  "filesystem/CFDME-2025-041_resolution_note_revA.docx": {
+   "bytes": 37539,
+   "mode": "644"
+  },
+  "filesystem/constraint_register.csv": {
+   "bytes": 11838,
+   "mode": "644"
+  },
+  "filesystem/constraint_register.xlsx": {
+   "bytes": 8484,
+   "mode": "644"
+  },
+  "filesystem/outputs/CFDME-2025-041_resolution_note_final.docx": {
+   "bytes": 36627,
+   "mode": "644"
+  },
+  "filesystem/outputs/CFDME-2025-041_resolution_note_revA.docx": {
+   "bytes": 36667,
+   "mode": "644"
+  },
+  "filesystem/outputs/CFDME-2025-041_resolution_note_revB.docx": {
+   "bytes": 37538,
+   "mode": "644"
+  },
+  "filesystem/submission.zip": {
+   "bytes": 22,
+   "mode": "644"
+  },
+  "filesystem/tmp/ple_v65_grj0aaor/outputs/CFDME-2025-041_resolution_note_final.docx": {
+   "bytes": 36676,
+   "mode": "644"
+  }
+ },
+ "deleted": [],
+ "skipped": [],
+ "baseline": true,
+ "note": null,
+ "error": null
+}

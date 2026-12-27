@@ -1,0 +1,1 @@
+Provided a self-contained Python script that builds the full IFC4 model of the data hall with 128 racks, columns, CRAHs, PDUs, sprinklers, and routes three overhead services (cable tray, busway, chilled water) while satisfying all code constraints. The script writes the IFC file (default outputs/model.ifc) and a diagnostics JSON for verification.

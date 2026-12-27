@@ -1,0 +1,174 @@
+{
+  "task_id": "task",
+  "judge_model": "openai/gpt-oss-120b",
+  "judge_backend": "openai",
+  "grading_method": "portable_weighted_rubric_equivalent",
+  "rubric_source": "rubrics[]",
+  "family": "rendered_rubric",
+  "score_key": "passed_score",
+  "score": 0.024390243902439025,
+  "passed_score": 0.024390243902439025,
+  "combined_score": 0.024390243902439025,
+  "weighted_points": 2.0,
+  "possible_weighted_points": 82.0,
+  "grades": [
+    {
+      "index": 0,
+      "score": 0,
+      "passed": false,
+      "evidence": "\"Cell size dx = 0.5 m\" (found in CFDME-2025-041_resolution_note_revA.pdf) does not state a 0.125 m fire‑region cell edge length.",
+      "reason": "The required statement of a 0.125 m representative fire‑region cell edge length is absent and the provided cell size is 0.5 m.",
+      "weight": 7.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 1,
+      "score": 0,
+      "passed": false,
+      "evidence": "\"Plume characteristic length D* = 3.76 m\" (in the PDF) does not state the required 3.74 m diameter.",
+      "reason": "The document gives 3.76 m instead of the specified 3.74 m plume characteristic diameter.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 2,
+      "score": 0,
+      "passed": false,
+      "evidence": "\"Plume resolution index (D*/dx) = 7.5 ... Required band for D*/dx is 5–10; the value lies within the band (PASS)\" (PDF).",
+      "reason": "The criterion requires stating that the band is NOT met, but the note asserts the band is met.",
+      "weight": 7.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 3,
+      "score": 0,
+      "passed": false,
+      "evidence": "\"Resolution acceptance rests on two criteria ... (1) Plume resolution index ... and (2) Pope resolved‑TKE fraction ≥ 80 % (reported 84 %). Both criteria are satisfied...\" (PDF).",
+      "reason": "The note says acceptance rests on two criteria, not solely on the resolved‑TKE criterion.",
+      "weight": 9.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 4,
+      "score": 0,
+      "passed": false,
+      "evidence": "\"Both criteria are satisfied, so no further decision from Marguerite is required.\" (PDF).",
+      "reason": "The statement concerns both criteria; the criterion specifically requires noting that resting on ONE criterion requires no escalation, which is not asserted.",
+      "weight": 8.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 5,
+      "score": 0,
+      "passed": false,
+      "evidence": "The PDF contains no mention of the fire‑source refinement zone radius or height.",
+      "reason": "The required claim that the files record neither radius nor height is missing.",
+      "weight": 8.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 6,
+      "score": 1,
+      "passed": true,
+      "evidence": "\"Ambient values used for the D* calculation are the standard sea‑level values (ρ = 1.204 kg/m³, T = 293.15 K).\" (PDF) and \"Site‑specific ambient data ... show temperatures 24–35 °C\" (PDF).",
+      "reason": "The note explicitly states that the ambient density and temperature are reference‑atmosphere values, not the site design ambient.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 7,
+      "score": 0,
+      "passed": false,
+      "evidence": "The PDF does not state that a plume characteristic diameter at site conditions cannot be evaluated from the server files.",
+      "reason": "The required statement is missing.",
+      "weight": 6.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 8,
+      "score": 0,
+      "passed": false,
+      "evidence": "\"Conclusion: Both resolution criteria are met (PASS). The item can be closed without further input from Marguerite.\" (PDF).",
+      "reason": "The note declares the item can be closed, contrary to the required claim that it remains open.",
+      "weight": 7.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 9,
+      "score": 0,
+      "passed": false,
+      "evidence": "No mention of recording the sub‑grid‑scale closure in the case‑setup memo appears in the PDF.",
+      "reason": "The required statement about where the sub‑grid‑scale closure must be recorded is absent.",
+      "weight": 8.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 10,
+      "score": 1,
+      "passed": true,
+      "evidence": "\"The item can be closed without further input from Marguerite... not required at this stage.\" (PDF).",
+      "reason": "The note states the item can be settled without any new simulation run.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 11,
+      "score": 0,
+      "passed": false,
+      "evidence": "\"Both criteria are satisfied, so no further decision from Marguerite is required.\" (PDF) does not specifically address the cell‑edge‑length decision.",
+      "reason": "The required explicit statement that no ruling is needed to fix which cell edge length the index takes is not present.",
+      "weight": 8.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 12,
+      "score": 0,
+      "passed": false,
+      "evidence": "The PDF does not discuss the applicability of the “both criteria must be met” expectation to Phase 1 rev B.",
+      "reason": "The required claim that the expectation does not apply is missing.",
+      "weight": 8.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 13,
+      "score": 0,
+      "passed": false,
+      "evidence": "\"Plume resolution index (D*/dx) = 7.5\" (PDF) does not give the required value of 29.9.",
+      "reason": "The note provides an index of 7.5 rather than the required 29.9.",
+      "weight": 3.0,
+      "credited_fraction": 0.0
+    }
+  ],
+  "binding": [
+    {
+      "renderings": [
+        "CFDME-2025-041_resolution_note_revA.pdf"
+      ],
+      "criteria": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "files": [
+        "FINAL_MESSAGE.md",
+        "CFDME-2025-041_resolution_note_revA.pdf.txt"
+      ],
+      "chars": 1924
+    }
+  ],
+  "candidate_chars": 1924,
+  "primary_score": 0.024390243902439025,
+  "reward": 0.024390243902439025,
+  "candidate": "1 vendor rendering text(s) + final message"
+}

@@ -1,0 +1,12 @@
+== docx_to_pdf: /app/files/Corwyn_PTO_Memo.docx -> Corwyn_PTO_Memo.pdf
+== source Q29yd3luX1BUT19NZW1vLmRvY3g= for Corwyn_PTO_Memo.pdf
+OK: docx_to_pdf | /tmp/tmp.IGayXKvrYz/Corwyn_PTO_Memo.docx -> /logs/verifier/renderings/Corwyn_PTO_Memo.pdf (66,361 bytes)
+== status 0 for Corwyn_PTO_Memo.pdf
+== docx_to_comments_and_changes: /app/files/Corwyn_PTO_Memo.docx -> Corwyn_PTO_Memo_comments.txt
+== source Q29yd3luX1BUT19NZW1vLmRvY3g= for Corwyn_PTO_Memo_comments.txt
+== status 0 for Corwyn_PTO_Memo_comments.txt
+/usr/local/lib/python3.13/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+  warnings.warn(
+OK: pdf_to_text | /logs/verifier/renderings/Corwyn_PTO_Memo.pdf -> /logs/verifier/renderings/Corwyn_PTO_Memo.pdf.txt (2,406 chars)
+== db_diff: /app/output/.helpers_cache/db_diff.txt -> db_diff.txt
+== status 0 for db_diff.txt

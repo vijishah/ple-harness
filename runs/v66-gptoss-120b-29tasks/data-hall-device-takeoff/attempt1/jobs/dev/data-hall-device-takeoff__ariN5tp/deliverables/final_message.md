@@ -1,0 +1,1 @@
+Completed device takeoff and priced bill. Total device counts per type, locations, BOM with purchase rows (including 5% spare stock), register of constraints, and detailed basis documentation with full assembly SKU list. Total cost $7,763.61.

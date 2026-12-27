@@ -1,0 +1,38 @@
+{
+    "job_name": "dev",
+    "jobs_dir": "/home/viji/ple/runs/v66-gptoss-120b-29tasks/data-hall-device-takeoff/attempt1/jobs",
+    "n_concurrent_trials": 1,
+    "environment": {
+        "import_path": "kit.harbor_docker:KitDockerEnvironment",
+        "extra_docker_compose": [
+            "/home/viji/ple/runs/v66-gptoss-120b-29tasks/data-hall-device-takeoff/attempt1/task-limits.yaml"
+        ]
+    },
+    "agents": [
+        {
+            "import_path": "kit.harbor_agent:ServeAgent",
+            "model_name": "openai-compatible/openai/gpt-oss-120b:floor",
+            "kwargs": {
+                "harness": "ple-lean-staged-critic-v66",
+                "image": "plebench-serve:61d1dbf0e7c152af",
+                "serve": "/opt/harness/venv/bin/python /opt/harness/src/serve.py",
+                "allow": [
+                    "openrouter.ai:443"
+                ],
+                "exceptions": [],
+                "run": "1c4f278efe6d",
+                "deliverables": {
+                    "data-hall-device-takeoff": [
+                        "/filesystem/final_batch4__electrical_task17_ec_0205_d100__blind/output/submission.zip"
+                    ]
+                },
+                "env_file": "/home/viji/.cache/plebench/.kit/private_env/498023-cd68f261b3d2/serve.env"
+            }
+        }
+    ],
+    "tasks": [
+        {
+            "path": "/home/viji/ple/runs/v66-gptoss-120b-29tasks/data-hall-device-takeoff/tasks/data-hall-device-takeoff"
+        }
+    ]
+}

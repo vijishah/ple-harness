@@ -1,0 +1,39 @@
+{
+    "id": "44e8f8b8-8e07-47ea-ba7e-ef6a8695fe6a",
+    "started_at": "2026-12-26T13:39:21.509963",
+    "updated_at": "2026-12-26T14:00:22.186437",
+    "finished_at": "2026-12-26T14:00:22.186437",
+    "n_total_trials": 1,
+    "stats": {
+        "n_completed_trials": 1,
+        "n_errored_trials": 0,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "plebench-serve__openai/gpt-oss-120b:floor__adhoc": {
+                "n_trials": 1,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "mean": 0.0
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "reward": {
+                        "0.0": [
+                            "data-center-site-model__yEzriRv"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        },
+        "n_input_tokens": 5705568,
+        "n_cache_tokens": 5387504,
+        "n_output_tokens": 92584,
+        "cost_usd": null
+    }
+}

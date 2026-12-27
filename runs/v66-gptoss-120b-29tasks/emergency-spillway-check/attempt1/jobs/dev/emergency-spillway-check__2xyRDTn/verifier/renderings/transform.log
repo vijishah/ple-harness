@@ -1,0 +1,10 @@
+== docx_to_pdf: /app/files/Memo_to_Callaway_Spillway_2026-10-31.docx -> Memo_to_Callaway_Spillway_2026-10-31.pdf
+== source TWVtb190b19DYWxsYXdheV9TcGlsbHdheV8yMDI2LTEwLTMxLmRvY3g= for Memo_to_Callaway_Spillway_2026-10-31.pdf
+OK: docx_to_pdf | /tmp/tmp.tGzht7pKin/Memo_to_Callaway_Spillway_2026-10-31.docx -> /logs/verifier/renderings/Memo_to_Callaway_Spillway_2026-10-31.pdf (44,310 bytes)
+== status 0 for Memo_to_Callaway_Spillway_2026-10-31.pdf
+== docx_to_comments_and_changes: /app/files/Memo_to_Callaway_Spillway_2026-10-31.docx -> Memo_to_Callaway_Spillway_2026-10-31_comments.txt
+== source TWVtb190b19DYWxsYXdheV9TcGlsbHdheV8yMDI2LTEwLTMxLmRvY3g= for Memo_to_Callaway_Spillway_2026-10-31_comments.txt
+== status 0 for Memo_to_Callaway_Spillway_2026-10-31_comments.txt
+/usr/local/lib/python3.13/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+  warnings.warn(
+OK: pdf_to_text | /logs/verifier/renderings/Memo_to_Callaway_Spillway_2026-10-31.pdf -> /logs/verifier/renderings/Memo_to_Callaway_Spillway_2026-10-31.pdf.txt (2,160 chars)

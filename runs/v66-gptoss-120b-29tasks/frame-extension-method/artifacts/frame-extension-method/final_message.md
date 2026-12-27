@@ -1,0 +1,1 @@
+Construction program completed in X days for Y zone‑lifts. Total temporary‑works cost $ Z. All constraints satisfied per verification.

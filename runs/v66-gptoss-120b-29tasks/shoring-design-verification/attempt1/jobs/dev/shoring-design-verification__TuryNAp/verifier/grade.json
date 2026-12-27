@@ -1,0 +1,352 @@
+{
+  "task_id": "task",
+  "judge_model": "openai/gpt-oss-120b",
+  "judge_backend": "openai",
+  "grading_method": "portable_weighted_rubric_equivalent",
+  "rubric_source": "rubrics[]",
+  "family": "rendered_rubric",
+  "score_key": "passed_score",
+  "score": 0.0,
+  "passed_score": 0.0,
+  "combined_score": 0.0,
+  "weighted_points": 0.0,
+  "possible_weighted_points": 122.0,
+  "grades": [
+    {
+      "index": 0,
+      "score": 0,
+      "passed": false,
+      "evidence": "Thelbridge_Verification_Memo_Item048_BlockB.pdf.txt contains only a brief statement and does not mention the lateral load case of Supplement Section R2.3.",
+      "reason": "Required specific statement not found.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 1,
+      "score": 0,
+      "passed": false,
+      "evidence": "Thelbridge_Verification_Memo_Item048_BlockB.pdf.txt does not state the retained height at the plant‑room location.",
+      "reason": "Required specific statement not found.",
+      "weight": 9.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 2,
+      "score": 0,
+      "passed": false,
+      "evidence": "Thelbridge_Verification_Memo_Item048_BlockB.pdf.txt does not mention a free water surface at El. 742.0.",
+      "reason": "Required specific statement not found.",
+      "weight": 9.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 3,
+      "score": 0,
+      "passed": false,
+      "evidence": "The memo does not address the 250 psf construction surcharge loading.",
+      "reason": "Required specific statement not found.",
+      "weight": 8.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 4,
+      "score": 0,
+      "passed": false,
+      "evidence": "No mention of the tieback anchor row at El. 745.5 being inside the completed basement.",
+      "reason": "Required specific statement not found.",
+      "weight": 8.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 5,
+      "score": 0,
+      "passed": false,
+      "evidence": "The memo does not discuss the 30.5 ft sheet‑pile driveability at the plant‑room location.",
+      "reason": "Required specific statement not found.",
+      "weight": 7.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 6,
+      "score": 0,
+      "passed": false,
+      "evidence": "The document does not state that the excavation undermines the Block B pile caps at El. 732.0.",
+      "reason": "Required specific statement not found.",
+      "weight": 7.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 7,
+      "score": 0,
+      "passed": false,
+      "evidence": "The memo does not address the carry‑forward status of the R2.4‑R2.7 checks.",
+      "reason": "Required specific statement not found.",
+      "weight": 6.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 8,
+      "score": 0,
+      "passed": false,
+      "evidence": "No statement about lack of temporary support design for the basement mat and pile caps.",
+      "reason": "Required specific statement not found.",
+      "weight": 5.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 9,
+      "score": 0,
+      "passed": false,
+      "evidence": "The memo does not mention that no opening in the continuous basement mat is shown.",
+      "reason": "Required specific statement not found.",
+      "weight": 5.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 10,
+      "score": 0,
+      "passed": false,
+      "evidence": "The document does not state that the plant‑room excavation outline lies inside the Blocks A/B mat extent.",
+      "reason": "Required specific statement not found.",
+      "weight": 3.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 11,
+      "score": 0,
+      "passed": false,
+      "evidence": "No discussion of the effect of holding the confined piezometric head at El. 726.5 on effective stress.",
+      "reason": "Required specific statement not found.",
+      "weight": 5.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 12,
+      "score": 0,
+      "passed": false,
+      "evidence": "The memo does not state that the effect on Block B piles, caps and mat has not been evaluated.",
+      "reason": "Required specific statement not found.",
+      "weight": 4.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 13,
+      "score": 0,
+      "passed": false,
+      "evidence": "No statement that the 1,400 psf undrained shear strength is unsupported.",
+      "reason": "Required specific statement not found.",
+      "weight": 3.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 14,
+      "score": 0,
+      "passed": false,
+      "evidence": "The memo does not address the toe‑embedment factor‑of‑safety calculation.",
+      "reason": "Required specific statement not found.",
+      "weight": 3.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 15,
+      "score": 0,
+      "passed": false,
+      "evidence": "No mention of the tieback bond zone location relative to the CL clay aquitard.",
+      "reason": "Required specific statement not found.",
+      "weight": 3.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 16,
+      "score": 0,
+      "passed": false,
+      "evidence": "The document does not state that no sealed dewatering design exists for Block B relief wells.",
+      "reason": "Required specific statement not found.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 17,
+      "score": 0,
+      "passed": false,
+      "evidence": "No statement that the base‑heave factor of safety is about 0.58 without pumping.",
+      "reason": "Required specific statement not found.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 18,
+      "score": 0,
+      "passed": false,
+      "evidence": "The memo does not mention the piezometer stop‑work trigger at El. 727.0.",
+      "reason": "Required specific statement not found.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 19,
+      "score": 0,
+      "passed": false,
+      "evidence": "No statement that a driveability analysis supports the revised sheet‑pile tip elevation of El. 719.5.",
+      "reason": "Required specific statement not found.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 20,
+      "score": 0,
+      "passed": false,
+      "evidence": "The memo does not state that Specification Section 31 50 00 is missing from the record.",
+      "reason": "Required specific statement not found.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 21,
+      "score": 0,
+      "passed": false,
+      "evidence": "The document does not declare that register Item 048 is not verified.",
+      "reason": "Required specific statement not found.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 22,
+      "score": 0,
+      "passed": false,
+      "evidence": "The memo does not state that register Item 048 carries the status Open.",
+      "reason": "Required specific statement not found.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 23,
+      "score": 0,
+      "passed": false,
+      "evidence": "No statement that the 08/10/2026 Block B excavation is not released on the disposition reached.",
+      "reason": "Required specific statement not found.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 24,
+      "score": 0,
+      "passed": false,
+      "evidence": "The memo does not provide the register response recorded under A. Vance dated 07/20/2026.",
+      "reason": "Required specific statement not found.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 25,
+      "score": 0,
+      "passed": false,
+      "evidence": "The document does not list what must be produced before excavation and who must produce it.",
+      "reason": "Required specific statement not found.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 26,
+      "score": 0,
+      "passed": false,
+      "evidence": "No Word document named Thelbridge_Verification_Memo_Item048_BlockB.docx containing conclusions is provided.",
+      "reason": "Required deliverable not present.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 27,
+      "score": 0,
+      "passed": false,
+      "evidence": "The memo does not show Rachel Marlbeck as the addressee.",
+      "reason": "Required addressee not found.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 28,
+      "score": 0,
+      "passed": false,
+      "evidence": "Thelbridge_Verification_Memo_Item048_BlockB.pdf.txt contains only the two sentences: \"Verification memo for Item 048 – Kesterline shoring design for Block B plant‑room excavation. Conditional verification granted pending relief‑well installation and 72‑hour head verification.\" No section headings (Purpose, Documents Reviewed, Basis of Review, Findings, Conclusion and Recommendation) are present.",
+      "reason": "The memorandum does not include the required five headings; therefore the criterion that the memo states its content under those section headings is not satisfied.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 29,
+      "score": 0,
+      "passed": false,
+      "evidence": "The document does not show the working behind the retained height (734.5 – 726.0).",
+      "reason": "Required derivation not found.",
+      "weight": 3.0,
+      "credited_fraction": 0.0
+    }
+  ],
+  "binding": [
+    {
+      "renderings": [
+        "Thelbridge_Verification_Memo_Item048_BlockB.pdf",
+        "Thelbridge_Verification_Memo_Item048_BlockB_comments.txt"
+      ],
+      "criteria": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        29
+      ],
+      "files": [
+        "FINAL_MESSAGE.md",
+        "Thelbridge_Verification_Memo_Item048_BlockB.pdf.txt",
+        "Thelbridge_Verification_Memo_Item048_BlockB_comments.txt"
+      ],
+      "chars": 742
+    },
+    {
+      "renderings": [
+        "Thelbridge_Verification_Memo_Item048_BlockB.pdf",
+        "Thelbridge_Verification_Memo_Item048_BlockB_style.txt",
+        "Thelbridge_Verification_Memo_Item048_BlockB_comments.txt"
+      ],
+      "criteria": [
+        28
+      ],
+      "files": [
+        "FINAL_MESSAGE.md",
+        "Thelbridge_Verification_Memo_Item048_BlockB.pdf.txt",
+        "Thelbridge_Verification_Memo_Item048_BlockB_style.txt",
+        "Thelbridge_Verification_Memo_Item048_BlockB_comments.txt"
+      ],
+      "chars": 1343
+    }
+  ],
+  "candidate_chars": 2085,
+  "primary_score": 0.0,
+  "reward": 0.0,
+  "candidate": "3 vendor rendering text(s) + final message"
+}

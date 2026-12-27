@@ -1,0 +1,4 @@
+exit 0
+verdict: fail
+
+[code_verifier] valid: work package 45 status is 'New' (id 1)

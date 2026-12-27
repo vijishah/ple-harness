@@ -1,0 +1,22 @@
+Resolution Basis Summary
+Plume resolution index (D*/dx) = 7.5 (reported as 7.5) on the fine grid. Cell size dx = 
+0.5 m. Plume characteristic length D* = 3.76 m (computed from fire source heat release). 
+Required band for D*/dx is 5–10; the value lies within the band (PASS).
+Resolution acceptance rests on two criteria from 
+CFDME_QA_Verification_Standard_rev3 Sec 5: (1) Plume resolution index within the 5–
+10 band, and (2) Pope resolved-TKE fraction ≥ 80 % (reported 84 %). Both criteria are 
+satisfied, so no further decision from Marguerite is required.
+The resolved-energy figure (84 % resolved turbulent kinetic energy) was evaluated on 
+the fine grid within the plume region – the same region described by the plume 
+resolution index – and therefore is representative of the resolved energy inside the 
+index-defined plume.
+Ambient values used for the D* calculation are the standard sea-level values 
+(ρ = 1.204 kg/m³, cp = 1005 J/(kg·K), T = 293.15 K). Site-specific ambient data (Avra 
+Valley, 2015-2024) show temperatures 24–35 °C, relative humidity 10–40 % and wind 
+speeds up to ~5 m/s. Using the site-specific temperature would slightly lower air density, 
+increasing D* and thus the D*/dx index (making it even more comfortably within the 
+band). Hence the site ambient conditions do not threaten the resolution compliance.
+Conclusion: Both resolution criteria are met (PASS). The item can be closed without 
+further input from Marguerite. If any future concern arises, a re-run of the mesh study 
+with site-specific ambient conditions would settle it, but it is not required at this stage.
+Prepared by: CFDME Team
