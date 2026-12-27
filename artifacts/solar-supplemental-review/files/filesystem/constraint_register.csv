@@ -1,0 +1,11 @@
+id,document,clause,requirement,value,items_bound
+CR-001,SRP-3 Rev 3 §4 (Supplemental Review Procedure),Section 4,Requested capacity must be less than or equal to feeder minimum load,1800,Bramwick Commons Solar – Feeder ALN-214
+CR-002,ALN-214_AMI_Interval_Load_Export.xlsx,Minimum feeder load,Minimum load observed over the 12‑month period,1100,Feeder ALN-214
+CR-003,ALN-214_AMI_Interval_Load_Export.xlsx,Maximum feeder load,Maximum load observed over the 12‑month period,8526,Feeder ALN-214
+CR-004,SRP-3 Rev 3 §4,Solar screen applicability,Screen applies only to solar resource type,1,Bramwick Commons Solar
+CR-005,SRP-3 Rev 3 §4,Study agreement requirement,"If screen fails, a Study Agreement must be executed before advancement",1,Bramwick Commons Solar
+CR-006,DIS-01 Rev4 DER Interconnection Standard,Feeder nominal capacity,Nominal capacity of feeder ALN-214,10000,Feeder ALN-214
+CR-007,Queue Management Withdrawal Policy,Study agreement timeline,Study Agreement must be completed within 30 days of screen result,30,Bramwick Commons Solar
+CR-008,DIS-01 Rev4 DER Interconnection Standard,Feeder loading limit,New interconnection must not cause feeder loading > 90 percent of nominal capacity,90,Feeder ALN-214
+CR-009,CEL-2025-Q2 Certified Equipment List,Equipment list requirement,Applicant must submit certified equipment list for all inverters,1,Bramwick Commons Solar
+CR-010,OG-17 Equipment Deployment Prioritization,Site plan requirement,Application must include site layout plan,1,Bramwick Commons Solar

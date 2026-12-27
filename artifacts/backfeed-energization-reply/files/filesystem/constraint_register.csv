@@ -1,0 +1,5 @@
+id,document,clause,requirement,value,items_bound
+CR-001,ISA-Halbray-Field-Site-3_Executed_Summary.pdf,Section 4.1,Capacity = 2.3 MW ac,2300,package
+CR-002,2025-05-12_Kelloway_Township_Electrical_Permit_EP-25-0418.pdf,Final Inspection,Final inspection must be completed before any energization,0,package
+CR-003,PXA-2024-0002_Halbray_Commissioning_Checklist.pdf,Section 1,Commissioning must be signed off before energization,0,package
+CR-004,2025-07-14_Active_Queue_Report.xlsx,Status,Project status must be 'Commissioning Complete' before backfeed,0,package
